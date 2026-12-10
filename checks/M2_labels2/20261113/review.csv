@@ -1,0 +1,13 @@
+tile,cell,decision,reason
+T6,C7,withdrawn,on review only a very faint VV grain in C7; nothing in VH; not distinct from sea
+T28,E5,corrected to uncertain,short vertical streak still visible in VV at E5 but much dimmer than the C6 and C7 objects and absent in VH
+T28,B3,withdrawn,on review the faint VV blob at B3 is at speckle level; nothing in VH
+T28,E2,withdrawn,on review only a diffuse faint VV patch at E2; nothing in VH
+T32,D8,kept,clear bright blob in VV spanning C8-D8 well above the dark sea around it; diffuse and VV only so stays uncertain
+T35,E6,kept,distinct bright blob in VV at D6-E6-E7 junction clearly brighter than surrounding sea; VV only so stays uncertain
+T36,A7,kept,bright compact blob at A7-A8 in VV with faint trace in VH; tile has large bright wind patches so stays uncertain
+T38,E3,withdrawn,on review the small VV spot at D3-E3 is only slightly above speckle; nothing in VH
+T47,E5,withdrawn,on review only a faint VV smudge at E4-E5 edge; nothing distinct in VH
+T100,D0,withdrawn,on review the small faint VV blob at D0 is at speckle level; nothing in VH
+T12,J1,merged with I1,added by the coordinator under the rule used for labeller 1: anchored to the same brightest pixel as T12 I1 which lies in I1; one object
+T28,C6,merged with C7,added by the coordinator under the rule used for labeller 1: anchored to the same brightest pixel as T28 C7 which lies in C7; one object

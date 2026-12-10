@@ -1,0 +1,693 @@
+crop,class,note
+C1,nothing,
+C2,nothing,
+C3,nothing,
+C4,target,bright blob both pols
+C5,nothing,
+C6,target,elongated bright both pols
+C7,uncertain,faint small bright both pols
+C8,target,elongated bright both pols
+C9,target,large elongated bright
+C10,target,bright blob both pols
+C11,target,small dot clear in VH
+C12,nothing,
+C13,target,small bright dot clear in VH
+C14,target,elongated bright both pols
+C15,nothing,
+C16,nothing,
+C17,target,small dot both pols
+C18,target,small bright in VV
+C19,uncertain,irregular ring-shaped bright blob
+C20,target,compact bright in VV only
+C21,target,elongated bright both pols
+C22,target,very bright with sidelobe cross
+C23,target,bright blob both pols
+C24,nothing,
+C25,target,very bright with sidelobe cross
+C26,nothing,
+C27,nothing,
+C28,target,elongated bright both pols
+C29,nothing,
+C30,target,elongated bright both pols
+C31,uncertain,faint small bright both pols
+C32,target,compact bright in VV
+C33,target,compact bright in VV
+C34,target,elongated bright both pols
+C35,target,compact bright in VV
+C36,target,small bright both pols
+C37,nothing,
+C38,nothing,
+C39,nothing,
+C40,target,elongated bright both pols
+C41,nothing,
+C42,target,compact bright in VV
+C43,target,elongated bright both pols
+C44,nothing,
+C45,nothing,
+C46,uncertain,bright spots on diagonal line in VV
+C47,nothing,
+C48,nothing,VH dot outside cell
+C49,target,small bright both pols
+C50,nothing,
+C51,uncertain,faint VV smudge at cell edge
+C52,target,large bright both pols
+C53,nothing,
+C54,target,compact bright both pols
+C55,nothing,
+C56,target,faint compact elongated in VV
+C57,nothing,
+C58,nothing,
+C59,target,small bright pair in VH
+C60,target,elongated bright both pols
+C61,target,compact bright dot in VV
+C62,nothing,
+C63,nothing,
+C64,nothing,bright at left edge outside cell
+C65,nothing,
+C66,nothing,
+C67,nothing,
+C68,target,bright blob both pols
+C69,uncertain,small VH dots and faint VV streaks
+C70,target,bright blob both pols near swath edge
+C71,nothing,
+C72,nothing,
+C73,target,large bright with sidelobes
+C74,target,compact round blob both pols
+C75,nothing,
+C76,target,large elongated bright both pols
+C77,nothing,
+C78,nothing,
+C79,nothing,
+C80,nothing,
+C81,target,bright with sidelobes both pols
+C82,target,long elongated bright both pols
+C83,nothing,
+C84,target,elongated bright both pols
+C85,nothing,
+C86,nothing,
+C87,target,compact bright in VV
+C88,target,compact bright both pols
+C89,nothing,
+C90,nothing,
+C91,target,large bright with sidelobes
+C92,nothing,
+C93,nothing,
+C94,nothing,
+C95,nothing,
+C96,target,bright with sidelobe cross
+C97,nothing,
+C98,target,elongated bright both pols
+C99,target,bright with sidelobe cross
+C100,nothing,
+C101,uncertain,faint small dot both pols
+C102,target,bright blob both pols
+C103,target,bright with sidelobes
+C104,uncertain,bright segment on long thin line
+C105,nothing,
+C106,target,bright blob both pols
+C107,target,short thin bright streak both pols
+C108,nothing,
+C109,target,very bright with sidelobe cross
+C110,nothing,
+C111,target,compact bright dot in VV
+C112,target,very bright with sidelobes
+C113,nothing,
+C114,target,elongated bright both pols
+C115,nothing,
+C116,nothing,
+C117,target,compact bright both pols
+C118,nothing,
+C119,nothing,
+C120,nothing,
+C121,target,bright with sidelobes both pols
+C122,target,large elongated bright both pols
+C123,target,small bright clear in VH
+C124,nothing,
+C125,nothing,
+C126,target,compact bright both pols
+C127,nothing,
+C128,target,compact bright in VV
+C129,target,compact bright dot in VV
+C130,nothing,diffuse diagonal band only
+C131,nothing,
+C132,target,elongated bright both pols
+C133,nothing,
+C134,nothing,
+C135,nothing,
+C136,nothing,
+C137,nothing,
+C138,target,compact bright both pols
+C139,nothing,
+C140,nothing,
+C141,nothing,
+C142,nothing,
+C143,nothing,
+C144,nothing,
+C145,target,small bright both pols
+C146,nothing,
+C147,target,bright with sidelobe cross
+C148,nothing,
+C149,nothing,faint streak above cell
+C150,target,bright blob both pols
+C151,target,small bright both pols
+C152,target,bright dot both pols
+C153,nothing,
+C154,uncertain,irregular ring-shaped bright blob
+C155,nothing,
+C156,target,small bright dot in VV
+C157,target,elongated bright both pols
+C158,nothing,
+C159,nothing,
+C160,nothing,
+C161,nothing,
+C162,nothing,
+C163,nothing,
+C164,nothing,
+C165,target,large bright with sidelobes
+C166,nothing,
+C167,target,faint compact bright in VV
+C168,target,bright blob both pols
+C169,target,compact bright both pols
+C170,target,bright cluster both pols
+C171,uncertain,bright centre within parallel streaks in VV
+C172,nothing,
+C173,uncertain,diffuse dim blobs in VV only
+C174,nothing,
+C175,nothing,
+C176,nothing,
+C177,nothing,
+C178,nothing,diffuse bright patch edge only
+C179,target,small bright dot both pols
+C180,nothing,
+C181,target,small bright dot both pols
+C182,nothing,
+C183,nothing,
+C184,target,large elongated bright both pols
+C185,nothing,swath edge at right
+C186,nothing,
+C187,target,compact bright in VV
+C188,target,bright blob both pols
+C189,target,bright with sidelobes both pols
+C190,target,very bright with sidelobe cross
+C191,target,compact bright in VV
+C192,nothing,
+C193,nothing,
+C194,target,very large elongated bright both pols
+C195,nothing,
+C196,nothing,
+C197,nothing,
+C198,nothing,
+C199,nothing,
+C200,nothing,
+C201,target,bright with sidelobe cross
+C202,nothing,
+C203,target,large bright both pols
+C204,target,compact bright both pols
+C205,nothing,
+C206,target,large elongated bright both pols
+C207,nothing,
+C208,nothing,
+C209,nothing,
+C210,target,bright with sidelobe cross
+C211,nothing,
+C212,nothing,
+C213,nothing,
+C214,target,elongated bright both pols
+C215,nothing,
+C216,nothing,
+C217,nothing,
+C218,target,bright blob both pols
+C219,nothing,
+C220,nothing,
+C221,uncertain,dim diffuse blob both pols
+C222,target,compact bright in VV
+C223,target,bright blob both pols
+C224,nothing,
+C225,nothing,
+C226,target,small dot clear in VH
+C227,target,elongated bright both pols
+C228,target,compact bright both pols
+C229,target,bright blob both pols
+C230,target,large elongated bright both pols
+C231,nothing,
+C232,nothing,
+C233,target,compact bright both pols
+C234,target,elongated bright both pols
+C235,target,bright with sidelobes both pols
+C236,target,bright elongated both pols
+C237,nothing,
+C238,target,compact bright both pols
+C239,nothing,
+C240,nothing,
+C241,nothing,
+C242,target,elongated bright both pols
+C243,uncertain,faint thin vertical streak in VV
+C244,nothing,
+C245,nothing,
+C246,nothing,
+C247,nothing,
+C248,nothing,
+C249,target,elongated bright both pols
+C250,nothing,
+C251,nothing,no-data band at top
+C252,nothing,
+C253,target,compact bright dot both pols
+C254,nothing,
+C255,target,compact bright both pols
+C256,nothing,
+C257,nothing,
+C258,nothing,
+C259,nothing,
+C260,nothing,
+C261,nothing,
+C262,target,compact bright both pols
+C263,nothing,
+C264,target,compact bright pair both pols
+C265,nothing,
+C266,nothing,
+C267,nothing,
+C268,nothing,
+C269,nothing,
+C270,nothing,
+C271,nothing,
+C272,nothing,
+C273,target,compact bright dot in VV beside dim patch
+C274,nothing,
+C275,nothing,
+C276,target,compact bright dot in VV
+C277,nothing,
+C278,target,elongated bright in VV
+C279,nothing,
+C280,nothing,
+C281,target,elongated bright both pols
+C282,target,small bright clear in VH
+C283,target,large elongated bright both pols
+C284,uncertain,dim small blob both pols
+C285,target,elongated bright both pols
+C286,nothing,
+C287,nothing,
+C288,target,bright blob both pols
+C289,nothing,
+C290,nothing,
+C291,target,elongated bright both pols
+C292,nothing,
+C293,nothing,
+C294,target,compact bright both pols
+C295,uncertain,bright segments on long thin vertical line
+C296,target,large bright with sidelobes
+C297,target,bright cluster both pols
+C298,nothing,
+C299,nothing,
+C300,nothing,
+C301,target,elongated bright both pols
+C302,nothing,
+C303,nothing,
+C304,target,large bright with sidelobes
+C305,nothing,
+C306,target,compact bright in VV
+C307,nothing,
+C308,nothing,
+C309,nothing,
+C310,nothing,no-data strip at left
+C311,nothing,
+C312,nothing,
+C313,target,small bright dot both pols
+C314,nothing,wiggly bright filament in VV
+C315,nothing,
+C316,nothing,
+C317,target,bright blob both pols
+C318,nothing,
+C319,nothing,
+C320,nothing,
+C321,nothing,
+C322,target,large elongated bright with sidelobes
+C323,target,small bright clear in VH
+C324,nothing,
+C325,nothing,
+C326,target,bright blob both pols
+C327,nothing,
+C328,target,very large bright with sidelobes
+C329,nothing,
+C330,target,compact bright both pols
+C331,target,elongated bright both pols
+C332,nothing,
+C333,target,small dim dot in VV and VH
+C334,nothing,
+C335,nothing,
+C336,nothing,
+C337,nothing,
+C338,nothing,
+C339,target,bright with sidelobes both pols
+C340,target,elongated bright both pols
+C341,target,bright with sidelobes both pols
+C342,nothing,
+C343,nothing,
+C344,target,very bright with sidelobe cross
+C345,nothing,bright object at top edge outside cell
+C346,target,compact bright both pols
+C347,target,bright with sidelobes both pols
+C348,nothing,
+C349,target,compact bright streak in VV
+C350,nothing,
+C351,nothing,
+C352,nothing,
+C353,target,elongated bright both pols
+C354,uncertain,bright segments on long thin vertical line
+C355,target,bright with sidelobes both pols
+C356,nothing,
+C357,nothing,
+C358,target,elongated bright both pols
+C359,target,bright with sidelobes both pols
+C360,target,compact bright both pols
+C361,target,bright with sidelobes both pols
+C362,target,small bright dots in VH
+C363,target,very bright with sidelobe cross
+C364,target,compact bright both pols
+C365,uncertain,faint small blob both pols
+C366,uncertain,faint small streak in VV
+C367,nothing,long curved bright line only
+C368,uncertain,faint small blob both pols
+C369,target,elongated bright both pols
+C370,nothing,
+C371,target,long elongated bright both pols
+C372,target,elongated bright both pols
+C373,target,compact bright dot both pols
+C374,nothing,
+C375,nothing,
+C376,target,compact bright dot both pols
+C377,nothing,
+C378,target,very bright with sidelobe cross
+C379,nothing,
+C380,nothing,
+C381,target,bright with sidelobes both pols
+C382,target,large elongated bright both pols
+C383,target,very large bright elongated both pols
+C384,nothing,
+C385,target,compact bright dot both pols
+C386,target,compact bright both pols
+C387,target,elongated bright both pols
+C388,nothing,
+C389,target,small bright both pols
+C390,target,small bright dot both pols
+C391,target,compact bright both pols
+C392,target,bright blob both pols
+C393,nothing,
+C394,target,large elongated bright both pols
+C395,target,elongated bright both pols
+C396,target,large bright both pols
+C397,nothing,
+C398,target,compact bright dot both pols
+C399,uncertain,large curved bright band both pols
+C400,target,large elongated bright both pols
+C401,target,bright blob both pols
+C402,target,bright blob both pols
+C403,nothing,
+C404,target,bright blob both pols
+C405,nothing,
+C406,target,elongated bright both pols
+C407,nothing,
+C408,uncertain,faint small streak both pols
+C409,nothing,
+C410,nothing,swath edge at right
+C411,target,irregular compact bright in VV
+C412,target,bright blob both pols
+C413,nothing,
+C414,nothing,
+C415,nothing,
+C416,target,compact bright streak both pols
+C417,target,very bright with sidelobe cross
+C418,nothing,
+C419,target,small bright in VH faint in VV
+C420,target,compact bright dot both pols
+C421,nothing,
+C422,nothing,
+C423,target,large bright elongated both pols
+C424,nothing,
+C425,target,elongated bright both pols
+C426,nothing,
+C427,nothing,
+C428,nothing,
+C429,uncertain,dim diffuse horizontal blob both pols
+C430,target,compact bright both pols
+C431,target,elongated bright both pols
+C432,target,compact bright streak in VV
+C433,target,elongated bright both pols
+C434,nothing,
+C435,target,bright cluster both pols
+C436,nothing,
+C437,target,compact bright in VV
+C438,uncertain,several bright streaks in VV only
+C439,target,bright with sidelobes both pols
+C440,nothing,
+C441,nothing,
+C442,target,elongated bright in VV near swath edge
+C443,nothing,
+C444,target,elongated bright both pols
+C445,nothing,
+C446,target,moderate bright blob both pols
+C447,target,very bright with sidelobe cross
+C448,nothing,
+C449,nothing,diffuse bright patch at top left
+C450,uncertain,faint streak in VV small mark in VH
+C451,nothing,
+C452,nothing,
+C453,nothing,
+C454,target,compact bright both pols
+C455,target,bright blob both pols
+C456,nothing,
+C457,target,compact bright dot both pols
+C458,uncertain,tiny dim dot in VV only
+C459,uncertain,dim diffuse blob in VV
+C460,target,bright with sidelobes both pols
+C461,nothing,wavy bright line only
+C462,target,bright with sidelobe cross
+C463,nothing,
+C464,nothing,
+C465,target,elongated bright both pols
+C466,target,large bright elongated both pols
+C467,nothing,no-data band at top
+C468,target,compact bright dot both pols
+C469,target,compact bright both pols
+C470,nothing,
+C471,target,compact bright in VV
+C472,target,elongated bright both pols
+C473,target,compact bright in VV
+C474,nothing,
+C475,target,compact bright both pols
+C476,target,compact bright both pols
+C477,nothing,
+C478,nothing,
+C479,nothing,
+C480,nothing,
+C481,nothing,
+C482,nothing,
+C483,uncertain,faint streak on thin vertical line
+C484,nothing,
+C485,target,bright blob both pols
+C486,target,bright with sidelobes both pols
+C487,target,compact bright both pols
+C488,uncertain,several bright streaks in VV only
+C489,nothing,
+C490,nothing,
+C491,nothing,
+C492,target,bright with sidelobes both pols
+C493,nothing,
+C494,nothing,
+C495,nothing,
+C496,target,elongated bright both pols
+C497,target,long elongated bright both pols
+C498,target,compact bright both pols
+C499,nothing,
+C500,target,compact bright both pols
+C501,nothing,
+C502,nothing,
+C503,target,small bright dot both pols
+C504,nothing,
+C505,target,large elongated bright both pols
+C506,uncertain,dim diffuse patch with faint streak
+C507,nothing,
+C508,target,compact bright dot both pols
+C509,target,large elongated bright both pols
+C510,uncertain,faint small streak both pols
+C511,nothing,
+C512,target,small dot both pols
+C513,nothing,
+C514,nothing,
+C515,nothing,
+C516,nothing,
+C517,target,bright with sidelobes both pols
+C518,nothing,
+C519,target,small bright clear in VH
+C520,nothing,
+C521,nothing,
+C522,target,large elongated bright both pols
+C523,target,small bright streak in VH faint in VV
+C524,target,bright blob both pols
+C525,nothing,
+C526,nothing,
+C527,nothing,
+C528,uncertain,dim small dot both pols
+C529,target,bright blob both pols
+C530,target,elongated bright both pols
+C531,nothing,
+C532,nothing,
+C533,nothing,
+C534,target,bright blob both pols
+C535,nothing,
+C536,target,bright with sidelobes both pols
+C537,target,elongated bright both pols
+C538,nothing,
+C539,nothing,
+C540,nothing,
+C541,nothing,
+C542,nothing,
+C543,target,compact bright in VV
+C544,target,compact bright in VV faint in VH
+C545,target,elongated bright both pols
+C546,target,elongated bright both pols
+C547,target,compact bright in VV
+C548,nothing,
+C549,target,elongated bright both pols
+C550,nothing,
+C551,target,elongated bright both pols
+C552,nothing,
+C553,target,elongated bright both pols
+C554,uncertain,dim diffuse blob both pols
+C555,target,bright blob both pols
+C556,nothing,
+C557,nothing,
+C558,target,small bright both pols
+C559,target,very bright with sidelobe cross
+C560,nothing,
+C561,nothing,
+C562,nothing,
+C563,target,elongated bright both pols
+C564,nothing,
+C565,nothing,
+C566,target,bright blob both pols
+C567,nothing,
+C568,target,elongated bright both pols
+C569,target,bright with sidelobes both pols
+C570,target,small bright dot in VV
+C571,nothing,
+C572,nothing,
+C573,nothing,
+C574,nothing,
+C575,nothing,
+C576,target,bright cluster both pols
+C577,target,elongated bright both pols
+C578,target,dim compact blob in VV
+C579,target,elongated bright both pols
+C580,nothing,
+C581,nothing,
+C582,target,small streak clear in VH
+C583,nothing,
+C584,nothing,
+C585,nothing,
+C586,uncertain,faint small dot both pols
+C587,target,small dot clear in VH
+C588,uncertain,dim diffuse blob both pols
+C589,target,elongated bright both pols near swath edge
+C590,target,compact bright streak in VV
+C591,target,small bright both pols
+C592,nothing,
+C593,nothing,
+C594,nothing,
+C595,target,large elongated bright both pols
+C596,target,compact bright both pols
+C597,target,small bright dot both pols
+C598,nothing,
+C599,uncertain,dim small blob on faint streak
+C600,target,bright blob both pols
+C601,uncertain,faint small mark both pols
+C602,target,large bright blob both pols
+C603,target,large bright both pols
+C604,nothing,no-data band at bottom
+C605,nothing,
+C606,target,compact bright both pols
+C607,nothing,
+C608,nothing,
+C609,nothing,
+C610,nothing,
+C611,target,small bright streaks in VH
+C612,target,compact bright pair both pols
+C613,target,compact bright streak both pols
+C614,target,elongated bright both pols
+C615,nothing,
+C616,target,compact bright both pols
+C617,target,bright with sidelobes both pols
+C618,target,large elongated bright both pols
+C619,target,bright blob both pols
+C620,nothing,
+C621,nothing,
+C622,nothing,
+C623,nothing,
+C624,nothing,
+C625,target,bright blob both pols in cell plus one above
+C626,nothing,
+C627,nothing,
+C628,nothing,
+C629,nothing,
+C630,nothing,
+C631,target,long elongated bright both pols
+C632,target,elongated bright both pols
+C633,target,elongated bright both pols
+C634,target,bright blob both pols
+C635,nothing,
+C636,nothing,
+C637,nothing,
+C638,nothing,
+C639,target,bright with sidelobes both pols
+C640,uncertain,large diffuse bright blob both pols
+C641,target,compact bright in VV
+C642,nothing,
+C643,target,elongated bright with sidelobes
+C644,target,elongated bright extends into cell in VH
+C645,nothing,
+C646,nothing,wavy bright line only
+C647,target,compact bright both pols
+C648,target,small bright both pols
+C649,target,small bright streak in VH dot in VV
+C650,nothing,
+C651,target,compact bright both pols
+C652,target,elongated bright with sidelobes
+C653,nothing,
+C654,nothing,
+C655,nothing,
+C656,target,large elongated bright both pols
+C657,target,bright blob both pols
+C658,nothing,
+C659,nothing,
+C660,target,bright with sidelobe cross
+C661,nothing,
+C662,nothing,
+C663,target,bright blob both pols
+C664,nothing,
+C665,target,compact bright dot both pols
+C666,nothing,
+C667,target,elongated bright both pols
+C668,nothing,
+C669,nothing,
+C670,nothing,
+C671,nothing,
+C672,target,compact bright both pols
+C673,target,compact bright dot both pols
+C674,target,elongated bright extends through cell in VH
+C675,nothing,
+C676,target,elongated bright both pols
+C677,target,small dot clear in VH
+C678,nothing,
+C679,target,elongated bright both pols
+C680,nothing,
+C681,target,small dot clear in VH
+C682,target,compact bright both pols
+C683,uncertain,faint small marks both pols
+C684,target,compact bright both pols
+C685,target,very bright with sidelobe cross
+C686,target,bright with sidelobes both pols
+C687,target,compact bright both pols
+C688,nothing,
+C689,target,large elongated bright both pols
+C690,target,elongated bright both pols
+C691,target,bright with sidelobe cross
+C692,nothing,

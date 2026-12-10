@@ -1,0 +1,5 @@
+tile,cell,decision,reason
+T16,I4,withdrawn,second look on a review sheet of the flagged tiles (same display): not distinct from speckle; z VV 1.0 VH -0.1
+T20,H8,withdrawn,second look on a review sheet of the flagged tiles (same display): not distinct from speckle; z VV -1.0 VH 0.4
+T42,E5,withdrawn,second look on a review sheet of the flagged tiles (same display): a faint spot is there but not distinct from speckle; z VV -0.4 VH 2.6
+T44,E9,withdrawn,second look on a review sheet of the flagged tiles (same display): not distinct from speckle; z VV -0.1 VH 0.0

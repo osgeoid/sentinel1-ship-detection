@@ -1,0 +1,87 @@
+# Publishes the site on GitHub Pages (decisions.md D9): the tutorial in en/ and id/, rendered by Quarto from executed
+# notebooks (no chapter is run here), and the map at en/map/ and id/map/ with its data at data/, built by
+# tools/webmap.py from the history on main. `python tools/site.py render` does all of it and checks the result. It runs
+# after every run of the workflow `ships` (the run may have committed a new scene; a push by the bot itself starts no
+# workflow, decisions.md source G13), when the author pushes a change to the site or to what builds it, and by hand. It never runs the pipeline and holds no S3 key, and it is a workflow of
+# its own so that a failure here cannot stop a run or touch the history.
+
+name: pages
+
+on:
+  workflow_run:
+    workflows: [ships]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - "en/**"
+      - "id/**"
+      - "assets/**"
+      - "index.qmd"
+      - "_quarto.yml"
+      - "tutorial.yml"
+      - "ledger.md"
+      - "map/**"
+      - "tools/site.py"
+      - "tools/prepare.py"
+      - "tools/common.py"
+      - "tools/check_site.py"
+      - "tools/check_size.py"
+      - "tools/translations.py"
+      - "tools/webmap.py"
+      - "tools/history.py"
+      - "inputs/history/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: main   # the history as it is now, with any scene the run has just committed
+          persist-credentials: false
+      - uses: mamba-org/setup-micromamba@v3.2.1
+        with:
+          environment-name: site
+          create-args: >-
+            -c conda-forge python=3.14 gdal=3.12.3 numpy=2.5.4 pyyaml nbformat jupyter
+          cache-environment: false
+      - uses: quarto-dev/quarto-actions/setup@v2.2.0
+        with:
+          version: 1.11.9
+      - name: Translation status (report only)
+        run: python tools/translations.py
+      - name: Render the tutorial, add the map, check the site
+        run: |
+          python tools/site.py render
+          git log -1 --format='history at %h %cI' -- inputs/history
+      - uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5.0.1

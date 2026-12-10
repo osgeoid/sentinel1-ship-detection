@@ -1,0 +1,114 @@
+{
+ "started": "2026-12-09T09:11:05+00:00",
+ "scene": "S1D_IW_GRDH_1SDV_20261101T230337_20261101T230402_005280_00A0B4_FD39_COG",
+ "steps": [
+  {
+   "step": "2-4 calibrate VV",
+   "output": "box_sigma0_VV.tif",
+   "seconds": 25.2,
+   "work_mb": 334.3,
+   "free_gb": 11.6,
+   "exit": 0
+  },
+  {
+   "step": "2-4 calibrate VV, noise kept",
+   "output": "box_sigma0n_VV.tif",
+   "seconds": 21.5,
+   "work_mb": 666.9,
+   "free_gb": 11.3,
+   "exit": 0
+  },
+  {
+   "step": "2-4 calibrate VH",
+   "output": "box_sigma0_VH.tif",
+   "seconds": 24.1,
+   "work_mb": 950.9,
+   "free_gb": 11.0,
+   "exit": 0
+  },
+  {
+   "step": "2-4 calibrate VH, noise kept",
+   "output": "box_sigma0n_VH.tif",
+   "seconds": 20.4,
+   "work_mb": 1284.4,
+   "free_gb": 10.7,
+   "exit": 0
+  },
+  {
+   "step": "5 georeference sigma0_VV",
+   "output": "utm_sigma0_VV.tif",
+   "seconds": 6.7,
+   "work_mb": 1519.1,
+   "free_gb": 10.5,
+   "exit": 0
+  },
+  {
+   "step": "5 georeference sigma0_VH",
+   "output": "utm_sigma0_VH.tif",
+   "seconds": 7.8,
+   "work_mb": 1716.6,
+   "free_gb": 10.3,
+   "exit": 0
+  },
+  {
+   "step": "5 georeference sigma0n_VV",
+   "output": "utm_sigma0n_VV.tif",
+   "seconds": 6.3,
+   "work_mb": 1948.9,
+   "free_gb": 10.0,
+   "exit": 0
+  },
+  {
+   "step": "5 georeference sigma0n_VH",
+   "output": "utm_sigma0n_VH.tif",
+   "seconds": 6.3,
+   "work_mb": 2179.4,
+   "free_gb": 9.8,
+   "exit": 0
+  },
+  {
+   "step": "6 land to UTM",
+   "output": "land_utm.gpkg",
+   "seconds": 0.0,
+   "work_mb": 2179.6,
+   "free_gb": 9.8,
+   "exit": 0
+  },
+  {
+   "step": "6 land mask",
+   "output": "land.tif",
+   "seconds": 0.2,
+   "work_mb": 2179.6,
+   "free_gb": 9.8,
+   "exit": 0
+  },
+  {
+   "step": "6 distance from land",
+   "output": "distance.tif",
+   "seconds": 3.0,
+   "work_mb": 2185.0,
+   "free_gb": 9.8,
+   "exit": 0
+  },
+  {
+   "step": "8 detect",
+   "output": "score.tif",
+   "seconds": 15.8,
+   "work_mb": 2428.4,
+   "free_gb": 9.6,
+   "exit": 0
+  },
+  {
+   "step": "9 points",
+   "output": null,
+   "seconds": 4.6,
+   "work_mb": 2428.5,
+   "free_gb": 9.6,
+   "exit": 0
+  }
+ ],
+ "seconds_total": 141.9,
+ "points": 47,
+ "finished": "2026-12-09T09:13:27+00:00",
+ "work_mb_peak": 2428.5
+}

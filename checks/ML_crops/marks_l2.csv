@@ -1,0 +1,1051 @@
+crop,class,note
+C1,nothing,
+C2,nothing,
+C3,uncertain,bright spot within diffuse diagonal streak
+C4,target,small spot VV and VH
+C5,nothing,
+C6,uncertain,faint VH spot in brighter VV patch
+C7,uncertain,faint spot at lower cell edge
+C8,nothing,
+C9,target,bright VV spot on dark sea
+C10,nothing,
+C11,target,VH spot with faint VV
+C12,target,spot VV and VH
+C13,nothing,
+C14,uncertain,VH spot near VV linear front edge
+C15,nothing,
+C16,target,spot VV and VH
+C17,nothing,
+C18,target,bright VV spot faint VH
+C19,uncertain,diffuse VV blob on dark sea
+C20,nothing,
+C21,nothing,
+C22,target,compact VV spot in mottled sea
+C23,target,elongated VH spot
+C24,nothing,
+C25,nothing,
+C26,uncertain,VV bright spot with faint diagonal tail
+C27,uncertain,VV short bright streaks in line
+C28,nothing,
+C29,uncertain,large cluster of bright blobs
+C30,nothing,
+C31,uncertain,diffuse faint blob VV and VH
+C32,target,VH spot
+C33,nothing,
+C34,nothing,diffuse VV patch only
+C35,target,compact VV blob on dark sea
+C36,target,bright VV spot
+C37,nothing,
+C38,uncertain,diffuse brighter VV blob
+C39,nothing,
+C40,nothing,
+C41,nothing,
+C42,nothing,
+C43,nothing,
+C44,nothing,
+C45,nothing,
+C46,nothing,
+C47,uncertain,faint VV spot VH spot near cell edge
+C48,target,bright VV spot
+C49,target,VV spot faint VH
+C50,target,elongated VV spot on dark sea
+C51,target,spot VV and VH
+C52,target,compact VV spot
+C53,nothing,
+C54,nothing,
+C55,uncertain,faint VV spot in diffuse brightening
+C56,nothing,
+C57,nothing,
+C58,uncertain,faint VV linear feature
+C59,nothing,
+C60,nothing,
+C61,uncertain,diffuse VV blob on dark sea
+C62,nothing,
+C63,nothing,
+C64,nothing,
+C65,nothing,
+C66,target,VV spot and elongated VH
+C67,uncertain,diffuse faint VV blob
+C68,nothing,
+C69,target,bright elongated VV with side streaks
+C70,nothing,large bright patch
+C71,uncertain,faint diffuse VV blob with core
+C72,uncertain,faint diffuse VV blob
+C73,target,spot VV and VH
+C74,nothing,
+C75,nothing,
+C76,uncertain,weak coincident spot VV and VH
+C77,nothing,
+C78,nothing,large diffuse VV patch
+C79,nothing,
+C80,nothing,
+C81,nothing,
+C82,nothing,
+C83,nothing,
+C84,nothing,
+C85,target,spot VV and VH
+C86,nothing,
+C87,target,VV spot faint VH
+C88,nothing,
+C89,nothing,large bright patch
+C90,uncertain,diffuse vertical VV streak
+C91,nothing,
+C92,uncertain,curved bright VV filament crossing cell
+C93,target,VV spot
+C94,target,VV spot with VH blob
+C95,uncertain,curved hook shapes in VV
+C96,target,bright VV core with parallel streaks
+C97,nothing,
+C98,uncertain,diffuse VV patch with faint core
+C99,nothing,
+C100,nothing,
+C101,target,elongated spot VV and VH
+C102,nothing,
+C103,nothing,
+C104,nothing,
+C105,nothing,swath edge
+C106,nothing,
+C107,nothing,
+C108,nothing,
+C109,target,compact VV spot on dark sea
+C110,nothing,
+C111,nothing,
+C112,nothing,
+C113,uncertain,faint elongated VV with diffuse VH
+C114,nothing,vertical bright band crossing cell
+C115,nothing,
+C116,target,VV spot faint VH
+C117,nothing,
+C118,nothing,
+C119,uncertain,bright VV blob cluster in brighter area
+C120,target,VH spot with faint VV
+C121,target,VV spot
+C122,target,compact VV blob beside faint patch
+C123,target,elongated VV spot and VH spot
+C124,nothing,
+C125,nothing,
+C126,nothing,bright patch outside cell
+C127,uncertain,diffuse VV blob with streak
+C128,nothing,bright patch
+C129,nothing,
+C130,target,elongated VV spot
+C131,nothing,diffuse bright patch
+C132,nothing,
+C133,nothing,
+C134,uncertain,faint diffuse round VV blob
+C135,target,bright VV blob
+C136,uncertain,faint VV spot in brighter band
+C137,nothing,
+C138,nothing,
+C139,nothing,
+C140,nothing,bright patch
+C141,target,small spot VV and VH
+C142,nothing,
+C143,nothing,
+C144,target,elongated VH spot
+C145,uncertain,long bright VV linear streak through cell
+C146,nothing,
+C147,nothing,
+C148,nothing,diffuse curved VV filament
+C149,nothing,
+C150,nothing,
+C151,nothing,
+C152,nothing,
+C153,nothing,large bright patch
+C154,nothing,
+C155,nothing,
+C156,nothing,
+C157,nothing,large diffuse VV patch
+C158,uncertain,diffuse VV blob without clear core
+C159,nothing,
+C160,nothing,
+C161,target,VH spot faint VV
+C162,nothing,swath edge
+C163,target,VV spot on dark sea
+C164,nothing,
+C165,nothing,
+C166,target,VV blob with core
+C167,nothing,
+C168,nothing,
+C169,target,elongated spot VH and VV
+C170,nothing,
+C171,target,bright VH spot with VV spot
+C172,nothing,
+C173,nothing,
+C174,nothing,swath edge
+C175,target,bright VV cross shape
+C176,nothing,
+C177,target,VV spot
+C178,nothing,
+C179,nothing,
+C180,nothing,
+C181,uncertain,faint VH spot
+C182,target,compact round VV blob
+C183,nothing,
+C184,uncertain,VV blob among diffuse patches
+C185,nothing,
+C186,nothing,
+C187,nothing,bright patch
+C188,nothing,
+C189,nothing,
+C190,nothing,
+C191,target,bright VV spot
+C192,uncertain,faint VV linear streak with VH spot
+C193,uncertain,diffuse VV swirl patch with brighter part
+C194,target,elongated VH spot
+C195,target,bright VV spot
+C196,target,elongated VV spot with faint cross
+C197,nothing,
+C198,nothing,
+C199,nothing,diffuse VV patch
+C200,nothing,
+C201,nothing,diagonal bright band
+C202,nothing,
+C203,nothing,
+C204,nothing,
+C205,nothing,
+C206,uncertain,patchy diffuse VV blobs
+C207,target,VV blob with brighter core
+C208,nothing,
+C209,nothing,
+C210,nothing,
+C211,target,VV spot
+C212,nothing,bright patch
+C213,target,bright VV spot
+C214,target,elongated VV spot
+C215,target,VV spot on dark sea
+C216,target,VV spot on dark sea
+C217,nothing,
+C218,nothing,
+C219,nothing,
+C220,uncertain,faint coincident spot VV and VH
+C221,target,bright VH spot with VV
+C222,nothing,
+C223,nothing,
+C224,nothing,
+C225,uncertain,faint VH spot only
+C226,target,elongated VV spot
+C227,target,VV spot on dark sea
+C228,nothing,swath edge
+C229,target,bright VV blob
+C230,target,bright elongated VV spot
+C231,target,spot VV and VH
+C232,nothing,
+C233,uncertain,faint vertical VV line segment
+C234,nothing,diagonal bright band
+C235,target,elongated VV spot on dark sea
+C236,target,bright VV spot
+C237,nothing,
+C238,uncertain,bright spot on diagonal VV streak
+C239,uncertain,vertical VV linear feature with bright segments
+C240,nothing,
+C241,target,VV spot on dark sea
+C242,target,cross shaped VV blob
+C243,nothing,
+C244,nothing,
+C245,target,small faint VV and VH spot
+C246,nothing,
+C247,target,bright VV cluster with VH spot
+C248,nothing,
+C249,nothing,
+C250,nothing,
+C251,uncertain,brighter blob within diagonal VV band
+C252,nothing,
+C253,nothing,
+C254,target,bright VV spot
+C255,uncertain,diffuse VV blob
+C256,nothing,
+C257,uncertain,faint VH spot
+C258,nothing,bright blob at swath edge outside cell
+C259,nothing,
+C260,nothing,
+C261,nothing,
+C262,uncertain,brighter part of diffuse VV band
+C263,uncertain,faint small VV blob
+C264,uncertain,diffuse VV blob
+C265,target,bright VV spot
+C266,nothing,
+C267,uncertain,diffuse VV streak at swath edge
+C268,nothing,
+C269,nothing,
+C270,nothing,
+C271,nothing,
+C272,uncertain,VV spot at end of faint line
+C273,nothing,
+C274,target,spot VV and VH
+C275,target,spot VV and VH among other spots
+C276,uncertain,faint VV blob
+C277,nothing,
+C278,uncertain,bright spot just below cell with faint trail into cell
+C279,target,VH spot
+C280,uncertain,faint VH spot
+C281,nothing,
+C282,nothing,
+C283,uncertain,diffuse VV blob
+C284,nothing,bright patch
+C285,nothing,
+C286,nothing,
+C287,uncertain,faint vertical line in VV and VH
+C288,nothing,
+C289,target,elongated VH spot faint VV
+C290,target,elongated VH spot faint VV
+C291,nothing,
+C292,uncertain,faint spot VV and VH
+C293,nothing,
+C294,target,bright VV spot
+C295,nothing,diffuse VV patch
+C296,target,spot VV and VH
+C297,nothing,
+C298,nothing,
+C299,nothing,
+C300,nothing,
+C301,nothing,
+C302,uncertain,bright spot above cell with VH trail into cell
+C303,nothing,
+C304,nothing,
+C305,nothing,
+C306,target,VV spot on dark sea
+C307,nothing,
+C308,uncertain,diffuse VV patch
+C309,target,VH spot
+C310,nothing,
+C311,nothing,
+C312,nothing,
+C313,target,bright VV spot among others
+C314,nothing,
+C315,nothing,
+C316,uncertain,small bright dots inside bright patch
+C317,nothing,
+C318,nothing,
+C319,nothing,
+C320,nothing,
+C321,target,small VV spot on dark sea
+C322,nothing,
+C323,nothing,
+C324,target,VV spot on dark sea
+C325,nothing,
+C326,uncertain,diffuse VV patch with brighter part
+C327,nothing,
+C328,target,VV spot
+C329,nothing,
+C330,nothing,
+C331,nothing,
+C332,target,VV spot on dark sea
+C333,nothing,
+C334,target,VV spot on dark sea
+C335,nothing,
+C336,nothing,
+C337,target,bright elongated VV spot
+C338,nothing,
+C339,nothing,
+C340,nothing,
+C341,nothing,
+C342,target,VH spot faint VV
+C343,nothing,
+C344,uncertain,VV spot within patchy diffuse shapes
+C345,target,VH spot
+C346,target,VH spot
+C347,target,elongated VH with faint VV
+C348,target,bright VV blob
+C349,uncertain,diagonal VV streak through cell
+C350,target,bright VH spot
+C351,nothing,
+C352,nothing,
+C353,nothing,
+C354,nothing,diagonal diffuse band
+C355,uncertain,small faint VV spot
+C356,uncertain,diffuse VV blob with tail
+C357,uncertain,vertical bright VV streaks
+C358,nothing,
+C359,nothing,
+C360,nothing,
+C361,target,spot VV and VH
+C362,target,bright VV spot with nearby streaks
+C363,nothing,
+C364,uncertain,faint spot VV and VH
+C365,nothing,
+C366,target,VH spot
+C367,nothing,
+C368,nothing,
+C369,nothing,
+C370,nothing,
+C371,uncertain,faint vertical line VV and VH
+C372,nothing,
+C373,nothing,diffuse VV patch
+C374,nothing,
+C375,target,VV spot faint VH
+C376,nothing,
+C377,target,bright elongated VH spot
+C378,nothing,large diffuse VV patch
+C379,target,small elongated VV spot
+C380,uncertain,faint diffuse round VV blob
+C381,target,VH spot
+C382,target,spot VV and VH
+C383,target,VV spot on dark sea
+C384,target,bright VV blob
+C385,target,small diagonal VV streak on dark sea
+C386,nothing,
+C387,uncertain,faint elongated VV brightening
+C388,target,elongated VV spot with VH spot
+C389,nothing,
+C390,nothing,diffuse curved VV patch
+C391,target,elongated VH spot faint VV
+C392,nothing,
+C393,uncertain,vertical streak VV and VH
+C394,nothing,
+C395,uncertain,faint VV blob
+C396,nothing,bright patch
+C397,nothing,
+C398,target,bright VV blob
+C399,nothing,
+C400,nothing,
+C401,nothing,
+C402,nothing,
+C403,nothing,
+C404,nothing,
+C405,nothing,bright patch
+C406,nothing,
+C407,nothing,
+C408,target,small VV streak on dark sea
+C409,nothing,
+C410,target,bright VV spot
+C411,nothing,
+C412,nothing,
+C413,nothing,
+C414,target,bright VV blob
+C415,nothing,
+C416,uncertain,diffuse double blob in VH only
+C417,target,bright VV spot with VH spot
+C418,nothing,
+C419,nothing,
+C420,nothing,diffuse diagonal VV patch
+C421,target,VV spot on dark sea
+C422,uncertain,diffuse star shaped VV patch
+C423,nothing,large irregular diffuse VV patch
+C424,uncertain,curved VV filament through cell
+C425,target,spot VV and VH
+C426,uncertain,diffuse elongated VV blob
+C427,nothing,
+C428,nothing,
+C429,nothing,
+C430,nothing,
+C431,nothing,
+C432,uncertain,two diffuse VV blobs
+C433,target,spot VV and VH
+C434,target,VV spot on dark sea
+C435,target,small faint VV spot on dark sea
+C436,uncertain,diffuse VV blob
+C437,nothing,
+C438,nothing,
+C439,target,VV spot
+C440,nothing,
+C441,target,VH spot faint VV
+C442,nothing,bright patch
+C443,uncertain,diffuse VV blob
+C444,nothing,
+C445,nothing,diffuse VV patch
+C446,nothing,elongated diffuse VV band
+C447,target,elongated VH spot faint VV
+C448,target,spot VV and VH
+C449,nothing,
+C450,nothing,
+C451,nothing,
+C452,nothing,
+C453,nothing,
+C454,target,bright elongated VV spot near patch edge
+C455,nothing,
+C456,nothing,large diffuse VV patch
+C457,nothing,
+C458,target,elongated VV spot on dark sea
+C459,nothing,
+C460,nothing,
+C461,uncertain,bright target below cell with VH trail into cell
+C462,nothing,
+C463,nothing,
+C464,nothing,
+C465,nothing,
+C466,nothing,
+C467,target,VV spot on dark sea
+C468,uncertain,faint curved VV shapes
+C469,target,VV spot elongated VH
+C470,target,bright elongated VV spot
+C471,target,elongated VV spot on dark sea
+C472,nothing,bright patch
+C473,target,VH spot
+C474,target,cross shaped VV blob
+C475,target,elongated VV spot
+C476,nothing,
+C477,uncertain,diffuse VV blob
+C478,nothing,
+C479,target,elongated spot VV and VH
+C480,nothing,
+C481,nothing,
+C482,uncertain,spot VV and VH at top edge of cell
+C483,target,VV spot on dark sea
+C484,nothing,
+C485,nothing,
+C486,nothing,
+C487,nothing,
+C488,uncertain,faint VV spot
+C489,target,bright elongated VV spot
+C490,uncertain,diffuse VV blob
+C491,target,VV spot on dark sea
+C492,nothing,
+C493,target,elongated VV spot faint VH
+C494,target,cross shaped VV with elongated VH
+C495,nothing,
+C496,uncertain,diagonal VV streak
+C497,nothing,
+C498,nothing,
+C499,nothing,diffuse VV patch
+C500,target,VH spot faint VV
+C501,target,elongated VV spot faint VH
+C502,nothing,
+C503,nothing,
+C504,target,small VV spot on dark sea
+C505,nothing,
+C506,nothing,
+C507,nothing,diffuse VV patch
+C508,target,VH spot
+C509,nothing,
+C510,nothing,
+C511,nothing,bright target outside cell
+C512,nothing,bright band
+C513,nothing,vertical diffuse band
+C514,nothing,
+C515,uncertain,elongated diffuse VV blob
+C516,target,VH spot faint VV
+C517,nothing,bright patch
+C518,nothing,
+C519,target,tiny VV spot on dark sea
+C520,target,small VV spot on dark sea
+C521,nothing,Y shaped diffuse VV band
+C522,nothing,
+C523,uncertain,VV spot within patchy diffuse area
+C524,target,VH spot with elongated VV
+C525,nothing,diffuse VV patch
+C526,nothing,
+C527,target,VH spot faint VV
+C528,nothing,
+C529,target,VV spot on dark sea
+C530,target,bright VV cluster with VH spots
+C531,nothing,
+C532,nothing,bright patch
+C533,target,spot VV and VH
+C534,nothing,
+C535,nothing,diffuse VV patch
+C536,nothing,
+C537,uncertain,diffuse elongated VV blob
+C538,nothing,bright spot outside cell
+C539,nothing,
+C540,nothing,
+C541,nothing,
+C542,nothing,diagonal bright band
+C543,nothing,
+C544,uncertain,diffuse elongated VV blob
+C545,target,VH spot faint VV
+C546,nothing,large diffuse VV patch
+C547,nothing,
+C548,uncertain,diffuse round VV blob
+C549,nothing,
+C550,target,VV spot on dark sea
+C551,nothing,
+C552,nothing,bright patch
+C553,nothing,
+C554,uncertain,VV spot on diffuse diagonal streak
+C555,nothing,
+C556,nothing,bright patch
+C557,nothing,
+C558,uncertain,diagonal VV line with faint VH spot
+C559,target,elongated VH spot faint VV
+C560,uncertain,faint VV spot in diffuse shape
+C561,nothing,diffuse VV patch
+C562,nothing,
+C563,uncertain,faint coincident spot VV and VH
+C564,target,elongated VV spot
+C565,target,long bright diagonal feature in VV and VH
+C566,nothing,
+C567,nothing,
+C568,target,elongated VH spot faint VV
+C569,nothing,VV spot just outside cell
+C570,nothing,
+C571,nothing,
+C572,nothing,
+C573,nothing,
+C574,nothing,
+C575,target,bright elongated VV spot
+C576,nothing,
+C577,uncertain,faint diffuse brightening VV and VH
+C578,target,star shaped VV blob on dark sea
+C579,nothing,
+C580,uncertain,faint small VV blob
+C581,nothing,diffuse horizontal VV band
+C582,nothing,large diffuse VV patch
+C583,nothing,
+C584,nothing,
+C585,target,VH spot faint VV
+C586,nothing,bright band
+C587,nothing,
+C588,nothing,
+C589,nothing,
+C590,uncertain,beaded diagonal VV line through cell
+C591,uncertain,bright VV core on long thin line
+C592,target,elongated VV spot with VH
+C593,nothing,
+C594,nothing,bright patch
+C595,uncertain,diffuse elongated VV blob
+C596,target,spot VV and VH
+C597,nothing,diffuse VV patch
+C598,uncertain,large bright VH structure with VV streak
+C599,nothing,bright diagonal band
+C600,nothing,
+C601,nothing,
+C602,nothing,
+C603,nothing,
+C604,nothing,
+C605,target,sharp VV spot in faint patch
+C606,nothing,
+C607,nothing,
+C608,target,small elongated VV spot
+C609,nothing,diffuse VV patch
+C610,nothing,
+C611,uncertain,faint double VV blob
+C612,uncertain,bright VV segment on long line
+C613,nothing,bright textured sea
+C614,nothing,
+C615,target,bright VV spot on dark sea
+C616,nothing,
+C617,nothing,
+C618,target,bright VV spot
+C619,nothing,
+C620,nothing,
+C621,nothing,very bright target below cell outside
+C622,nothing,
+C623,nothing,
+C624,nothing,
+C625,nothing,
+C626,nothing,
+C627,nothing,
+C628,nothing,curved bright VV band
+C629,nothing,
+C630,nothing,
+C631,nothing,
+C632,nothing,diffuse VV patch
+C633,nothing,
+C634,target,bright VV spot
+C635,nothing,
+C636,nothing,
+C637,nothing,diffuse VV patch
+C638,nothing,small spot left of cell
+C639,nothing,
+C640,nothing,
+C641,nothing,
+C642,nothing,bright patch
+C643,nothing,
+C644,uncertain,very bright target below cell with VH plume into cell
+C645,target,small elongated VV spot
+C646,nothing,
+C647,target,elongated VV spot
+C648,uncertain,very faint VV speck at cell edge
+C649,nothing,
+C650,nothing,
+C651,nothing,diffuse VV patch
+C652,target,elongated spot VV and VH
+C653,target,bright VH spot faint VV
+C654,uncertain,faint diffuse VV spot
+C655,nothing,bright patch
+C656,uncertain,diffuse curved VV streaks
+C657,nothing,
+C658,target,faint elongated spot VV and VH
+C659,nothing,
+C660,nothing,swath edge
+C661,target,VV spot on dark sea
+C662,target,VV spot faint VH
+C663,nothing,
+C664,target,VH spot faint VV
+C665,nothing,
+C666,target,bright VV spot
+C667,nothing,
+C668,uncertain,faint VV blob
+C669,target,bright VV streak cluster
+C670,target,small VV spot on dark sea
+C671,nothing,
+C672,nothing,bright patch
+C673,target,spot VV and VH
+C674,target,VH spot faint VV
+C675,nothing,bright patch
+C676,uncertain,diffuse VV blob with brighter part
+C677,uncertain,uniform rectangular VH block no VV
+C678,uncertain,diffuse elongated VV blob
+C679,target,VH spot faint VV
+C680,nothing,
+C681,nothing,
+C682,nothing,
+C683,nothing,bright band
+C684,nothing,
+C685,nothing,
+C686,nothing,
+C687,uncertain,bright VV segment on diagonal line
+C688,uncertain,diffuse VV blob
+C689,target,elongated spot VV and VH
+C690,nothing,
+C691,nothing,
+C692,nothing,
+C693,nothing,
+C694,nothing,
+C695,nothing,diffuse VV patch
+C696,uncertain,large elongated bright VH structure
+C697,target,elongated VV spot on dark sea
+C698,target,VV spot
+C699,nothing,diffuse VV patch
+C700,nothing,diffuse VV patch
+C701,target,bright VH spot
+C702,nothing,
+C703,target,H shaped VV streaks with VH spot
+C704,target,elongated spot VV and VH
+C705,uncertain,faint diagonal VV streak in diffuse area
+C706,nothing,
+C707,nothing,
+C708,nothing,
+C709,nothing,
+C710,nothing,spots outside cell
+C711,nothing,
+C712,nothing,diffuse VV band
+C713,nothing,
+C714,nothing,
+C715,nothing,
+C716,nothing,bright patch
+C717,nothing,
+C718,nothing,
+C719,uncertain,faint vertical VV line with VH spot
+C720,nothing,
+C721,uncertain,faint VV ring shape and faint VH spot
+C722,nothing,
+C723,uncertain,faint VH streak inside diffuse VV patch
+C724,uncertain,diffuse VV blob
+C725,nothing,
+C726,nothing,
+C727,nothing,bright patch
+C728,nothing,
+C729,nothing,
+C730,nothing,
+C731,nothing,
+C732,nothing,striped diffuse VV shape
+C733,uncertain,diffuse VV blob
+C734,nothing,
+C735,nothing,
+C736,nothing,
+C737,uncertain,diffuse triangular VV blob
+C738,target,bright elongated VV spot
+C739,uncertain,diffuse round VV blob
+C740,nothing,
+C741,target,faint elongated spot VV and VH
+C742,nothing,
+C743,nothing,
+C744,uncertain,diagonal VV streak
+C745,nothing,bright patch
+C746,target,bright elongated VH spot
+C747,nothing,
+C748,target,small spot VV and VH
+C749,nothing,
+C750,nothing,
+C751,nothing,
+C752,nothing,
+C753,nothing,
+C754,target,VH spot faint VV
+C755,uncertain,diffuse round VV patch
+C756,target,diagonal VV streak with VH spot
+C757,nothing,
+C758,uncertain,diffuse round VV blob
+C759,nothing,
+C760,target,small VH spot
+C761,nothing,
+C762,nothing,
+C763,nothing,
+C764,uncertain,large elongated bright VH structure
+C765,target,small elongated VV spot
+C766,target,bright VV blob
+C767,nothing,
+C768,nothing,bright patch
+C769,nothing,
+C770,target,VV spot on dark sea
+C771,uncertain,brighter VV segment along faint vertical line
+C772,nothing,
+C773,nothing,
+C774,nothing,bright patch
+C775,nothing,
+C776,target,spot VV and VH
+C777,target,VH spot faint VV
+C778,target,elongated VH streak with faint VV
+C779,nothing,bright patch
+C780,nothing,
+C781,nothing,
+C782,nothing,
+C783,nothing,patchy diffuse VV
+C784,nothing,
+C785,target,VV spot
+C786,nothing,bright band
+C787,nothing,
+C788,nothing,
+C789,nothing,
+C790,target,elongated VV spot with VH blob
+C791,target,spot VV and VH
+C792,target,VV blob with diffuse VH
+C793,target,VV spot elongated VH
+C794,nothing,
+C795,target,VH spot faint VV
+C796,nothing,
+C797,uncertain,faint diffuse VV brightening
+C798,nothing,
+C799,target,VH spot
+C800,nothing,diffuse VV patch
+C801,nothing,bright patch
+C802,nothing,
+C803,nothing,diffuse streaky VV patch
+C804,nothing,
+C805,uncertain,very bright large elongated object exceeding size range
+C806,nothing,
+C807,target,small VV spot on dark sea
+C808,uncertain,faint VV spot in diffuse patch
+C809,target,VH spot faint VV
+C810,nothing,
+C811,uncertain,large bright VH streak through cell
+C812,nothing,
+C813,uncertain,faint VV spots in diffuse vertical patch
+C814,nothing,
+C815,nothing,
+C816,nothing,
+C817,nothing,diffuse VV patch
+C818,nothing,
+C819,nothing,
+C820,target,VV spot faint VH
+C821,target,spot VV and VH
+C822,nothing,
+C823,nothing,
+C824,target,bright VV spot
+C825,nothing,
+C826,target,bright elongated VH spot
+C827,nothing,
+C828,nothing,diffuse VV patch
+C829,nothing,
+C830,nothing,
+C831,nothing,bright patch
+C832,uncertain,faint diffuse VV blob
+C833,target,elongated vertical VV feature
+C834,target,elongated VV spot
+C835,uncertain,faint small curved VV streak
+C836,uncertain,long curved VV filament through cell
+C837,nothing,
+C838,nothing,
+C839,uncertain,diagonal VV streak
+C840,nothing,
+C841,nothing,
+C842,nothing,diffuse VV ring patch
+C843,nothing,
+C844,target,VV spot faint VH
+C845,nothing,
+C846,nothing,
+C847,uncertain,faint patchy VV blobs
+C848,nothing,
+C849,nothing,
+C850,nothing,
+C851,uncertain,faint VH spot
+C852,uncertain,two parallel diffuse VV streaks
+C853,uncertain,diagonal diffuse streak VV and VH with brighter segments
+C854,target,elongated VV spot
+C855,target,VV spot faint VH
+C856,nothing,
+C857,target,small elongated VV with faint VH
+C858,target,spot VV and VH
+C859,nothing,
+C860,target,VV spot on dark sea
+C861,nothing,
+C862,nothing,
+C863,nothing,bright patch
+C864,target,bright elongated VV streaks
+C865,target,compact VV blob on dark sea
+C866,nothing,
+C867,nothing,
+C868,nothing,
+C869,nothing,
+C870,nothing,
+C871,target,spot VV and VH
+C872,uncertain,faint VV spot in diffuse patch
+C873,target,VV spot on dark sea
+C874,nothing,diffuse VV patch
+C875,nothing,
+C876,uncertain,large very bright VH band through cell
+C877,target,compact VV blob on dark sea
+C878,uncertain,diffuse elongated VV blob
+C879,uncertain,large bright elongated VH structure
+C880,target,elongated spot VV and VH
+C881,nothing,
+C882,nothing,diffuse triangular VV patch
+C883,nothing,
+C884,nothing,
+C885,nothing,diffuse VV patch
+C886,nothing,
+C887,uncertain,spots aligned on faint diagonal line
+C888,target,bright VH spot
+C889,target,small VV spot
+C890,target,VV spot faint VH
+C891,nothing,diffuse diagonal VV band
+C892,nothing,
+C893,nothing,
+C894,uncertain,diffuse VV blob
+C895,uncertain,long vertical VH line crossing crop
+C896,nothing,
+C897,nothing,diffuse VV patch
+C898,nothing,
+C899,target,VH spot faint VV
+C900,nothing,diffuse VV patch
+C901,nothing,diffuse VV patch
+C902,target,spot VV and VH
+C903,nothing,bright patch
+C904,uncertain,faint diffuse spot VV and VH
+C905,target,VV spot
+C906,nothing,
+C907,target,VV spot on dark sea
+C908,nothing,
+C909,nothing,
+C910,nothing,
+C911,nothing,
+C912,nothing,
+C913,nothing,bright patch
+C914,nothing,
+C915,nothing,
+C916,nothing,
+C917,nothing,
+C918,nothing,
+C919,nothing,
+C920,nothing,
+C921,nothing,
+C922,uncertain,faint elongated VH streak
+C923,nothing,
+C924,uncertain,diffuse round VV blob
+C925,nothing,
+C926,nothing,
+C927,target,small elongated VV spot on dark sea
+C928,target,bright VV spot
+C929,target,VH spot faint VV
+C930,uncertain,faint elongated VH spot
+C931,uncertain,curved diffuse VV streak
+C932,nothing,
+C933,target,VH spot faint VV
+C934,nothing,
+C935,uncertain,curved VV line through cell
+C936,nothing,
+C937,nothing,
+C938,nothing,
+C939,nothing,
+C940,target,VV spot on dark sea
+C941,nothing,bright patch
+C942,nothing,
+C943,uncertain,long vertical line VV and VH with bright segments
+C944,target,spot VV and VH
+C945,uncertain,faint VV blob in brighter patch
+C946,target,VV spot on dark sea
+C947,nothing,
+C948,nothing,
+C949,nothing,
+C950,nothing,
+C951,nothing,
+C952,nothing,
+C953,target,elongated VV spot on dark sea
+C954,nothing,
+C955,nothing,
+C956,uncertain,bright VH plume through cell with bright spot below cell
+C957,nothing,diffuse VV patch
+C958,nothing,
+C959,uncertain,faint VV spot
+C960,uncertain,diffuse round VV blob
+C961,uncertain,diffuse elongated VV blob
+C962,nothing,
+C963,nothing,
+C964,target,small VV spot
+C965,nothing,
+C966,uncertain,bright VV bulge at swath edge
+C967,uncertain,diffuse VV blobs
+C968,target,bright elongated VV core on faint line
+C969,nothing,
+C970,nothing,
+C971,uncertain,bright target below cell with VH trail into cell
+C972,nothing,bright band
+C973,nothing,
+C974,target,vertical VH streak with faint VV
+C975,nothing,
+C976,nothing,
+C977,uncertain,faint diffuse VV brightening
+C978,uncertain,elongated faint streak VV and VH
+C979,nothing,
+C980,nothing,
+C981,nothing,
+C982,nothing,diffuse faint VV patch
+C983,target,VV spot on dark sea
+C984,nothing,
+C985,nothing,diffuse patch mostly below cell
+C986,nothing,
+C987,uncertain,diffuse elongated VV blob
+C988,nothing,diffuse VV patch
+C989,nothing,
+C990,nothing,
+C991,nothing,
+C992,target,small VV spot on dark sea
+C993,uncertain,faint VV spot in diffuse patch
+C994,nothing,
+C995,target,blob VV and VH
+C996,nothing,
+C997,nothing,
+C998,target,elongated VV spot
+C999,nothing,
+C1000,nothing,
+C1001,uncertain,diffuse VV blob
+C1002,nothing,
+C1003,target,bright elongated VH spot with VV spot
+C1004,nothing,
+C1005,target,VV spot on dark sea
+C1006,uncertain,diffuse VV blob
+C1007,nothing,
+C1008,nothing,
+C1009,nothing,diffuse VV patch
+C1010,nothing,
+C1011,nothing,
+C1012,nothing,
+C1013,nothing,bright patch
+C1014,nothing,bright patch
+C1015,target,small VV spot on dark sea
+C1016,target,spot VV and VH
+C1017,uncertain,faint VH cluster
+C1018,nothing,bright patch
+C1019,nothing,bright band
+C1020,nothing,
+C1021,nothing,
+C1022,target,bright VV spot
+C1023,target,small faint spot VV and VH
+C1024,target,VV spot
+C1025,nothing,
+C1026,uncertain,faint spot VV and VH
+C1027,nothing,
+C1028,uncertain,faint VV spot
+C1029,nothing,swath edge diffuse patch
+C1030,nothing,
+C1031,uncertain,very bright large object with sidelobe streaks exceeding size range
+C1032,nothing,
+C1033,nothing,diffuse triangular VV patch
+C1034,nothing,
+C1035,target,small VV spot on dark sea
+C1036,target,faint VV spot with VH spot
+C1037,uncertain,diffuse VV blobs near swath edge
+C1038,uncertain,VV blob at end of curved filament
+C1039,target,VV spot on dark sea
+C1040,nothing,
+C1041,uncertain,cluster of large bright blobs
+C1042,nothing,
+C1043,nothing,
+C1044,target,elongated VV spot on dark sea
+C1045,target,bright elongated VV spot faint VH
+C1046,nothing,
+C1047,nothing,
+C1048,nothing,diffuse VV patch
+C1049,nothing,diffuse VV patch
+C1050,target,VV spot pair

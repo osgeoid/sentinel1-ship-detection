@@ -1,0 +1,13 @@
+# How to cite this tutorial. GitHub shows a "Cite this repository" button from this file.
+# tools/init_tutorial.py fills in the title, authors and URLs; add a DOI once you have one (e.g. Zenodo).
+cff-version: 1.2.0
+message: "If you use this tutorial, please cite it as below."
+type: software
+title: "Ship detection with Sentinel-1"
+authors:
+  - name: "Benny Istanto"
+repository-code: "https://github.com/osgeoid/sentinel1-ship-detection"
+url: "https://osgeo.id/sentinel1-ship-detection/"
+license:
+  - MPL-2.0
+  - CC-BY-4.0

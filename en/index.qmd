@@ -1,0 +1,137 @@
+---
+title: "Ship detection with Sentinel-1"
+description: "Find ships in Sentinel-1 radar images of the Strait of Malacca with GDAL and Python, run it every day on GitHub Actions, and publish the result as a web map."
+toc: false
+---
+
+# Ship detection with Sentinel-1
+
+![Sentinel-1, VV, 22 July 2026 at 11:33 UTC: the northern part of the box, about 100 by 29 km. Green: points of the classic method. Pink: points only the lower threshold found, filled by their shape score (Chapter 5).](../assets/hero/hero.webp){.hero fig-alt="A dark radar image of open sea with lighter patches of wind, scattered with green dots and pink dots and rings that mark bright objects; most of them lie in the west and the east of the strip."}
+
+A radar satellite passes over the Strait of Malacca about every six days, by day or by night, through cloud. On its
+images, ships are bright points on a dark sea. This tutorial follows one box of sea, about 100 by 72 km off the coast of
+Riau, from a single radar image to a map that updates itself: you calibrate the image, put it on the map, find the
+bright points, measure how good the detection is, and then let GitHub run the same steps twice a day and publish
+the result.
+
+The bright points are found in two ways, side by side. The **classic** method is a statistical test: a pixel counts
+when it stands out far enough from the sea around it. The second method is the same test with a **lower threshold**:
+it finds weaker targets, at the cost of more points that are not targets. Chapter 5 first tries to do better with
+**machine learning**, a classifier trained on objects labelled visually that decides which weak candidates to keep,
+and shows that on these labels it does no better than the lower threshold alone. What it keeps is a **shape score**,
+a small forest on the score and the outline of each object: in a test written down before any label was made, it
+ranked the points of the lower threshold better than the score alone, as visual labellers judge them (against the
+detections of Global Fishing Watch it does not). Chapter 6 measures the methods on
+the same scenes, against objects labelled visually and against the ship detections published by Global Fishing
+Watch.
+
+The result is live: [the map](map/index.html) shows every scene since January 2025, 75 so far, with the points of
+the classic method and, in a colour of their own and shaded by their shape score, the points that only the lower
+threshold found (for the scenes up to 2026-12-07; the daily run does not include it yet).
+
+**Who it is for.** Readers who know some Python and have used a GIS. No experience with radar is needed; each step
+is explained from the numbers in the product's own files.
+
+## What this tutorial is, and is not
+
+This is a tutorial about processing radar images with free and open-source software, and about measuring how well
+a simple method works. It is not a maritime surveillance service.
+
+- **A point is a bright object on the sea, not an identified ship.** Most classic points were judged a compact bright
+  target, such as a ship, but fixed structures, buoys and other bright things also show up; how many are ships is not
+  measured. Chapter 6 measures how many points are right and how many targets are missed, for both methods, on scenes checked visually.
+- **One box, one satellite.** The method is tuned on this box of the Strait of Malacca and on Sentinel-1 IW images.
+  Other seas, other weather and other sensors can behave differently; the way of checking is what carries over.
+- **Small boats are often missed.** A boat a few metres long can be smaller than a pixel of the image. The chapters
+  say how many were missed on the checked scenes.
+- **The map can be late.** It depends on when the satellite passes, when the scene reaches the archive, and on a
+  free service that runs on a schedule.
+
+**GDAL and Python at the centre.** Each tool has its own part:
+
+| Software | What it does here |
+|------|------------------|
+| GDAL | reads the product inside its zip or over the network, puts the image on the map, masks the land, writes the images |
+| NumPy and SciPy | calibrate the image, compute the detection score, group bright pixels into objects |
+| scikit-learn | trains and tests the classifier of Chapter 5 |
+| Matplotlib | draws the figures of the chapters |
+| GitHub Actions | runs the steps twice a day on a free runner, and keeps the history of points in the repository |
+| GitHub Pages and MapLibre GL JS | publish this site and the web map |
+
+## The workflow
+
+Each arrow carries the chapter that explains that step. The frame is what the daily run does by itself, twice a day, for every new scene: the steps of Chapters 1 to 4,
+then adding the scene to the history.
+
+```{mermaid}
+%%{init: {"theme": "neutral"}}%%
+flowchart TB
+  subgraph RUN["Daily run on GitHub Actions (Ch 7)"]
+    C["Catalogue<br/>Copernicus Data Space"] -->|Ch 1| P["One scene<br/>IW GRD, VV and VH"]
+    P -->|Ch 2| B["Backscatter<br/>sigma nought, noise removed"]
+    B -->|Ch 3| M["On the map<br/>UTM 47N, 10 m"]
+    L["Land<br/>OpenStreetMap"] -->|Ch 3| K["Sea mask<br/>distance from land"]
+    M -->|Ch 4| D["Detection score<br/>sea ring around each pixel"]
+    K -->|Ch 4| D
+    D -->|Ch 4| T["Points, classic<br/>fixed threshold"]
+    T -->|Ch 7| H["History<br/>scenes, points, images"]
+  end
+  D -->|Ch 5| U["Points, lower threshold, with a shape score<br/>run apart from the daily run, for now"]
+  D -->|Ch 5| F["Classifier, random forest<br/>tested: no better than the threshold"]
+  E["Objects labelled visually"] -->|Ch 5| F
+  U -->|Ch 8| H
+  T -->|Ch 6| Q["Accuracy assessment<br/>visual labels, Global Fishing Watch"]
+  U -->|Ch 6| Q
+  F -->|Ch 6| Q
+  H -->|Ch 8| W["Web map<br/>GitHub Pages"]
+  W -->|Ch 9| O["Monitoring and maintenance<br/>of the daily run: records, limits, keys"]
+  style RUN fill:#f4f8f6,stroke:#5b8c7a,color:#1d3b33
+```
+
+## Chapters
+
+{{< include _chapters.md >}}
+
+Chapters 1 to 4 take one scene from the archive to a list of points with the classic method. Chapters 5 and 6 add
+a second method, test machine learning against it, and measure the methods. Chapters 7 to 9 run the same steps by themselves, publish the map, and
+keep it running.
+
+Each chapter opens with "At a glance": what it builds, what it needs from the chapters before it, and how long it took
+to run when it was tested.
+
+## Before you start
+
+- **Software:** all of it is free and open source. The Python packages, GDAL included, come with the environment in
+  [`environment.yml`](https://github.com/osgeoid/sentinel1-ship-detection/blob/main/environment.yml). The data
+  folder and the scene are set in
+  [`config.yml`](https://github.com/osgeoid/sentinel1-ship-detection/blob/main/config.yml).
+- **Tested on:** Windows 11 with Python 3.14 and GDAL 3.12; the daily runs use Ubuntu on GitHub's runners. The
+  chapters have not been run on macOS yet.
+- **Data:** the radar images come from the Copernicus Sentinel-1 mission, free and open, through the
+  [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/). Searching its catalogue needs no account;
+  downloading one scene, about 1.2 GB, needs a free one (Chapter 1). The land mask comes from
+  [OpenStreetMap](https://www.openstreetmap.org/copyright) and is in the repository. One section of Chapter 6 also
+  uses the ship detections of [Global Fishing Watch](https://globalfishingwatch.org/data-download/): free for
+  non-commercial use (CC BY-NC 4.0), with an account, and not part of the repository.
+- **The notebooks:** each chapter is shown with the outputs of the author's run. The "View source" link of each
+  page opens it on GitHub, where you can download it and run it yourself. Each chapter ends with a checkpoint that
+  stops with an error if its results are not what the chapter expects.
+
+## Where the numbers come from
+
+Every number in the chapters comes from a cell output in the same chapter, from a row of the
+[sources page](sources.qmd), which says how it was measured or where it was read, or from arithmetic on numbers
+shown in the text. Each chapter ends with its
+references.
+
+## Bahasa Indonesia
+
+The whole series is also available in [Bahasa Indonesia](../id/index.qmd).
+
+## Repository
+
+Source, issues and history: [github.com/osgeoid/sentinel1-ship-detection](https://github.com/osgeoid/sentinel1-ship-detection).
+Corrections, new chapters and translations are welcome: see [how to contribute](https://github.com/osgeoid/sentinel1-ship-detection/blob/main/CONTRIBUTING.md).
+Maintainer: Benny Istanto. Part of the tutorials of [OSGeo Indonesia](https://osgeo.id/).
+
+Contains modified Copernicus Sentinel data 2025, 2026. Land data © OpenStreetMap contributors.

@@ -1,0 +1,102 @@
+tile,cell,class,note
+T1,,none,patchy sea with dark slicks only
+T2,,none,speckle only
+T3,,none,speckle only
+T4,,none,dark sea with brighter patches and a dark line only
+T5,,none,speckle only
+T6,G1,uncertain,small rounded brighter spot in dark VV near G1; nothing in VH
+T7,G9,uncertain,small brighter blob in dark VV at the right edge near G9; nothing in VH
+T8,,none,patchy sea with dark slicks only
+T9,,none,speckle only
+T10,C1,target,compact bright point in VV and VH near C0-C1 with a faint glow around it in VV
+T11,,none,speckle only
+T12,,none,speckle only
+T13,,none,speckle only
+T14,,none,speckle only
+T15,,none,speckle with a dark slick only
+T16,,none,speckle only
+T17,,none,speckle only
+T18,,none,speckle only
+T19,,none,speckle only
+T20,,none,dark sea with a brighter patch only
+T21,,none,speckle only
+T22,,none,speckle only
+T23,,none,speckle only
+T24,,none,dark calm sea only
+T25,,none,bright and dark bands only
+T26,,none,speckle only
+T27,,none,dark calm sea only
+T28,,none,speckle only
+T29,,none,dark sea with brighter patches only
+T30,,none,speckle only
+T31,,none,dark sea with faint patches only
+T32,,none,speckle only
+T33,I2,target,short bright vertical streak in VV near H2-I2; VH not clear
+T34,,none,speckle only
+T35,,none,speckle only
+T36,,none,speckle only
+T37,H7,uncertain,tiny bright dot in VV near H7 inside a bright patch; nothing in VH
+T38,,none,speckle only
+T39,,none,speckle only
+T40,,none,speckle only
+T41,,none,bright and dark patches only
+T42,,none,speckle only
+T43,,none,speckle only
+T44,,none,speckle with a few dark spots only
+T45,,none,speckle only
+T46,,none,dark patchy sea only
+T47,,none,speckle only
+T48,,none,speckle only
+T49,,none,dark patchy sea only
+T50,G8,uncertain,small brighter speck in VH near F8-G8; nothing clear in VV
+T51,,none,speckle only
+T52,F2,target,small structured bright shape in VV near F2-F3 with a bright speck in VH near F2
+T53,,none,speckle only
+T54,,none,speckle with a darker patch only
+T55,,none,speckle with darker patches only
+T56,,none,speckle with a dark line in VH only
+T57,,none,speckle only
+T58,,none,speckle only
+T59,,none,speckle only
+T60,,none,dark patchy sea only
+T61,,none,speckle only
+T62,J2,target,very bright compact spot in VV and VH at the bottom edge near J2 with a bright streak running up from it
+T63,,none,speckle only
+T64,,none,speckle only
+T65,,none,large bright patches in VV and VH only (no compact object)
+T66,,none,dark sea with a faint bright band only
+T67,,none,dark sea with faint bright filaments only
+T68,,none,speckle only
+T69,,none,patchy sea only
+T70,,none,bright and dark sea areas with a front only
+T71,,none,speckle with a faint curved line only
+T72,I0,target,bright compact object in VV and VH near I0
+T72,I2,target,second bright compact spot in VV and VH near I2
+T73,,none,speckle only
+T74,,none,dark patchy sea only
+T75,,none,speckle with a brighter patch only
+T76,,none,dark patchy sea only
+T77,,none,bright and dark bands only
+T78,H2,target,short bright elongated object in VV and VH near H2
+T79,,none,dark patchy sea only
+T80,,none,speckle only
+T81,,none,patchy sea only
+T82,,none,dark sea with bright patches at the top only
+T83,,none,dark calm sea only
+T84,,none,speckle only
+T85,,none,dark and bright patches only
+T86,,none,speckle only
+T87,,none,speckle only
+T88,,none,speckle only
+T89,,none,speckle only
+T90,,none,speckle only
+T91,A7,target,small bright dot in VV and VH near A7
+T92,,none,speckle with a bright band only
+T93,,none,speckle with a dark line only
+T94,,none,speckle only
+T95,,none,speckle only
+T96,,none,speckle with a dark line only
+T97,,none,speckle only
+T98,,none,dark patchy sea only
+T99,,none,speckle only
+T100,,none,speckle only

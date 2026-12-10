@@ -1,0 +1,27 @@
+---
+title: "Ship detection with Sentinel-1"
+pagetitle: "Ship detection with Sentinel-1"
+description: "A tutorial by OSGeo Indonesia. Tutorial dari OSGeo Indonesia."
+search: false
+toc: false
+# The site lives in en/ and id/. This page only sends each visitor to one of them, chosen from the
+# browser's own language setting (navigator.languages): Indonesian -> id/, anything else -> en/. No
+# third-party request. Without JavaScript the two links below do the job. Same as the root of osgeo.id.
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="id" href="https://osgeo.id/sentinel1-ship-detection/id/">
+      <link rel="alternate" hreflang="en" href="https://osgeo.id/sentinel1-ship-detection/en/">
+      <link rel="alternate" hreflang="x-default" href="https://osgeo.id/sentinel1-ship-detection/">
+      <script>
+      (function () {
+        var prefs = (navigator.languages && navigator.languages.length)
+          ? navigator.languages : [navigator.language || ""];
+        var id = String(prefs[0] || "").toLowerCase().indexOf("id") === 0;
+        window.location.replace((id ? "id/" : "en/") + window.location.hash);
+      })();
+      </script>
+---
+
+# Ship detection with Sentinel-1
+
+[Bahasa Indonesia](id/index.qmd){lang="id"} · [English](en/index.qmd){lang="en"}

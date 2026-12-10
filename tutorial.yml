@@ -1,0 +1,94 @@
+# The one file that describes the tutorial: its title and its chapters, in reading order.
+# tools/prepare.py reads it before every render and builds the navigation, the chapter tables on the
+# two home pages and a placeholder page for every chapter missing in one language.
+#
+# A chapter is en/<slug>.ipynb or en/<slug>.qmd, and the same in id/. It can exist in both languages or
+# in only one of them. Give a title in each language you have (or plan to have); a missing title falls
+# back to the other language.
+#
+# source: the language a chapter is written in first. The other version is its translation, and
+# tools/translations.py checks whether that translation is still up to date. Default: source-language.
+
+title:
+  en: "Ship detection with Sentinel-1"
+  id: "Deteksi kapal dengan Sentinel-1"
+
+source-language: en
+
+chapters:
+  - slug: 01-one-radar-image
+    title:
+      en: "Finding and opening a Sentinel-1 scene"
+      id: "Mencari dan membuka citra Sentinel-1"
+    summary:
+      en: "Find the Sentinel-1 scenes over the Strait of Malacca, open one with GDAL, and read from its own files how the radar looked at the sea."
+      id: "Mencari citra Sentinel-1 di atas Selat Malaka, membuka satu citra dengan GDAL, dan membaca dari berkasnya sendiri bagaimana radar melihat laut."
+
+  - slug: 02-backscatter
+    title:
+      en: "Calibration and noise removal"
+      id: "Kalibrasi dan penghapusan derau"
+    summary:
+      en: "Turn the stored numbers into sigma nought with the calibration and noise tables of the product, and compare VV with VH over sea."
+      id: "Mengubah angka yang tersimpan menjadi sigma nought (σ⁰) dengan tabel kalibrasi dan derau dari produk, lalu membandingkan VV dengan VH di laut."
+
+  - slug: 03-on-the-map
+    title:
+      en: "Georeferencing and land mask"
+      id: "Georeferensi dan mask daratan"
+    summary:
+      en: "Warp the image to UTM with its ground control points, mask the land, and measure how far every pixel is from the coast."
+      id: "Mengubah citra ke UTM dengan titik kontrol tanahnya, menutup daratan, dan mengukur jarak setiap piksel dari pantai."
+
+  - slug: 04-finding-ships
+    title:
+      en: "Classic ship detection"
+      id: "Deteksi kapal metode klasik"
+    summary:
+      en: "Score every sea pixel against a ring of sea around it, join bright pixels into objects, and remove the ghosts that bright ships leave."
+      id: "Memberi skor setiap piksel laut terhadap cincin laut di sekitarnya, menggabungkan piksel terang menjadi objek, dan membuang bayangan palsu dari kapal terang."
+
+  - slug: 05-machine-learning
+    title:
+      en: "Machine learning and the lower threshold"
+      id: "Pembelajaran mesin dan ambang lebih rendah"
+    summary:
+      en: "Lower the threshold of the classic detector, train a classifier on objects labelled visually to decide which candidates to keep, and test it against the lower threshold alone; then train an image model on the expert labels of Global Fishing Watch. Neither does better, so the lower threshold becomes the second method. Last, a few numbers for the shape of each object rank its points better, in a test on points nobody had labelled, and colour them on the map."
+      id: "Menurunkan ambang detektor klasik, melatih pengklasifikasi pada objek yang ditandai secara visual untuk memutuskan kandidat mana yang dipertahankan, dan mengujinya terhadap ambang yang lebih rendah saja; lalu melatih model citra pada label pakar Global Fishing Watch. Keduanya tidak lebih baik, sehingga ambang yang lebih rendah menjadi metode kedua. Terakhir, beberapa angka untuk bentuk setiap objek mengurutkan titik-titiknya lebih baik, dalam uji pada titik yang belum pernah dilabeli siapa pun, dan memberi warna pada titik-titik itu di peta."
+
+  - slug: 06-how-good
+    title:
+      en: "Accuracy assessment"
+      id: "Penilaian akurasi"
+    summary:
+      en: "Compare the points of the methods with objects labelled visually and with Global Fishing Watch, measure what each finds and misses, and flag places that come back in every scene."
+      id: "Membandingkan titik dari metode-metode itu dengan objek yang ditandai secara visual dan dengan Global Fishing Watch, mengukur yang ditemukan dan terlewat oleh masing-masing, dan menandai tempat yang muncul di setiap citra."
+
+  - slug: 07-every-day
+    title:
+      en: "Automated daily runs"
+      id: "Pemrosesan otomatis harian"
+    summary:
+      en: "Run the same steps on GitHub Actions twice a day: look for a new scene, read only the sea box from the archive, and keep a history."
+      id: "Menjalankan langkah yang sama di GitHub Actions dua kali sehari: mencari citra baru, membaca kotak laut saja dari arsip, dan menyimpan riwayat."
+
+
+  - slug: 08-web-map
+    title:
+      en: "Publishing the web map"
+      id: "Menerbitkan peta web"
+    summary:
+      en: "Make a small picture of every scene, write the points of both methods as GeoJSON, mark the places that come back, and publish the map on GitHub Pages."
+      id: "Membuat gambar kecil setiap citra, menulis titik dari kedua metode sebagai GeoJSON, menandai tempat yang berulang, dan menerbitkan peta di GitHub Pages."
+
+  - slug: 09-keeping-it-running
+    title:
+      en: "Monitoring and maintenance"
+      id: "Pemantauan dan pemeliharaan"
+    summary:
+      en: "Find the records of every run, check that the map is up to date, compare what a run uses with the limits of the free services, renew the S3 keys, and act when a run fails."
+      id: "Menemukan catatan setiap jalan, memeriksa apakah peta sudah terbaru, membandingkan apa yang dipakai sebuah jalan dengan batas layanan gratis, memperbarui kunci S3, dan bertindak saat sebuah jalan gagal."
+
+# The rest of the outline, not written yet. tools/prepare.py reads only `chapters:`; move an entry up when its
+# notebook exists in en/ or id/.
+planned: []

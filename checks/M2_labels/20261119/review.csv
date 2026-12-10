@@ -1,0 +1,6 @@
+tile,cell,decision,reason
+T12,J8,withdrawn,second look on a review sheet (same display): faint streaks are there in VV and VH but not distinct from the tile; z VV 2.2 VH 2.3
+T15,I1,withdrawn,second look: a faint streak not distinct from the tile; z VV 2.8 VH 0.7
+T92,G8,corrected to uncertain,second look: a structured low-contrast shape visible in VV and VH but the data do not set it apart from the tile; z VV 2.7 VH 2.0
+T92,G3,corrected to uncertain,second look: a short low-contrast streak visible mainly in VH; z VV 0.8 VH 2.2
+T64,D3,merged with D2,anchored to the same brightest pixel as T64 D2 (same z VV 15.4); one object

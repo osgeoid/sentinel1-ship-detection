@@ -1,0 +1,20 @@
+# Settings every chapter reads (Chapter 1, section 1). Change them to match your machine.
+# No password or key here: the CDSE login and the S3 keys go in .env (see .env.example), which git ignores.
+
+# Folder for the Sentinel-1 scenes and the files the chapters write. A scene is about 1.1 GB, so choose a disk with a
+# few GB free, outside OneDrive, Dropbox or Google Drive. The environment variable S1_DATA, when set, replaces it.
+data: ~/s1-data
+
+# The scene the chapters work on: its catalogue id (Chapter 1, section 3). A descending pass over the Strait of Malacca.
+scene: S1D_IW_GRDH_1SDV_20261125T230336_20261125T230401_005630_00ACCF_1CCF_COG
+
+# Folder of the Global Fishing Watch SAR vessel detections (Chapter 6, section 9): the monthly CSV files of the data
+# download portal, which needs a login (new users register first).
+# Noncommercial use only (CC BY-NC 4.0); not part of this repository.
+# The environment variable GFW_DATA, when set, replaces it.
+gfw: ~/s1-data/global-fishing-watch
+
+# Chapter 5, section 10: the training tiles of Global Fishing Watch (Paolo et al. 2024), the folder
+# detection_tiles_v4.zarr unzipped from detection_tiles.zip, https://doi.org/10.6084/m9.figshare.24309469.
+# No licence is stated for them; not part of this repository. GFW_TILES, when set, replaces it.
+gfw_tiles: ~/s1-data/gfw-training/detection_tiles_v4.zarr

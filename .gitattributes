@@ -1,0 +1,2 @@
+# The history is appended to by the workflow on Linux and by tools/history.py anywhere: keep it LF on every machine
+inputs/history/*.csv text eol=lf

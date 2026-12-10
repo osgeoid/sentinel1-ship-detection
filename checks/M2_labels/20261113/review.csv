@@ -1,0 +1,18 @@
+tile,cell,decision,reason
+T6,C7,withdrawn,second look on a review sheet (same display): nothing distinct; z VV 0.3 VH -1.2
+T23,C4,withdrawn,second look: a diffuse blob like the wind patches; not compact; z VV 0.3 VH 1.0
+T28,E5,corrected to uncertain,second look: the short streak is visible in VV but the data do not set it apart from the tile; z VV 2.4 VH 0.8
+T28,B3,withdrawn,second look: a faint dot not distinct from the tile; z VV 1.7 VH -0.2
+T28,E2,withdrawn,second look: a faint dot not distinct from the tile; z VV 1.5 VH 0.8
+T32,D8,withdrawn,second look: a diffuse rounded blob like the wind patches; not compact; z VV 2.6 VH -0.1
+T32,J8,withdrawn,second look: a diffuse blob like the wind patches; not compact; z VV 2.0 VH -0.7
+T35,D6,withdrawn,second look: a diffuse blob like the wind patches; not compact; z VV 1.6 VH 0.3
+T36,A8,withdrawn,second look: a rounded blob that belongs to the field of diffuse patches; z VV 2.4 VH 0.0
+T38,D3,withdrawn,second look: a tiny faint dot not distinct; z VV 2.0 VH -0.9
+T47,E4,withdrawn,second look: a small diffuse spot not distinct; z VV 2.0 VH -0.3
+T70,I4,withdrawn,second look: a faint line about 100 m long; linear not compact; z VV 1.5 VH 2.3
+T84,E1,withdrawn,second look: a faint diagonal line; linear not compact; z VV 1.7 VH 0.0
+T84,I8,withdrawn,second look: a faint diagonal line; linear not compact; z VV 2.4 VH -0.7
+T85,D7,withdrawn,second look: a tiny faint streak not distinct; z VV 2.4 VH 0.3
+T100,D0,withdrawn,second look: a faint streak at the edge not distinct; z VV 1.5 VH -0.4
+T28,C6,merged with C7,anchored to the same brightest pixel as T28 C7 (same z); one object

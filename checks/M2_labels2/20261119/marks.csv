@@ -1,0 +1,106 @@
+tile,cell,class,note
+T1,,none,speckle only
+T2,,none,speckle only
+T3,,none,speckle only
+T4,,none,speckle only
+T5,,none,speckle only
+T6,,none,speckle only
+T7,,none,speckle only
+T8,,none,speckle only
+T9,,none,speckle only
+T10,,none,speckle only
+T11,,none,speckle only
+T12,F1,target,short narrow vertical bright streak in VH at F1 with matching fainter streak in VV across E1-F1
+T12,J8,uncertain,faint short vertical brighter streak at J8-J9 boundary in VV and VH
+T13,,none,speckle only
+T14,,none,speckle only
+T15,D1,uncertain,lighter blotchy patch in VV at D1 with faint short streak in VH at D1-E1; may be a small patch
+T15,I1,uncertain,faint thin vertical brighter streak in VV at I1-I2 boundary
+T16,,none,speckle only
+T17,,none,speckle with faint diagonal wave streaks in VV; no compact target
+T18,,none,speckle only
+T19,,none,speckle only
+T20,,none,speckle only
+T21,,none,speckle only
+T22,,none,speckle only
+T23,,none,speckle only
+T24,,none,speckle only
+T25,,none,speckle only
+T26,,none,speckle with faint bright line front in VV; no compact target
+T27,,none,speckle only
+T28,B8,uncertain,faint small brighter blob in VH only near speckle level
+T29,,none,speckle only
+T30,,none,speckle only
+T31,,none,speckle only
+T32,,none,speckle only
+T33,,none,speckle only
+T34,,none,speckle only
+T35,,none,speckle only
+T36,,none,speckle only
+T37,,none,speckle only
+T38,,none,speckle only
+T39,,none,speckle only
+T40,,none,speckle only
+T41,A0,target,saturated bright object in top-left corner A0 in VV and VH; cut by tile edge
+T42,,none,speckle with faint curved lines in VV; no compact target
+T43,,none,speckle only
+T44,G4,target,very bright saturated object at G4-H4 boundary in VV and VH with strong sidelobe cross in VV
+T45,E5,uncertain,faint small brighter blob in VH only near speckle level
+T46,,none,speckle only
+T47,I4,target,very large saturated bright object across G3-J4 in VV and VH with sidelobe cross centred near I4; larger than 60 px
+T48,,none,speckle only
+T49,,none,speckle only
+T50,,none,speckle only
+T51,,none,speckle only
+T52,,none,speckle only
+T53,,none,speckle only
+T54,,none,speckle only
+T55,,none,speckle only
+T56,,none,speckle only
+T57,,none,speckle only
+T58,,none,speckle only
+T59,,none,speckle with faint vertical line front in VV along column 6; no compact target
+T60,,none,speckle only
+T61,J5,uncertain,diffuse brighter blob at bottom edge of J5 in VH; faint in VV; tile has dark slick lines
+T62,,none,speckle only
+T63,,none,speckle only
+T64,D2,target,small elongated bright spot in VV at right of D2; not seen in VH
+T64,D3,uncertain,fainter small brighter spot in VV only in a row with D2 spot
+T64,D4,uncertain,fainter small brighter spot in VV only at left edge of D4
+T65,,none,speckle only
+T66,H3,uncertain,faint diffuse elongated brighter streak in VH at H3 with faint trace in VV
+T67,,none,speckle only
+T68,,none,speckle only
+T69,,none,speckle only
+T70,,none,speckle only
+T71,,none,speckle only
+T72,,none,speckle only
+T73,,none,speckle only
+T74,,none,speckle only
+T75,,none,speckle only
+T76,,none,speckle only
+T77,,none,speckle only
+T78,,none,speckle only
+T79,,none,speckle only
+T80,,none,speckle only
+T81,,none,speckle only
+T82,,none,speckle only
+T83,,none,speckle only
+T84,,none,speckle only
+T85,,none,speckle only
+T86,,none,speckle only
+T87,,none,speckle only
+T88,,none,speckle only
+T89,,none,speckle only
+T90,,none,speckle only
+T91,,none,speckle only
+T92,G8,uncertain,faint branched brighter feature in VV at G7-G8 with faint streak in VH at G8; not clearly compact
+T92,G3,uncertain,faint short vertical brighter streak in VH at right edge of G3; faint in VV
+T93,,none,speckle only
+T94,,none,speckle only
+T95,,none,speckle only
+T96,,none,speckle only
+T97,,none,speckle only
+T98,,none,speckle only
+T99,,none,speckle only
+T100,,none,speckle only

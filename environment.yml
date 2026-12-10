@@ -1,0 +1,21 @@
+# Environment for running the chapters. Create it with:  conda env create -f environment.yml
+# (or mamba / micromamba), then:  conda activate s1-ships
+# Tested on Windows 11 with Python 3.14.10, GDAL 3.12.3, NumPy 2.5.4, SciPy 1.18.1, Matplotlib 3.11.2 and
+# scikit-learn 1.9.1, zarr 3.4.2. The scheduled workflow (.github/workflows/ships.yml) pins the same versions of Python, GDAL,
+# NumPy and SciPy.
+name: s1-ships
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.12
+  - gdal>=3.12
+  - numpy
+  - scipy
+  - scikit-learn
+  - zarr
+  - matplotlib
+  - pyyaml
+  - jupyterlab
+  - ipykernel
+  - nbformat
+  - nbclient

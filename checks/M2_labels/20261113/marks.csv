@@ -1,0 +1,112 @@
+tile,cell,class,note
+T1,,none,dark calm patches and brighter patches only
+T2,,none,speckle only
+T3,,none,speckle only
+T4,,none,dark calm sea with a brighter patch at D0-E0 only
+T5,B9,uncertain,short bright vertical streak in VV at the right edge near B9; nothing in VH
+T6,C7,uncertain,tiny lighter dot in dark VV near B7-C7; nothing in VH
+T7,,none,dark calm sea with brighter patches only
+T8,,none,dark calm sea only
+T9,,none,dark calm sea only
+T10,,none,dark calm sea only
+T11,,none,dark calm sea only
+T12,I1,target,small bright points in VV and VH near I0-I1 inside the edge of a brighter patch
+T12,G0,uncertain,faint short vertical streak at the left edge in VV and VH near G0
+T13,,none,patchy sea with dark slicks only
+T14,,none,dark calm sea only
+T15,,none,patchy sea with dark slicks only
+T16,,none,dark calm sea only
+T17,,none,patchy sea only
+T18,,none,bright and dark patches only
+T19,H9,target,compact bright object in VV near H9-I9; VH not clear
+T20,F0,target,compact bright spot in VV near E0-F0; VH not clear
+T20,B6,uncertain,tiny dot in VV near B6; nothing in VH
+T21,F5,target,large bright object in VV and VH near F4-F5 with sidelobes
+T22,,none,dark calm sea with a brighter diffuse patch at the right edge only
+T23,C4,uncertain,diffuse rounded brighter blob in VV near B4-C4; not compact; nothing in VH
+T24,,none,bright and dark patches only
+T25,,none,speckle only
+T26,,none,a long faint vertical line in VV along columns 6-7; not compact
+T27,,none,dark calm sea only
+T28,C7,target,compact bright spot in VV and VH at C7
+T28,E5,target,short bright streak in VV near E5; nothing in VH
+T28,C6,uncertain,small dot in VV near C5-C6; nothing in VH
+T28,B3,uncertain,small dot in VV near B2-B3; nothing in VH
+T28,E2,uncertain,small dot in VV near E1-E2; nothing in VH
+T29,,none,patchy sea with dark slicks only
+T30,A6,uncertain,small brighter blob in VV near A5-A6 above a bright patch; nothing in VH
+T31,,none,bright and dark patches only
+T32,D8,uncertain,small diffuse brighter blob in VV near D7-D8; nothing in VH
+T32,J8,uncertain,small diffuse brighter blob in VV near J7-J8 at the bottom edge; nothing in VH
+T33,,none,dark calm sea only
+T34,,none,bright and dark patches only
+T35,D6,uncertain,small brighter blob in VV near D6-E6; nothing in VH
+T36,A8,uncertain,small rounded brighter blob in VV near A7-A8 next to diffuse patches; nothing in VH
+T37,,none,dark calm sea with small diffuse patches only
+T38,D3,uncertain,tiny dot in dark VV near D3-E3; nothing in VH
+T39,,none,dark calm sea only
+T40,,none,bright and dark patches only
+T41,,none,dark calm sea only
+T42,B5,uncertain,tiny faint short streak in dark VV near B5; nothing in VH
+T43,,none,dark calm sea with a small diffuse patch only
+T44,,none,bright patches with dark slicks only
+T45,,none,dark calm sea only
+T46,,none,dark calm sea only
+T47,E4,uncertain,small brighter spot in dark VV near E4-E5; nothing in VH
+T48,,none,bright and dark patches only
+T49,,none,bright and dark patches only
+T50,,none,speckle only
+T51,C5,target,small bright object in VV and VH at C5; brighter in VH
+T52,,none,dark calm sea only
+T53,,none,dark calm sea with diffuse patches only
+T54,,none,speckle only
+T55,,none,bright and dark patches only
+T56,,none,bright and dark patches only
+T57,,none,dark calm sea only
+T58,,none,speckle only
+T59,G2,target,elongated bright object in VV and VH near G1-G2
+T59,F0,target,small bright point in VV and VH near F0-G0
+T60,,none,dark calm sea only
+T61,,none,speckle with a dark slick only
+T62,,none,dark calm sea only
+T63,A7,target,small bright point in VV at the top edge near A6-A7; VH not clear
+T64,,none,dark calm sea with a brighter patch at the right edge only
+T65,,none,dark calm sea only
+T66,,none,dark calm sea only
+T67,E3,uncertain,tiny faint streaks in dark VV near E3-E5; nothing in VH
+T68,,none,dark calm sea only
+T69,,none,speckle only
+T70,H6,uncertain,short faint vertical streak in dark VV near H6-H7; nothing in VH
+T70,I4,uncertain,faint vertical line about 100 m long in dark VV near H4-I4; nothing in VH
+T71,H3,uncertain,small diffuse brighter blob in dark VV near G3-H3; nothing in VH
+T72,,none,dark calm sea with diffuse patches only
+T73,,none,patchy sea with dark slicks only
+T74,,none,patchy sea with dark slicks only
+T75,,none,dark calm sea only
+T76,,none,bright and dark patches only
+T77,,none,dark calm sea only
+T78,C4,target,short bright streak in dark VV near C4-D4; VH not clear
+T78,B5,uncertain,small bright dots in VV near A5-B5 with a faint dot in VH nearby
+T79,,none,dark calm sea only
+T80,,none,patchy speckle only
+T81,,none,dark calm sea only
+T82,,none,bright and dark patches only
+T83,,none,dark calm sea only
+T84,E1,uncertain,faint short diagonal streak in dark VV near E1-F1; nothing in VH
+T84,I8,uncertain,faint short diagonal streak in dark VV near I7-I8; nothing in VH
+T85,D7,uncertain,faint tiny streak in dark VV near D6-D7; nothing in VH
+T86,,none,speckle only
+T87,,none,bright and dark patches only
+T88,,none,dark calm sea only
+T89,H7,uncertain,faint short streaks in dark VV near H6-H7; nothing in VH
+T90,,none,dark calm sea only
+T91,,none,dark calm sea only
+T92,,none,bright and dark patches only
+T93,,none,dark calm sea only
+T94,,none,dark calm sea with a bright patch only
+T95,,none,dark calm sea with faint diffuse patches only
+T96,,none,dark calm sea only
+T97,,none,dark calm sea with faint diffuse streaks only
+T98,H0,uncertain,small faint streak in dark VV at the left edge near H0; nothing in VH
+T99,G4,uncertain,cluster of several rounded bright blobs about 600 m across in VV near F4-H5 and faint in VH; larger than a compact target; nature unclear
+T100,D0,uncertain,small faint streak in dark VV at the left edge near D0; nothing in VH

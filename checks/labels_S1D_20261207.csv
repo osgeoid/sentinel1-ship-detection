@@ -1,0 +1,69 @@
+id,x,y,pixels,from_vv,from_vh,peak_vv_db,peak_vh_db,object,label,note
+1,724658,331528,3,0,1,-6.4,-15.6,1,clutter,bright cloud-shaped patch
+2,723786,331442,8,0,1,-4.2,-14.1,2,clutter,bright cloud-shaped patch
+3,720932,330802,3,0,1,-8.9,-15.6,3,small,"faint point, likely a small boat"
+4,720143,330113,6,0,1,-13.6,-13.5,4,small,"faint point, likely a small boat"
+5,693022,329762,4,0,1,-5.2,-13.8,5,clutter,bright cloud-shaped patch
+6,671451,324308,7,0,1,-11.6,-14.5,6,small,"faint point, likely a small boat"
+7,693719,324086,132,1,1,10.3,0.8,7,ship,
+8,700051,320203,43,1,1,5.1,-3.2,8,ship,
+9,721836,319556,44,1,1,4.1,0.3,9,ship,"two points 190 m apart, with 10 and 11"
+10,721844,319369,7,0,1,-5.9,-11.8,9,ship,lower point of object 9
+11,721805,319366,7,0,1,-3.5,-12.3,9,ship,lower point of object 9
+12,726182,319260,4,0,1,-8.5,-15.2,12,small,"faint point, likely a small boat"
+13,737360,317374,224,1,1,21.5,0.2,13,ship,
+14,687202,317249,7,0,1,-4.5,-12.9,14,small,"faint point, likely a small boat"
+15,737383,317245,6,0,1,-11.2,-12.2,13,ship,part of ship 13
+16,719061,316797,5,0,1,-8.0,-14.1,16,clutter,"long curved bright filament among dark slick-like streaks, bright in VV and VH; not identified"
+17,719120,316775,4,0,1,-6.5,-13.7,17,clutter,"long curved bright filament among dark slick-like streaks, bright in VV and VH; not identified"
+18,719334,316762,9,0,1,-5.6,-12.9,18,clutter,"long curved bright filament among dark slick-like streaks, bright in VV and VH; not identified"
+19,719025,316676,77,0,1,-3.8,-12.3,19,clutter,"long curved bright filament among dark slick-like streaks, bright in VV and VH; not identified"
+20,719075,316750,4,0,1,-7.6,-15.3,20,clutter,"long curved bright filament among dark slick-like streaks, bright in VV and VH; not identified"
+21,718978,316732,3,0,1,-6.6,-15.6,21,clutter,"long curved bright filament among dark slick-like streaks, bright in VV and VH; not identified"
+22,719125,316705,3,0,1,-8.8,-15.8,22,clutter,"long curved bright filament among dark slick-like streaks, bright in VV and VH; not identified"
+23,719100,316640,4,0,1,-5.9,-15.9,23,clutter,"long curved bright filament among dark slick-like streaks, bright in VV and VH; not identified"
+24,718862,316425,4,0,1,-7.6,-13.1,24,clutter,"long curved bright filament among dark slick-like streaks, bright in VV and VH; not identified"
+25,718825,316325,3,0,1,-5.0,-16.0,25,clutter,"long curved bright filament among dark slick-like streaks, bright in VV and VH; not identified"
+26,656612,315781,12,1,1,2.6,-8.5,26,ship,
+27,656926,315639,51,1,1,3.2,-5.4,27,ship,
+28,738151,314529,177,1,1,12.8,0.6,28,ship,
+29,736318,314178,168,1,1,12.0,4.2,29,ship,
+30,723843,313445,69,1,1,7.4,-0.9,30,ship,
+31,724260,312356,20,1,1,14.0,-0.6,32,ship,part of ship 32
+32,724403,312253,185,1,1,19.3,8.9,32,ship,
+33,715075,312210,6,0,1,-7.0,-13.4,33,small,"faint point, likely a small boat"
+34,725842,311896,78,1,1,12.8,2.1,34,ship,
+35,713429,311567,24,1,1,16.6,-4.7,36,ship,part of ship 36
+36,713628,311526,146,1,1,27.1,5.0,36,ship,
+37,738980,310830,81,1,1,22.8,3.9,37,ship,
+38,715812,310898,4,0,1,-7.2,-13.1,38,small,"faint point, likely a small boat"
+39,728381,310487,138,1,1,20.3,2.8,39,ship,
+40,722639,308808,204,1,1,22.2,12.7,40,ship,
+41,645700,308660,4,0,1,-9.0,-14.6,41,small,"faint point, likely a small boat"
+42,724554,307074,98,1,1,11.5,4.9,42,ship,
+43,678753,306327,13,1,1,7.2,-7.1,43,ship,
+44,653855,306305,5,0,1,-7.5,-13.3,44,small,"faint point, likely a small boat"
+45,679266,306198,60,1,1,8.2,-3.7,45,ship,
+46,738188,305668,3,0,1,2.8,-4.5,47,ship,part of ship 47
+47,738378,305566,197,1,1,15.8,6.0,47,ship,
+48,730603,304682,107,1,1,9.4,3.8,48,ship,
+49,733860,303000,4,0,1,-14.3,-14.2,50,ship,part of ship 50
+50,733778,302925,116,1,1,5.8,-4.6,50,ship,
+51,718232,301988,3,1,0,-2.2,-23.9,51,clutter,bright cloud-shaped patch
+52,704982,300088,3,0,1,-4.2,-14.4,52,clutter,bright cloud-shaped patch
+53,696718,298722,3,0,1,-7.3,-14.4,53,clutter,bright cloud-shaped patch
+54,659400,294870,4,0,1,-10.3,-13.5,54,small,"faint point, likely a small boat"
+55,701413,293350,32,0,1,-1.4,-14.6,55,clutter,bright cloud-shaped patch
+56,696202,293182,3,1,0,-2.4,-35.2,56,small,"point in VV, nothing in VH"
+57,700028,291978,3,0,1,-5.4,-14.9,57,clutter,bright cloud-shaped patch
+58,710299,285878,7,0,1,-3.7,-14.4,58,small,"faint point, likely a small boat"
+59,720157,281146,13,1,1,8.6,-8.5,59,ship,
+60,720722,280982,35,1,1,10.6,-5.8,60,ship,
+61,715222,276928,3,0,1,-5.4,-16.3,61,clutter,bright cloud-shaped patch
+62,715055,276862,3,0,1,-6.8,-15.1,62,clutter,bright cloud-shaped patch
+63,652902,273302,3,0,1,-7.9,-15.6,63,small,"faint point, likely a small boat"
+64,716500,273155,4,0,1,-5.6,-14.7,64,clutter,bright cloud-shaped patch
+65,649841,272611,77,1,1,9.2,-11.1,65,clutter,"rows of bright points off the village of Panipahan, continuous with structures on land, 501 to 776 m from the OSM coast"
+66,649955,272602,7,1,1,0.7,-13.6,66,clutter,"rows of bright points off the village of Panipahan, continuous with structures on land, 501 to 776 m from the OSM coast"
+67,650050,272596,15,1,1,-0.3,-9.1,67,clutter,"rows of bright points off the village of Panipahan, continuous with structures on land, 501 to 776 m from the OSM coast"
+68,732230,268175,6,1,0,-0.3,-60.0,68,small,"point in VV, nothing in VH"

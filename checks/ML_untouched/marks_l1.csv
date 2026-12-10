@@ -1,0 +1,779 @@
+crop,class,note
+C1,nothing,
+C2,nothing,
+C3,target,small bright streak in VV
+C4,target,bright compact blob VV
+C5,uncertain,faint diffuse brightening in dark sea
+C6,nothing,
+C7,nothing,
+C8,nothing,faint filaments only
+C9,nothing,
+C10,nothing,
+C11,target,blob visible in VV and VH
+C12,nothing,
+C13,nothing,speckle dots outside cell
+C14,target,bright dot in VV and VH
+C15,target,elongated bright streak VV with VH spot
+C16,uncertain,faint diffuse patch at cell edge
+C17,uncertain,faint diffuse brightening
+C18,target,small bright spot VV
+C19,nothing,
+C20,nothing,
+C21,target,very bright with streaks VV and VH
+C22,target,bright compact blob VV
+C23,uncertain,faint diffuse brightening
+C24,nothing,
+C25,nothing,
+C26,nothing,
+C27,target,spots in VV and VH
+C28,nothing,
+C29,nothing,
+C30,nothing,
+C31,target,bright compact blob VV
+C32,target,faint small spot VV and VH
+C33,nothing,
+C34,nothing,
+C35,target,bright spot VH
+C36,target,small bright spot VV
+C37,nothing,
+C38,target,small bright dot VV
+C39,nothing,
+C40,nothing,
+C41,nothing,
+C42,uncertain,blobs VV near dark structures
+C43,target,short bright streak VV
+C44,target,small spots VV and VH
+C45,target,small bright dot VV
+C46,nothing,diffuse patch only
+C47,target,faint compact spot VV
+C48,nothing,
+C49,target,bright streak VV and VH
+C50,nothing,
+C51,target,faint streak VH and VV
+C52,nothing,diffuse patch only
+C53,nothing,
+C54,nothing,
+C55,target,small spot VV and VH
+C56,nothing,
+C57,target,bright streak VV
+C58,target,small spot VV
+C59,target,bright spot VV
+C60,nothing,
+C61,target,bright streak VH faint in VV
+C62,nothing,
+C63,target,bright streak VV
+C64,nothing,
+C65,nothing,
+C66,target,bright spot VV
+C67,nothing,
+C68,nothing,
+C69,nothing,
+C70,nothing,
+C71,target,faint streak VV with another outside cell
+C72,nothing,bright feature outside cell
+C73,nothing,
+C74,uncertain,several bright streaks may be one structure
+C75,target,faint spot VV and VH
+C76,nothing,
+C77,nothing,
+C78,nothing,large bright shape not compact
+C79,target,bright dot VV
+C80,nothing,
+C81,nothing,
+C82,nothing,
+C83,uncertain,faint streak VV with VH spot at cell edge
+C84,target,bright streak VV and VH
+C85,uncertain,faint short streak VV and VH
+C86,nothing,
+C87,target,large striped bright object VV
+C88,uncertain,faint spot VV
+C89,nothing,
+C90,nothing,diffuse patch only
+C91,uncertain,faint vertical streak VV and VH
+C92,nothing,
+C93,nothing,
+C94,nothing,
+C95,target,small bright spot VV
+C96,nothing,
+C97,nothing,
+C98,nothing,
+C99,nothing,
+C100,nothing,
+C101,nothing,
+C102,target,bright spot VV
+C103,target,bright spot VV and VH
+C104,nothing,
+C105,target,bright streak VV
+C106,uncertain,faint streak VV and VH
+C107,target,elongated streak VV and VH
+C108,nothing,
+C109,nothing,
+C110,uncertain,diffuse VH patch near bright object outside cell
+C111,nothing,
+C112,target,thin line VV with compact VH spot
+C113,target,short streak VV and VH
+C114,uncertain,brightening may be part of patch
+C115,target,very large bright object VV and VH
+C116,uncertain,faint short streak VV only
+C117,nothing,
+C118,nothing,
+C119,nothing,
+C120,nothing,filaments only
+C121,target,bright spot VV
+C122,nothing,
+C123,target,bright blob VV with second outside cell
+C124,nothing,
+C125,target,bright spot VV and VH
+C126,nothing,
+C127,nothing,
+C128,target,bright streak VH faint VV
+C129,uncertain,faint spots VV near VH line
+C130,target,bright blob VV
+C131,target,spot VH faint in VV
+C132,nothing,
+C133,uncertain,faint small spot VV
+C134,target,smeared diagonal streak VV
+C135,nothing,
+C136,nothing,
+C137,target,small spot VV and VH
+C138,nothing,
+C139,nothing,
+C140,target,spot VH faint VV
+C141,nothing,
+C142,target,small spot VH
+C143,nothing,filament only
+C144,nothing,
+C145,target,spot VV and VH
+C146,uncertain,faint VH spot at cell edge
+C147,target,bright spot VV
+C148,nothing,
+C149,nothing,
+C150,nothing,
+C151,nothing,diffuse patch only
+C152,nothing,
+C153,nothing,
+C154,target,bright streak VH
+C155,target,bright streak VV
+C156,nothing,large diffuse bright patch
+C157,nothing,
+C158,nothing,
+C159,target,spot VV
+C160,nothing,
+C161,nothing,
+C162,nothing,
+C163,uncertain,faint VH blob
+C164,nothing,
+C165,nothing,
+C166,target,bright blob VV
+C167,nothing,
+C168,uncertain,brighter spot inside diffuse patch
+C169,nothing,
+C170,uncertain,faint small spot VV
+C171,nothing,
+C172,nothing,
+C173,target,spot VH with faint VV
+C174,nothing,diffuse patch only
+C175,nothing,
+C176,uncertain,faint VH brightening
+C177,nothing,
+C178,nothing,
+C179,nothing,
+C180,nothing,
+C181,uncertain,diffuse brighter blob VV
+C182,target,spot VV and VH
+C183,nothing,VH spot above cell
+C184,nothing,
+C185,target,small spot VV
+C186,nothing,
+C187,nothing,
+C188,uncertain,faint streak VV and VH
+C189,nothing,
+C190,nothing,
+C191,target,bright spot VH
+C192,target,small spot VV
+C193,nothing,
+C194,nothing,
+C195,nothing,
+C196,nothing,
+C197,uncertain,faint VH spot
+C198,nothing,
+C199,nothing,
+C200,nothing,
+C201,nothing,diffuse patch only
+C202,nothing,
+C203,nothing,
+C204,nothing,
+C205,nothing,
+C206,uncertain,cluster of bright blobs may be patch
+C207,target,spot VH faint VV
+C208,target,streak VV and VH
+C209,nothing,
+C210,nothing,
+C211,target,spot VV and VH
+C212,target,spot VV and VH
+C213,target,spot VV and VH
+C214,uncertain,faint spot VV
+C215,nothing,
+C216,nothing,diffuse patch only
+C217,target,streak VV and VH
+C218,nothing,
+C219,uncertain,diffuse VH horizontal patch near front
+C220,nothing,
+C221,nothing,
+C222,uncertain,diffuse blob VV faint VH
+C223,nothing,
+C224,nothing,
+C225,nothing,
+C226,target,streak VH
+C227,uncertain,long bright line across whole crop
+C228,nothing,
+C229,nothing,
+C230,nothing,
+C231,nothing,
+C232,uncertain,diffuse VH blob
+C233,nothing,
+C234,target,bright spot VH
+C235,nothing,
+C236,nothing,
+C237,nothing,
+C238,nothing,
+C239,uncertain,faint spot VV and VH
+C240,nothing,diffuse patch only
+C241,target,bright streak VH
+C242,target,spot VH
+C243,target,streak VV and VH
+C244,target,streak VV
+C245,nothing,
+C246,nothing,
+C247,nothing,
+C248,nothing,
+C249,nothing,
+C250,nothing,
+C251,uncertain,faint VH spot
+C252,nothing,
+C253,target,streak VV with similar streaks outside cell
+C254,target,spot VV and VH
+C255,target,streak VV
+C256,nothing,
+C257,target,streak VV
+C258,target,spot VH
+C259,nothing,
+C260,nothing,
+C261,target,streak VH and spot VV
+C262,uncertain,faint diffuse VV brightening
+C263,target,spot VV
+C264,uncertain,blob inside diffuse bright band
+C265,uncertain,VH spot inside irregular VV patch
+C266,target,streak VV
+C267,nothing,
+C268,target,small spot VV
+C269,nothing,
+C270,uncertain,VH blobs in diffuse band
+C271,nothing,
+C272,nothing,
+C273,nothing,
+C274,target,bright dot VV
+C275,nothing,
+C276,uncertain,diffuse VV blob
+C277,target,spot VV and bright VH
+C278,uncertain,faint diagonal streak VV
+C279,nothing,
+C280,target,spot VV
+C281,nothing,
+C282,target,bright streak VV
+C283,nothing,
+C284,uncertain,VV streak on faint line
+C285,nothing,
+C286,nothing,
+C287,target,spot VH faint VV
+C288,target,spot VV and streak VH
+C289,target,streak VV
+C290,nothing,
+C291,target,spot VV and streak VH
+C292,target,spot VV
+C293,target,bright dot VV
+C294,nothing,
+C295,nothing,
+C296,target,long VV streak with compact VH spot
+C297,target,two short streaks VV
+C298,uncertain,faint blob VV
+C299,nothing,VH line from large bright shape outside cell
+C300,uncertain,faint spot VV and VH
+C301,target,small dot VV
+C302,target,spot VV on faint vertical streak
+C303,nothing,
+C304,target,bright spot VV
+C305,uncertain,VH spot with diffuse VV patch
+C306,uncertain,faint diagonal VH line
+C307,target,spot VV
+C308,target,streak VH
+C309,uncertain,diffuse VV brightening
+C310,nothing,
+C311,nothing,
+C312,nothing,
+C313,nothing,
+C314,target,spot VV and VH
+C315,target,spot VV and streak VH
+C316,uncertain,large bright VH rectangle
+C317,target,streak VV
+C318,target,spot VV
+C319,target,streak VV
+C320,nothing,
+C321,nothing,
+C322,nothing,
+C323,target,spot VV
+C324,nothing,
+C325,target,spot VV and VH
+C326,target,blobs VV
+C327,nothing,
+C328,target,bright round blob VV
+C329,nothing,
+C330,nothing,
+C331,nothing,
+C332,uncertain,faint spot VV
+C333,uncertain,faint elongated streak VV
+C334,target,spot VH faint VV
+C335,target,blob VV
+C336,target,small spot VV
+C337,nothing,
+C338,nothing,
+C339,nothing,
+C340,target,small spot VV
+C341,nothing,
+C342,nothing,
+C343,target,spot VV and VH
+C344,nothing,
+C345,uncertain,VH spot with diffuse VV
+C346,nothing,
+C347,nothing,
+C348,nothing,
+C349,target,spot VV
+C350,target,streak VV and VH
+C351,nothing,
+C352,nothing,
+C353,target,blob VV
+C354,target,streak VV and VH
+C355,nothing,
+C356,nothing,filaments only
+C357,target,bright spot VV
+C358,target,streak VV and VH
+C359,uncertain,faint spot VV and VH
+C360,nothing,
+C361,nothing,
+C362,target,spot VH
+C363,target,double streak VV
+C364,target,blob VV
+C365,nothing,
+C366,nothing,
+C367,nothing,
+C368,target,bright streak VV
+C369,target,streak VH faint VV
+C370,nothing,
+C371,nothing,
+C372,target,spot VV
+C373,uncertain,very bright object above cell with tail reaching into cell
+C374,target,streak VV
+C375,target,spot VH
+C376,nothing,
+C377,target,streak VV
+C378,target,bright spot VV
+C379,target,streaks VV and VH
+C380,target,long streak VV
+C381,nothing,front lines only
+C382,nothing,
+C383,target,streaks VV and VH
+C384,nothing,
+C385,uncertain,dotted vertical line VV
+C386,uncertain,faint VH spot at cell edge
+C387,uncertain,faint VH spots near line
+C388,target,streak VV and VH
+C389,nothing,
+C390,uncertain,faint diffuse VV blob
+C391,target,spot VV and streak VH
+C392,nothing,
+C393,nothing,
+C394,target,spot VV
+C395,nothing,
+C396,nothing,
+C397,nothing,
+C398,target,streak VV
+C399,target,streak VV
+C400,uncertain,faint streak VV and VH
+C401,nothing,no-data band outside cell
+C402,nothing,large bright patch
+C403,nothing,
+C404,target,horizontal streak VV and VH
+C405,target,bright streaks VV
+C406,nothing,
+C407,nothing,
+C408,nothing,
+C409,nothing,
+C410,target,streak VV
+C411,target,blob VV and spot VH
+C412,target,streak VV
+C413,nothing,
+C414,nothing,
+C415,nothing,
+C416,nothing,
+C417,nothing,
+C418,target,streak VV
+C419,nothing,
+C420,nothing,
+C421,uncertain,large bright VH patch with VV spot
+C422,nothing,
+C423,target,streak VV
+C424,target,small spot VH faint VV
+C425,nothing,
+C426,target,bright blob VV and VH
+C427,nothing,
+C428,uncertain,faint spot VV
+C429,nothing,
+C430,nothing,
+C431,target,spot VV
+C432,uncertain,diffuse blob VV
+C433,target,streak VV
+C434,target,blob with bright core VV
+C435,target,blob with brighter core VV
+C436,nothing,faint diffuse patch
+C437,nothing,
+C438,nothing,
+C439,uncertain,faint irregular blobs VV
+C440,nothing,
+C441,target,diagonal streak VV
+C442,uncertain,faint streaky line VV
+C443,target,bright streak VV
+C444,target,streak VV
+C445,nothing,
+C446,nothing,
+C447,nothing,
+C448,nothing,
+C449,nothing,
+C450,target,streak VV
+C451,nothing,
+C452,nothing,
+C453,nothing,
+C454,uncertain,faint spot VV
+C455,nothing,
+C456,nothing,
+C457,uncertain,faint VH streak
+C458,uncertain,diffuse VV blob
+C459,nothing,
+C460,uncertain,faint small spot VV
+C461,nothing,
+C462,nothing,
+C463,nothing,
+C464,target,bright streak VV
+C465,target,spot VH
+C466,uncertain,curved bright filament VV
+C467,uncertain,long line VV and VH
+C468,nothing,large bright patch
+C469,target,spot VV and VH
+C470,target,streak VV and VH
+C471,nothing,spot outside cell
+C472,nothing,
+C473,uncertain,long vertical line with brighter segment
+C474,nothing,
+C475,nothing,
+C476,nothing,
+C477,nothing,
+C478,target,spot VH faint VV
+C479,target,spots VV and VH
+C480,target,streak VV
+C481,uncertain,large elongated diagonal bright band
+C482,nothing,
+C483,target,small dot VV
+C484,nothing,
+C485,nothing,
+C486,nothing,
+C487,target,bright streak VV
+C488,uncertain,faint spot inside diffuse patch
+C489,nothing,
+C490,nothing,
+C491,nothing,
+C492,nothing,
+C493,nothing,
+C494,target,spot VV
+C495,nothing,
+C496,nothing,
+C497,target,spot VH faint VV
+C498,target,streak VH faint VV
+C499,uncertain,faint VH spot
+C500,nothing,
+C501,nothing,
+C502,target,small spot VV
+C503,target,bright spot VV
+C504,target,spot VH
+C505,nothing,
+C506,nothing,
+C507,nothing,
+C508,nothing,
+C509,nothing,
+C510,uncertain,faint VV blobs and VH spot
+C511,nothing,
+C512,target,spot VV brighter than band
+C513,nothing,
+C514,target,streak VH
+C515,target,bright streak VH
+C516,nothing,large bright patch
+C517,target,bright dot VV
+C518,nothing,
+C519,nothing,
+C520,nothing,
+C521,uncertain,faint streak VV at cell edge
+C522,uncertain,several faint streaks VV
+C523,nothing,
+C524,nothing,
+C525,target,elongated blob VV
+C526,uncertain,long line VV with VH spot
+C527,nothing,
+C528,uncertain,long thin line VV
+C529,target,bright streak VH faint VV
+C530,nothing,
+C531,target,spot VV
+C532,uncertain,long vertical line VV and VH
+C533,target,small spot VV
+C534,uncertain,diffuse blob VV
+C535,target,spot VV and VH
+C536,nothing,
+C537,target,bright streak VH
+C538,nothing,
+C539,nothing,
+C540,target,spot VV and VH
+C541,target,streak VV
+C542,target,streak VV
+C543,nothing,
+C544,nothing,
+C545,nothing,patch edge only
+C546,target,streak VV
+C547,nothing,
+C548,target,streak VV
+C549,nothing,
+C550,target,double streak VV and VH
+C551,nothing,
+C552,nothing,
+C553,uncertain,blob near large bright patches
+C554,nothing,
+C555,target,streak VH faint VV
+C556,nothing,
+C557,target,spot VV
+C558,target,bright long streak VV and VH
+C559,nothing,
+C560,nothing,
+C561,nothing,
+C562,uncertain,faint patchy brightening VV
+C563,nothing,
+C564,nothing,
+C565,target,spot VV and VH line
+C566,target,spot VV
+C567,target,spot VV
+C568,uncertain,faint spot VV
+C569,target,spot VV
+C570,nothing,
+C571,uncertain,long faint VV line with VH spot
+C572,nothing,
+C573,uncertain,large bright VH patch
+C574,nothing,
+C575,nothing,
+C576,target,streak VH faint VV
+C577,nothing,
+C578,nothing,
+C579,nothing,
+C580,nothing,
+C581,target,blob VV
+C582,target,blob VV
+C583,nothing,
+C584,nothing,
+C585,target,streak VV and VH
+C586,nothing,
+C587,target,spot VV and VH
+C588,uncertain,faint VV streak at cell edge
+C589,target,blob VV
+C590,nothing,
+C591,nothing,
+C592,nothing,
+C593,nothing,
+C594,nothing,
+C595,nothing,
+C596,nothing,
+C597,nothing,
+C598,uncertain,small VH spot
+C599,nothing,
+C600,nothing,
+C601,nothing,
+C602,uncertain,faint spot VV
+C603,nothing,
+C604,target,spot VV
+C605,nothing,
+C606,nothing,
+C607,nothing,
+C608,nothing,sidelobe arcs from bright object outside cell
+C609,nothing,
+C610,target,bright spot VV
+C611,uncertain,faint small spot VV
+C612,nothing,
+C613,nothing,
+C614,target,blob VV and VH with others nearby
+C615,nothing,
+C616,target,bright spot at end of VV streak
+C617,nothing,
+C618,target,streak VV
+C619,nothing,
+C620,target,smeared streak VV and VH blob
+C621,nothing,
+C622,nothing,
+C623,target,spot VH faint VV
+C624,target,spot VH
+C625,nothing,
+C626,target,bright streak VH
+C627,target,streak VV and VH
+C628,target,faint streak VV
+C629,target,streak VV
+C630,nothing,
+C631,target,streak VH and spot VV
+C632,nothing,
+C633,target,spots VV
+C634,target,blob VV and VH
+C635,target,streak VV
+C636,target,spot VV
+C637,nothing,
+C638,nothing,
+C639,uncertain,bright blob within large bright structure
+C640,target,spot VV and VH
+C641,target,spot VV
+C642,nothing,
+C643,nothing,
+C644,target,spot VV and VH
+C645,uncertain,faint spot VV and VH
+C646,target,streak VV
+C647,nothing,
+C648,nothing,
+C649,nothing,
+C650,nothing,
+C651,nothing,
+C652,target,spot VV and VH
+C653,uncertain,faint segmented vertical streak VV
+C654,target,spot VV and VH
+C655,target,bright blob VV
+C656,nothing,
+C657,nothing,
+C658,nothing,
+C659,nothing,
+C660,target,blob VV
+C661,nothing,
+C662,nothing,
+C663,nothing,
+C664,target,blob VV and VH
+C665,nothing,no-data band outside cell
+C666,nothing,
+C667,nothing,
+C668,nothing,
+C669,nothing,
+C670,nothing,
+C671,uncertain,faint streak VV and VH
+C672,nothing,
+C673,target,spot VH
+C674,target,blob VV with bigger object outside cell
+C675,nothing,diffuse patch only
+C676,target,streak VV and VH
+C677,target,small spot VV
+C678,nothing,
+C679,uncertain,faint spot VV
+C680,target,streak VH faint VV
+C681,uncertain,VH line linked to very bright object below cell
+C682,target,spot VV
+C683,nothing,
+C684,uncertain,faint streaks VV
+C685,target,small cross-shaped spot VV
+C686,nothing,
+C687,nothing,
+C688,nothing,
+C689,nothing,
+C690,target,faint streak VV and VH spot
+C691,uncertain,faint spot VV and VH
+C692,target,blob VV and VH
+C693,nothing,
+C694,target,spot VH
+C695,target,streak VV
+C696,nothing,
+C697,target,streak VH faint VV
+C698,nothing,
+C699,nothing,
+C700,target,streak VH
+C701,nothing,
+C702,target,bright streak VV
+C703,nothing,
+C704,nothing,
+C705,nothing,
+C706,nothing,
+C707,nothing,
+C708,nothing,
+C709,nothing,
+C710,nothing,
+C711,nothing,
+C712,target,blob VV and VH
+C713,nothing,
+C714,nothing,
+C715,uncertain,faint VH spot
+C716,target,bright spot VV
+C717,uncertain,faint diffuse VV brightening
+C718,target,spot VV and VH
+C719,target,streak VV
+C720,nothing,
+C721,target,streak VV
+C722,nothing,
+C723,nothing,
+C724,target,bright streak VH
+C725,target,tiny dot VV
+C726,nothing,
+C727,target,blob VV
+C728,nothing,
+C729,nothing,
+C730,nothing,
+C731,target,spot VV
+C732,target,spot VV
+C733,target,spot VV
+C734,nothing,
+C735,target,streak VV faint VH
+C736,target,spot VV and VH
+C737,nothing,
+C738,nothing,
+C739,uncertain,faint streak VV
+C740,target,streak VH faint VV
+C741,nothing,
+C742,uncertain,VH spot with bright VV streaks outside cell
+C743,nothing,
+C744,uncertain,faint VH spot
+C745,target,streaks VV
+C746,nothing,
+C747,nothing,
+C748,nothing,
+C749,nothing,
+C750,target,streak VV
+C751,nothing,
+C752,target,bright spot VH
+C753,target,spot VV
+C754,nothing,
+C755,nothing,
+C756,nothing,
+C757,uncertain,faint spot VV
+C758,target,streak VV
+C759,target,blobs VV
+C760,nothing,
+C761,target,spot VV
+C762,nothing,
+C763,target,spot VH
+C764,nothing,
+C765,nothing,
+C766,nothing,
+C767,target,streak VH faint VV
+C768,target,spot VV
+C769,target,spot VV and VH
+C770,nothing,
+C771,nothing,
+C772,nothing,
+C773,target,spot VH faint VV
+C774,nothing,
+C775,nothing,
+C776,target,double streak VV
+C777,target,bright streak VV
+C778,uncertain,faint streak VV

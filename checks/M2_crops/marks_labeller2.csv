@@ -1,0 +1,693 @@
+crop,class,note
+C1,nothing,speckle only
+C2,nothing,speckle only
+C3,nothing,speckle only
+C4,target,bright compact object in VV and VH
+C5,nothing,speckle only
+C6,target,bright elongated object in VV and VH
+C7,uncertain,faint small streak in VV and VH
+C8,target,bright elongated object with VH trail
+C9,target,large bright elongated object in VV and VH
+C10,target,bright compact object in VV and VH
+C11,target,small bright spot in VH; faint in VV
+C12,nothing,speckle only
+C13,target,small bright streak in VV and VH
+C14,target,large bright elongated object in VV and VH
+C15,nothing,speckle only
+C16,nothing,speckle only
+C17,target,small bright spot in VH; faint in VV
+C18,target,small bright streak in VV
+C19,uncertain,ring shaped moderately bright blob in VV and VH
+C20,uncertain,bright blob in VV only; second blob just left
+C21,target,bright object with sidelobes in VV and VH
+C22,target,saturated object with cross sidelobes through cell
+C23,target,bright compact object in VV and VH
+C24,nothing,speckle only
+C25,target,saturated object with sidelobes
+C26,nothing,dark sea only
+C27,nothing,speckle only
+C28,target,bright elongated object in VV and VH
+C29,nothing,speckle only
+C30,target,bright elongated object with VH trail
+C31,uncertain,faint small spots in VV and VH
+C32,target,small bright streak in VV; faint in VH
+C33,target,bright compact object in VV
+C34,target,bright elongated object in VV and VH
+C35,target,bright compact object in VV
+C36,target,small bright spot in VV and VH
+C37,nothing,speckle only
+C38,nothing,speckle only
+C39,nothing,speckle only
+C40,target,bright elongated object with VH trail
+C41,nothing,speckle only
+C42,target,small bright object in VV; faint in VH
+C43,target,bright elongated object in VV and VH
+C44,nothing,speckle only
+C45,nothing,speckle only
+C46,uncertain,beaded bright diagonal line in VV crossing cell
+C47,nothing,speckle only
+C48,nothing,speckle only; VH spot outside cell
+C49,uncertain,moderate diffuse spot in VV and VH
+C50,nothing,speckle only
+C51,uncertain,faint small spot in VV at right edge of cell
+C52,target,large saturated elongated object with sidelobes
+C53,nothing,dark sea only
+C54,target,small bright compact object in VV and VH
+C55,nothing,speckle only
+C56,uncertain,faint short streak in VV
+C57,nothing,speckle only
+C58,nothing,dark sea only
+C59,target,small bright streaks in VH; faint in VV
+C60,target,bright elongated object in VV and VH
+C61,target,small bright spot in VV; faint in VH
+C62,nothing,dark sea only
+C63,nothing,dark sea only
+C64,nothing,bright feature at left edge outside cell
+C65,nothing,speckle only
+C66,nothing,speckle only
+C67,nothing,dark sea only
+C68,target,bright compact object in VV and VH
+C69,target,small bright spots in VH with faint VV streaks
+C70,target,bright compact object beside image edge
+C71,nothing,speckle only
+C72,nothing,speckle only
+C73,target,large bright object with sidelobes
+C74,uncertain,small ring shaped moderate blob in VV and VH
+C75,nothing,speckle only
+C76,target,large bright elongated object
+C77,nothing,speckle only
+C78,nothing,speckle only
+C79,nothing,dark sea only
+C80,nothing,speckle only
+C81,target,bright object with sidelobes in VV and VH
+C82,target,large bright elongated object
+C83,nothing,speckle only
+C84,target,bright object at lower edge of cell with VH trail
+C85,nothing,wind patch texture only
+C86,nothing,dark sea only
+C87,target,small bright compact object in VV
+C88,target,bright compact object in VV and VH
+C89,nothing,speckle only
+C90,nothing,dark sea only
+C91,target,large bright elongated object with sidelobes
+C92,nothing,speckle only
+C93,nothing,speckle only
+C94,nothing,wind patch texture only
+C95,nothing,dark sea only
+C96,target,bright object with cross sidelobes
+C97,nothing,speckle only
+C98,target,bright elongated object with VH trail
+C99,target,saturated object with cross sidelobes
+C100,nothing,dark sea only
+C101,uncertain,faint small spot in VV and VH
+C102,target,bright compact object in VV and VH
+C103,target,large bright object with sidelobes
+C104,uncertain,brighter segment on a thin bright line in VV; faint in VH
+C105,nothing,speckle only
+C106,target,bright compact object in VV and VH
+C107,uncertain,faint short vertical streaks in VV and VH
+C108,nothing,dark sea only
+C109,target,saturated object with cross sidelobes
+C110,nothing,dark sea only
+C111,target,small bright spot in VV; faint in VH
+C112,target,saturated object with sidelobes
+C113,nothing,speckle only
+C114,target,bright elongated object in VV and VH
+C115,nothing,speckle only
+C116,nothing,speckle only
+C117,target,bright small elongated object in VV and VH
+C118,nothing,speckle only
+C119,nothing,speckle only
+C120,nothing,speckle only
+C121,target,bright object with sidelobes
+C122,target,large bright elongated object
+C123,target,small bright spot in VH; faint in VV
+C124,nothing,dark sea only
+C125,nothing,dark sea only
+C126,target,moderate bright blob in VV and VH
+C127,nothing,speckle only
+C128,target,small bright streak in VV
+C129,target,small bright spot in VV; faint in VH
+C130,nothing,diffuse wind band only
+C131,nothing,speckle only
+C132,target,bright elongated object in VV and VH
+C133,nothing,speckle only
+C134,nothing,speckle only
+C135,nothing,speckle only
+C136,nothing,speckle only
+C137,nothing,speckle only
+C138,target,small bright object in VV and VH
+C139,nothing,speckle only
+C140,nothing,speckle only
+C141,nothing,speckle only
+C142,nothing,speckle only
+C143,nothing,speckle only
+C144,nothing,speckle only
+C145,uncertain,faint small spot in VV and VH
+C146,nothing,speckle only
+C147,target,saturated object with cross sidelobes
+C148,nothing,speckle only
+C149,nothing,faint streak above cell only
+C150,target,bright compact object in VV and VH
+C151,target,small bright spot in VV and VH
+C152,target,bright compact spot in VV and VH
+C153,nothing,speckle only
+C154,uncertain,ring shaped blob in VV and VH
+C155,nothing,speckle only
+C156,uncertain,small moderate spot in VV; faint streak in VH
+C157,target,bright elongated object in VV and VH
+C158,nothing,dark sea only
+C159,nothing,speckle only
+C160,nothing,speckle only
+C161,nothing,speckle only
+C162,nothing,speckle only
+C163,nothing,dark sea only
+C164,nothing,speckle only
+C165,target,saturated object with cross sidelobes
+C166,nothing,speckle only
+C167,uncertain,small dim spot in VV on dark sea
+C168,target,bright compact object in VV and VH
+C169,target,small bright compact object in VV and VH
+C170,target,bright compact objects in VV and VH
+C171,uncertain,bright VV streak with parallel ghost streaks; faint in VH
+C172,nothing,speckle only
+C173,uncertain,diffuse moderate blob in VV only
+C174,nothing,speckle only
+C175,nothing,dark sea only
+C176,nothing,speckle only
+C177,nothing,speckle only
+C178,nothing,bright patch outside cell only
+C179,target,small bright spot in VV and VH
+C180,nothing,dark sea only
+C181,target,small bright spot in VV and VH
+C182,nothing,speckle only
+C183,nothing,speckle only
+C184,target,large bright elongated object in VV and VH
+C185,nothing,speckle beside image edge
+C186,nothing,speckle only
+C187,uncertain,bright blob in VV only with second blob to the right
+C188,target,bright compact object in VV and VH
+C189,target,bright object with sidelobes in VV and VH
+C190,target,saturated object with cross sidelobes
+C191,uncertain,compact moderate blob in VV only on dark sea
+C192,nothing,dark sea only
+C193,nothing,dark sea only
+C194,target,very large saturated object through cell
+C195,nothing,dark sea only
+C196,nothing,speckle only
+C197,nothing,dark sea only
+C198,nothing,speckle only
+C199,nothing,speckle only
+C200,nothing,speckle only
+C201,target,saturated object with cross sidelobes
+C202,nothing,speckle only
+C203,target,large bright object with sidelobes
+C204,target,small bright object in VV and VH
+C205,nothing,dark sea only
+C206,target,large bright elongated object in VV and VH
+C207,nothing,speckle only
+C208,nothing,speckle only
+C209,nothing,speckle only
+C210,target,saturated object with cross sidelobes
+C211,nothing,speckle only
+C212,nothing,speckle only
+C213,nothing,speckle only
+C214,target,bright elongated object in VV and VH
+C215,nothing,speckle only
+C216,nothing,speckle only
+C217,nothing,speckle only
+C218,target,bright compact object in VV and VH
+C219,nothing,speckle only
+C220,nothing,speckle only
+C221,uncertain,moderate diffuse blob in VV and VH
+C222,target,small bright streak in VV
+C223,target,bright compact object in VV and VH
+C224,nothing,speckle only
+C225,nothing,speckle only
+C226,uncertain,small faint spot in VH; faint in VV
+C227,target,bright elongated object in VV and VH
+C228,target,small bright spot in VV; faint in VH
+C229,target,bright compact object in VV and VH
+C230,target,large bright elongated object in VV and VH
+C231,nothing,speckle only
+C232,nothing,speckle only
+C233,target,bright compact object with VH trail
+C234,target,bright elongated object in VV and VH
+C235,target,bright object with sidelobes in VV and VH
+C236,target,bright elongated object in VV and VH
+C237,nothing,speckle only
+C238,target,small bright spot in VV and VH; second object outside cell
+C239,nothing,dark sea only
+C240,nothing,speckle only
+C241,nothing,speckle only
+C242,target,bright elongated object in VV and VH
+C243,uncertain,faint short vertical streak in VV only
+C244,nothing,speckle only
+C245,nothing,speckle only
+C246,nothing,dark sea only
+C247,nothing,speckle only
+C248,nothing,speckle only
+C249,target,bright elongated object in VV and VH
+C250,nothing,speckle only
+C251,nothing,speckle beside image edge
+C252,nothing,speckle only
+C253,target,small bright spot in VV and VH; larger object left outside cell
+C254,nothing,speckle only
+C255,target,bright compact object in VV and VH
+C256,nothing,speckle only
+C257,nothing,speckle only
+C258,nothing,dark sea only
+C259,nothing,speckle only
+C260,nothing,speckle only
+C261,nothing,dark sea only
+C262,target,bright compact spot in VV and VH
+C263,nothing,speckle only
+C264,target,bright small blobs in VV with spot in VH
+C265,nothing,speckle only
+C266,nothing,speckle only
+C267,nothing,speckle only
+C268,nothing,dark sea only
+C269,nothing,speckle only
+C270,nothing,speckle only
+C271,nothing,speckle only
+C272,nothing,speckle only
+C273,target,small bright spot in VV; faint in VH
+C274,nothing,speckle only
+C275,nothing,speckle only
+C276,target,small bright spot in VV on dark sea
+C277,nothing,dark sea only
+C278,target,bright elongated object in VV
+C279,nothing,speckle only
+C280,nothing,speckle only
+C281,target,large bright elongated object reaching into cell
+C282,uncertain,small spot in VH; faint in VV
+C283,target,large bright elongated object with sidelobes
+C284,uncertain,faint small spot in VV on dark sea
+C285,target,bright elongated object with VH trail
+C286,nothing,speckle and dark patches only
+C287,nothing,speckle only
+C288,target,bright compact object with trail in VV and VH
+C289,nothing,speckle only
+C290,nothing,speckle only
+C291,target,bright elongated object with VH trail
+C292,nothing,speckle only
+C293,nothing,dark sea only
+C294,target,bright compact objects in VV and VH
+C295,uncertain,thin vertical bright dashed line in VV and VH through cell
+C296,target,large bright object with sidelobes
+C297,target,bright compact objects in VV and VH
+C298,nothing,speckle only
+C299,nothing,speckle only
+C300,nothing,dark sea only
+C301,target,bright compact object in VV and VH
+C302,nothing,speckle only
+C303,nothing,speckle only
+C304,target,large bright object with sidelobes
+C305,nothing,dark sea only
+C306,target,bright compact object in VV; not in VH
+C307,nothing,dark sea only
+C308,nothing,dark sea only
+C309,nothing,speckle only
+C310,nothing,speckle beside image edge
+C311,nothing,speckle only
+C312,nothing,speckle only
+C313,target,small bright spot in VV and VH
+C314,nothing,sinuous bright filament in VV; line not compact
+C315,nothing,speckle only
+C316,nothing,speckle only
+C317,target,bright compact object with VH trail
+C318,nothing,speckle only
+C319,nothing,dark sea only
+C320,nothing,speckle only
+C321,nothing,dark sea only
+C322,target,bright elongated object with sidelobes
+C323,uncertain,small spot in VH; faint in VV
+C324,nothing,speckle only
+C325,nothing,speckle only
+C326,target,bright compact object in VV and VH
+C327,nothing,speckle only
+C328,target,saturated object with cross sidelobes
+C329,nothing,speckle only
+C330,target,small bright object with VH trail
+C331,target,bright elongated object with VH trail; patch outside cell
+C332,nothing,speckle only
+C333,uncertain,small dim spot in VV on dark sea; faint in VH
+C334,nothing,speckle only
+C335,nothing,patchy sea only
+C336,nothing,speckle only
+C337,nothing,dark sea only
+C338,nothing,speckle only
+C339,target,bright elongated object with sidelobes
+C340,target,bright elongated object in VV and VH
+C341,target,bright object with sidelobes in VV and VH
+C342,nothing,speckle only
+C343,nothing,speckle only
+C344,target,saturated object with cross sidelobes
+C345,nothing,bright object in corner outside cell
+C346,target,small bright object with VH trail
+C347,target,bright object with sidelobes and trail
+C348,nothing,dark sea only
+C349,target,small bright streak in VV; faint in VH
+C350,nothing,speckle only
+C351,nothing,speckle only
+C352,nothing,speckle only
+C353,target,bright elongated object in VV and VH
+C354,uncertain,thin vertical dashed bright line in VV and VH through cell
+C355,target,bright object with sidelobes in VV and VH
+C356,nothing,speckle only
+C357,nothing,speckle only
+C358,target,bright elongated object in VV and VH
+C359,target,bright object with cross sidelobes
+C360,target,small bright spot in VV and VH
+C361,target,bright object with cross sidelobes
+C362,uncertain,faint small streaks in VV and VH
+C363,target,saturated object with cross sidelobes
+C364,target,bright compact object in VV and VH
+C365,uncertain,faint small spot in VV and VH
+C366,uncertain,faint short streak in VV; very faint in VH
+C367,uncertain,long bright curved line in VV and VH through cell; not compact
+C368,uncertain,small moderate spot in VV and VH
+C369,target,bright elongated object with sidelobes
+C370,nothing,speckle only
+C371,target,large bright elongated object
+C372,target,bright elongated object with VH trail
+C373,target,bright compact spot in VV and VH
+C374,nothing,speckle only
+C375,nothing,speckle only
+C376,target,bright compact spot in VV and VH
+C377,nothing,speckle only
+C378,target,saturated object with cross sidelobes
+C379,nothing,dark sea only
+C380,nothing,speckle only
+C381,target,bright object with cross sidelobes
+C382,target,bright elongated object with sidelobes
+C383,target,large bright elongated object
+C384,nothing,dark sea only
+C385,target,small bright spot in VV and VH
+C386,target,small bright spot in VV and VH
+C387,target,bright object with trail in VV and VH
+C388,nothing,speckle only
+C389,uncertain,faint small spot in VV and VH
+C390,uncertain,small moderate spot in VV and VH
+C391,target,bright compact object in VV and VH
+C392,target,moderate compact blob in VV and VH; brighter blob just above cell
+C393,nothing,speckle only
+C394,target,bright elongated object in VV and VH
+C395,target,bright elongated object in VV and VH
+C396,target,large bright object in VV and VH
+C397,nothing,speckle only
+C398,target,small bright spot in VV and VH
+C399,uncertain,large curved bright band in VV and VH through cell; not compact
+C400,target,bright elongated object with VH trail
+C401,target,bright compact object in VV and VH
+C402,target,bright compact object in VV and VH
+C403,nothing,speckle only
+C404,target,bright compact object in VV and VH
+C405,nothing,dark sea only
+C406,target,bright compact object in VV and VH
+C407,nothing,speckle only
+C408,uncertain,faint short streak in VV and VH
+C409,nothing,dark sea only
+C410,nothing,speckle beside image edge
+C411,uncertain,faint diffuse streak in VV only
+C412,target,bright compact object in VV and VH
+C413,nothing,speckle only
+C414,nothing,speckle only
+C415,nothing,speckle only
+C416,target,small bright streak in VV and VH
+C417,target,bright object with cross sidelobes
+C418,nothing,speckle only
+C419,uncertain,small faint spot in VV and VH
+C420,target,bright compact spot in VV and VH
+C421,nothing,dark sea only
+C422,nothing,speckle only
+C423,target,large bright elongated object in VV and VH
+C424,nothing,dark sea only
+C425,target,bright elongated object with trail in VV and VH
+C426,nothing,speckle only
+C427,nothing,speckle only
+C428,nothing,speckle only
+C429,uncertain,moderate elongated blob in VV and VH
+C430,target,bright compact object in VV and VH
+C431,target,bright elongated object in VV and VH
+C432,target,small bright streak in VV on dark sea
+C433,target,bright elongated object in VV and VH
+C434,nothing,speckle only
+C435,target,bright compact objects in VV and VH
+C436,nothing,speckle only
+C437,target,small bright spot in VV on dark sea
+C438,uncertain,several bright short vertical streaks in VV only
+C439,target,bright object with sidelobes and trail
+C440,nothing,speckle only
+C441,nothing,patchy sea only
+C442,uncertain,moderate streak in VV only beside image edge
+C443,nothing,speckle only
+C444,target,bright elongated object in VV and VH
+C445,nothing,speckle only
+C446,uncertain,moderate small blob in VV; faint in VH
+C447,target,saturated object with cross sidelobes
+C448,nothing,speckle only
+C449,nothing,bright patch edge only
+C450,uncertain,faint streak in VV and small spot in VH
+C451,nothing,speckle only
+C452,nothing,dark sea only
+C453,nothing,speckle only
+C454,target,small streak in VV and VH
+C455,target,moderate compact blob in VV and VH
+C456,nothing,speckle only
+C457,target,small bright spot in VV and VH; other object outside cell
+C458,uncertain,small faint spot in VV on dark sea
+C459,uncertain,diffuse moderate blob in VV only
+C460,target,bright elongated object with sidelobes
+C461,nothing,long wavy bright band across crop; line not compact
+C462,target,bright object with cross sidelobes
+C463,nothing,speckle only
+C464,nothing,speckle only
+C465,target,bright elongated object in VV and VH
+C466,target,bright object with trail in VV and VH
+C467,nothing,speckle beside image edge
+C468,target,bright compact spot in VV and VH
+C469,target,small streak in VH; faint in VV
+C470,nothing,speckle only
+C471,target,small bright streak in VV
+C472,target,bright elongated object in VV and VH
+C473,target,small bright streak in VV
+C474,nothing,speckle only
+C475,target,small bright spot in VV and VH
+C476,target,small bright spot in VV and VH
+C477,nothing,speckle only
+C478,nothing,dark sea only
+C479,nothing,speckle only
+C480,nothing,speckle only
+C481,nothing,speckle only
+C482,nothing,speckle only
+C483,uncertain,faint short streak in VV and VH on faint line
+C484,nothing,speckle only
+C485,target,bright compact object with VH trail
+C486,target,bright object with sidelobes
+C487,target,bright compact spot in VV and VH
+C488,uncertain,several bright short vertical streaks in VV only
+C489,nothing,dark and patchy sea only
+C490,nothing,dark sea only
+C491,nothing,speckle only
+C492,target,bright object with sidelobes and VH trail
+C493,nothing,dark patchy sea only
+C494,nothing,dark sea only
+C495,nothing,dark sea only
+C496,target,bright elongated object with VH trail
+C497,target,large bright elongated object in VV and VH
+C498,target,small bright streak in VV and VH
+C499,nothing,speckle only
+C500,target,bright compact object in VV and VH
+C501,nothing,speckle only
+C502,nothing,speckle only
+C503,target,small bright spot in VV and VH
+C504,nothing,speckle only
+C505,target,large bright elongated object in VV and VH
+C506,uncertain,diffuse blob in VV and faint streak in VH
+C507,nothing,speckle only
+C508,target,small bright spot in VV and VH
+C509,target,large bright elongated object in VV and VH
+C510,uncertain,faint short streak in VV and VH
+C511,nothing,speckle only
+C512,uncertain,faint small spot in VV and VH
+C513,nothing,speckle only
+C514,nothing,speckle only
+C515,nothing,speckle only
+C516,nothing,speckle only
+C517,target,bright object with sidelobes in VV and VH
+C518,nothing,dark sea only
+C519,uncertain,small spot in VH; faint in VV
+C520,nothing,speckle only
+C521,nothing,speckle only
+C522,target,bright elongated object in VV and VH
+C523,uncertain,small streak in VH; faint in VV
+C524,target,bright compact object in VV and VH
+C525,nothing,speckle only
+C526,nothing,speckle only
+C527,nothing,speckle only
+C528,uncertain,faint small spot in VV and VH on dark sea
+C529,target,bright compact object in VV and VH
+C530,target,bright elongated object in VV and VH
+C531,nothing,speckle only
+C532,nothing,speckle only
+C533,nothing,dark sea only
+C534,target,bright compact object in VV and VH
+C535,nothing,dark sea with patch at edge only
+C536,target,bright object with sidelobes in VV and VH
+C537,target,bright elongated object in VV and VH
+C538,nothing,dark sea only
+C539,nothing,speckle only
+C540,nothing,speckle only
+C541,nothing,dark sea only
+C542,nothing,patchy sea only
+C543,target,small bright streak in VV; faint in VH
+C544,uncertain,moderate small blob in VV; faint in VH
+C545,target,bright compact object in VV and VH
+C546,target,bright elongated object with VH trail
+C547,target,small bright streak in VV on dark sea
+C548,nothing,speckle only
+C549,target,bright elongated object in VV and VH
+C550,nothing,speckle only
+C551,target,bright elongated object with VH trail
+C552,nothing,dark sea only
+C553,target,bright elongated object in VV and VH
+C554,uncertain,moderate diffuse blob in VV and VH
+C555,target,bright compact object in VV and VH
+C556,nothing,speckle only
+C557,nothing,speckle only
+C558,uncertain,faint small spot in VV and VH
+C559,target,saturated object with cross sidelobes
+C560,nothing,dark sea only
+C561,nothing,speckle only
+C562,nothing,dark sea only
+C563,target,bright elongated object in VV and VH
+C564,nothing,dark sea with faint patch below cell
+C565,nothing,speckle only
+C566,target,bright compact objects in VV and VH
+C567,nothing,speckle only
+C568,target,bright compact object with VH trail
+C569,target,bright elongated object with sidelobes and trail
+C570,uncertain,small spot in VV; faint in VH
+C571,nothing,dark sea only
+C572,nothing,speckle only
+C573,nothing,speckle only
+C574,nothing,dark patchy sea only
+C575,nothing,speckle only
+C576,target,bright compact objects in VV and VH
+C577,target,bright elongated object in VV and VH
+C578,uncertain,moderate small blob in VV on dark sea
+C579,target,bright elongated object with VH trail
+C580,nothing,speckle only
+C581,nothing,speckle only
+C582,uncertain,small grey streak in VH and faint spot in VV
+C583,nothing,speckle only
+C584,nothing,speckle only
+C585,nothing,speckle only
+C586,uncertain,faint small spot in VV and VH
+C587,uncertain,small spot in VH; faint in VV
+C588,uncertain,faint small blobs in VV and VH
+C589,target,bright object with sidelobes in VV and VH
+C590,uncertain,moderate short streak in VV only
+C591,uncertain,faint small spot in VV and VH
+C592,nothing,speckle only
+C593,nothing,dark sea only
+C594,nothing,speckle only
+C595,target,large bright elongated object with sidelobes
+C596,target,small bright spot in VV and VH on dark sea
+C597,target,small bright spot in VH; faint in VV
+C598,nothing,speckle only
+C599,uncertain,faint short streak in VV on dark sea
+C600,target,bright compact object with trail in VV and VH
+C601,uncertain,faint small spot in VV and VH
+C602,target,bright compact object in VV and VH
+C603,target,large bright object with sidelobes
+C604,nothing,speckle beside image edge
+C605,nothing,dark sea only
+C606,target,bright compact spot in VV and VH
+C607,nothing,speckle only
+C608,nothing,dark sea only
+C609,nothing,speckle only
+C610,nothing,speckle only
+C611,target,small streaks in VH; faint in VV
+C612,target,bright small blobs in VV and VH
+C613,uncertain,moderate short streaks in VV and VH
+C614,target,bright elongated object with VH trail
+C615,nothing,speckle only
+C616,target,bright small elongated object in VV and VH
+C617,target,bright elongated object with cross sidelobes
+C618,target,large bright elongated object in VV and VH
+C619,target,bright compact object with sidelobes
+C620,nothing,speckle only
+C621,nothing,dark sea only
+C622,nothing,speckle only
+C623,nothing,speckle only
+C624,nothing,dark sea only
+C625,target,moderate compact blob in VV and VH; brighter blob just above cell
+C626,nothing,dark sea only
+C627,nothing,dark sea only
+C628,nothing,dark sea only
+C629,nothing,speckle only
+C630,nothing,speckle only
+C631,target,bright elongated object in VV and VH
+C632,target,bright elongated object with trail in VV and VH
+C633,target,bright elongated object in VV and VH
+C634,target,moderate compact blob in VV and VH
+C635,nothing,dark sea only
+C636,nothing,dark sea only
+C637,nothing,speckle only
+C638,nothing,speckle only
+C639,target,bright object with sidelobes and VH trail
+C640,uncertain,large diffuse oval blob in VV and VH; bright object outside cell
+C641,target,small bright streak in VV
+C642,nothing,speckle only
+C643,target,bright elongated object with sidelobes
+C644,target,bright elongated object reaching into cell in VH
+C645,nothing,speckle only
+C646,nothing,long wavy bright band across crop; line not compact
+C647,target,bright compact object in VV and VH
+C648,uncertain,small moderate spot in VV and VH
+C649,uncertain,small faint spot in VV and VH
+C650,nothing,speckle only
+C651,target,small bright streak in VV and VH
+C652,target,bright elongated object with VH trail
+C653,nothing,speckle only
+C654,nothing,dark sea only
+C655,nothing,dark sea only
+C656,target,large bright elongated object in VV and VH
+C657,target,bright compact object with VH trail
+C658,nothing,speckle only
+C659,nothing,speckle only
+C660,target,bright object with cross sidelobes
+C661,nothing,speckle only
+C662,nothing,speckle only
+C663,target,bright compact blob in VV; moderate in VH
+C664,nothing,speckle only
+C665,target,small bright spot in VV and VH; larger object outside cell
+C666,nothing,speckle only
+C667,target,bright elongated object in VV and VH
+C668,nothing,speckle only
+C669,nothing,speckle only
+C670,nothing,dark sea only
+C671,nothing,dark sea only
+C672,target,small bright streak in VV; faint in VH
+C673,target,small bright spot in VV and VH; other object in corner
+C674,target,large bright elongated object passing through cell
+C675,nothing,speckle only
+C676,target,bright compact object in VV and VH
+C677,target,small spot in VH; faint in VV
+C678,nothing,speckle only
+C679,target,bright elongated object with VH trail
+C680,nothing,speckle only
+C681,target,small bright spot in VH; faint in VV
+C682,target,small bright object in VV and VH
+C683,uncertain,faint small spots in VV and VH
+C684,target,bright compact object in VV and VH
+C685,target,saturated object with cross sidelobes
+C686,target,bright object with sidelobes in VV and VH
+C687,target,bright compact object in VV and VH
+C688,nothing,speckle only
+C689,target,large bright elongated object in VV and VH
+C690,target,bright elongated object with sidelobes and trail
+C691,target,bright object with cross sidelobes
+C692,nothing,speckle only

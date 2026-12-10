@@ -1,0 +1,28 @@
+tile,cell,class,x,y,z_vv,z_vh,bright_share,source
+T5,B9,uncertain,664835,293515,4.6,0.9,1.0,first
+T12,I1,target,653205,308125,2.3,14.4,0.25,first
+T12,G0,uncertain,653025,308485,1.4,3.5,0.25,first
+T19,I9,target,694775,274215,18.9,0.4,0.0,first
+T20,F1,target,679145,266775,13.1,1.0,0.0,first
+T20,B6,uncertain,680195,267495,5.2,-0.4,0.0,first
+T21,F5,target,737965,316685,29.3,50.3,1.0,first
+T28,C7,target,704445,301315,10.1,3.3,0.0,first
+T28,E5,uncertain,704045,300895,2.4,0.8,0.0,reviewed
+T30,A6,uncertain,720105,307695,4.2,-0.8,0.048,first
+T32,D8,uncertain,734525,279145,2.6,-0.1,0.0,kept after flag
+T35,E6,uncertain,710295,311005,1.6,0.3,0.0,kept after flag
+T36,A7,uncertain,708495,317665,2.4,2.4,0.242,kept after flag
+T42,B5,uncertain,672075,303545,5.1,0.0,0.0,first
+T51,C5,target,738055,331345,6.0,24.0,1.0,first
+T59,F0,target,639065,322645,12.0,20.5,1.0,first
+T59,G2,target,639395,322455,21.7,26.4,1.0,first
+T63,A7,target,652375,313765,9.1,7.7,0.028,first
+T67,E3,uncertain,687705,324945,3.6,-1.0,0.0,first
+T70,H6,uncertain,724275,264335,6.0,0.3,0.0,first
+T71,H3,uncertain,717595,280395,7.9,0.0,0.0,first
+T76,E0,uncertain,705005,322975,7.1,-1.3,0.68,first
+T78,D4,target,705865,299215,9.5,2.0,0.0,first
+T78,B5,uncertain,705865,299235,8.2,4.5,0.0,first
+T89,H7,uncertain,692155,278205,3.9,0.7,0.0,first
+T98,H0,target,647025,328275,5.9,1.9,0.0,first
+T99,H5,uncertain,722035,266395,7.6,2.1,0.022,first

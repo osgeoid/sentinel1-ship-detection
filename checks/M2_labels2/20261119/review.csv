@@ -1,0 +1,8 @@
+tile,cell,decision,reason
+T12,J8,withdrawn,on review only a faint lighter smudge at the right edge of J8 in VV and VH; not distinct from speckle when enlarged
+T15,I1,kept,narrow bright vertical streak in VV along the I1-I2 boundary clearly brighter than surrounding sea; faint in VH so stays uncertain
+T28,B8,withdrawn,on review the faint VH blob in B8 is at speckle level; nothing in VV
+T45,E5,withdrawn,on review the faint VH blob at E5 is at speckle level; nothing in VV
+T92,G8,kept,distinct bright irregular structure at G8 in both VV and VH clearly above the sea; shape is unusual so stays uncertain
+T92,G3,withdrawn,on review only a weak short VH streak at G3 edge comparable to speckle; nothing clear in VV
+T64,D3,merged with D2,added by the coordinator under the rule used for labeller 1: anchored to the same brightest pixel as T64 D2 which lies in D2; one object

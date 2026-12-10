@@ -1,0 +1,17 @@
+PLAN.md: unchanged
+key.csv: unchanged
+scores.csv: unchanged
+kappa over all 778 crops: 0.934
+labeller 1: target 266, uncertain 101, nothing 411
+labeller 2: target 266, uncertain 99, nothing 413
+decoys called target by either: 2 of 389 (0.514%); uncertain by either 9
+points 389: target by both 256 (0.658), by either 273 (0.702)
+PRIMARY: AUC p_shape 0.802, max_z 0.749; difference +0.053 (95% +0.023 to +0.083, 2000 resamples) -> PASS
+best half (194): by p_shape 171 targets (0.881), by max_z 164 (0.845); difference +0.036 (95% -0.010 to +0.062)
+  target by either: by p_shape 174 (0.897), by max_z 169 (0.871); difference +0.026 (95% -0.015 to +0.052)
+  AUC with target by either: p_shape 0.798, max_z 0.741
+  20260628: 54 points, 30 targets, AUC p_shape 0.821, max_z 0.765
+  20260710: 34 points, 22 targets, AUC p_shape 0.822, max_z 0.782
+  20260722: 43 points, 30 targets, AUC p_shape 0.828, max_z 0.644
+  20260815: 36 points, 19 targets, AUC p_shape 0.737, max_z 0.681
+  scenes with 10 of each: 4; p_shape higher in 4

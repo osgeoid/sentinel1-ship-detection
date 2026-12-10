@@ -1,0 +1,103 @@
+tile,cell,class,note
+T1,,none,speckle only
+T2,,none,speckle only
+T3,,none,speckle only
+T4,,none,speckle only
+T5,,none,speckle only
+T6,,none,speckle only
+T7,,none,speckle only
+T8,,none,speckle only
+T9,,none,speckle only
+T10,G4,uncertain,faint small brighter blob in VH only near speckle level
+T11,B8,uncertain,faint short elongated brighter streak in VH only across A8-B8
+T11,I6,uncertain,faint short elongated brighter streak in VH only across I6-J6
+T12,,none,speckle only
+T13,E5,target,elongated saturated bright object across E4-E5 in VV and VH; faint wake toward F4-G4 in VV; larger than 60 px
+T13,J8,target,elongated saturated bright object across J7-J8 in VV and VH; larger than 60 px
+T14,,none,speckle only
+T15,,none,speckle only
+T16,,none,speckle with faint linear filament in VH near I4; not marked
+T17,,none,speckle only
+T18,,none,speckle only
+T19,,none,speckle only
+T20,,none,speckle only
+T21,,none,speckle only
+T22,,none,speckle only
+T23,,none,speckle only
+T24,,none,speckle only
+T25,,none,speckle only
+T26,,none,speckle only
+T27,,none,speckle only
+T28,,none,speckle only
+T29,,none,speckle only
+T30,,none,speckle only
+T31,,none,speckle only
+T32,,none,speckle only
+T33,,none,speckle only
+T34,,none,speckle only
+T35,,none,speckle only
+T36,,none,speckle only
+T37,,none,speckle only
+T38,,none,speckle only
+T39,,none,speckle only
+T40,,none,speckle only
+T41,,none,speckle only
+T42,E5,uncertain,faint small brighter blob in VH only near speckle level
+T43,,none,speckle only
+T44,,none,speckle only
+T45,,none,speckle only
+T46,,none,speckle only
+T47,,none,speckle only
+T48,,none,speckle only
+T49,,none,speckle only
+T50,,none,speckle only
+T51,,none,speckle only
+T52,,none,speckle only
+T53,,none,speckle only
+T54,,none,speckle only
+T55,,none,speckle only
+T56,,none,speckle only
+T57,,none,speckle only
+T58,,none,speckle only
+T59,,none,speckle only
+T60,,none,speckle only
+T61,,none,speckle only
+T62,A8,target,small elongated bright spot at top edge in VH; faint in VV
+T63,,none,speckle only
+T64,,none,speckle only
+T65,,none,speckle only
+T66,,none,speckle only
+T67,,none,speckle only
+T68,,none,speckle only
+T69,,none,speckle only
+T70,,none,speckle only
+T71,,none,speckle only
+T72,,none,speckle only
+T73,,none,speckle only
+T74,,none,speckle only
+T75,I6,target,compact bright spot in VV at top of I6; not seen in VH
+T76,,none,speckle only
+T77,,none,speckle only
+T78,,none,speckle only
+T79,,none,speckle only
+T80,,none,speckle only
+T81,,none,speckle only
+T82,,none,speckle only
+T83,,none,speckle only
+T84,,none,speckle only
+T85,,none,speckle only
+T86,,none,speckle only
+T87,,none,speckle only
+T88,F0,target,saturated bright object at left tile edge across F0-G0 in VV and VH; cut by tile edge
+T89,,none,speckle only
+T90,,none,speckle only
+T91,,none,speckle only
+T92,C7,target,small bright spot in VH with matching faint spot in VV
+T93,J2,target,elongated saturated bright object across I2-J2 at J3 edge in VV and VH; faint wake below in VH
+T94,,none,speckle only
+T95,,none,speckle only
+T96,,none,speckle only
+T97,,none,speckle only
+T98,,none,speckle only
+T99,,none,speckle only
+T100,,none,speckle only

@@ -1,0 +1,39 @@
+{
+  "milestone": "M2",
+  "frozen": "2026-12-09",
+  "why": "Every setting below was chosen on the scene of 2026-12-07 (M1 audit B6). M2 tests them, unchanged, on scenes not used to choose them. Written before any M2 scene was opened.",
+  "rules": [
+    "M2 reports its results first with exactly this pipeline: `python tools/check_frozen.py checks/M2_frozen.json` must say 'all files as frozen' for every run that is reported as the frozen result.",
+    "A change found necessary during M2 (a bug, a better setting) is made after the frozen results are recorded, gets a ledger row, and is reported next to the frozen result on the same scenes, never in its place.",
+    "The scenes are the ones listed here, chosen by the rule below before any was opened. A scene that cannot be used is reported with the reason; it is not replaced by a hand-picked one.",
+    "The scene of 2026-12-07 (M1) is not part of the M2 test."
+  ],
+  "scenes": {
+    "rule": "From the Malacca scenes of 2026-06-30 to 2026-12-08 (ledger L1): the two newest ascending passes; the two newest descending passes other than the M1 scene; and the oldest scene of the period, for the other monsoon season. All Sentinel-1D, IW GRDH, VV+VH.",
+    "list": [
+      "S1D_IW_GRDH_1SDV_20261201T113319_20261201T113344_005711_00AF9F_93C1_COG",
+      "S1D_IW_GRDH_1SDV_20261119T113319_20261119T113344_005536_00A985_5177_COG",
+      "S1D_IW_GRDH_1SDV_20261125T230336_20261125T230401_005630_00ACCF_1CCF_COG",
+      "S1D_IW_GRDH_1SDV_20261113T230337_20261113T230402_005455_00A6AF_ACD2_COG",
+      "S1D_IW_GRDH_1SDV_20260704T230334_20260704T230359_003530_006429_27E5_COG"
+    ]
+  },
+  "settings": {
+    "box": "100.25 to 101.15 E, 2.35 to 3.00 N (tools/search_scenes.py BOX; ledger L10)",
+    "steps_3_4": "python tools/calibrate.py <scene> VV|VH --bbox --out box_sigma0_<pol>.tif; the same with --keep-noise --out box_sigma0n_<pol>.tif",
+    "step_5": "gdalwarp -tps -t_srs EPSG:32647 -te 638910 259800 739100 331830 -tr 10 10 -r near -dstnodata nan",
+    "step_6": "inputs/land_osm.geojson; ogr2ogr -t_srs EPSG:32647; gdal_rasterize -burn 1 -init 0 -a_nodata 255 -ot Byte on the grid of step 5; gdal_proximity -values 1 -distunits GEO -maxdist 10000 -ot UInt16; coastal buffer 800 m",
+    "step_7": "no speckle filter",
+    "step_8": "python tools/detect.py utm_sigma0n_VV.tif utm_sigma0n_VH.tif distance.tif --channel vvvh --z 80 --out targets.tif --score-out score.tif; defaults: buffer 800 m, ring 61 / guard 31 pixels, passes 2, grow 2, clip 6 dB, min-ring 0.25",
+    "step_9": "python tools/points.py targets.tif score.tif utm_sigma0_VV.tif utm_sigma0_VH.tif --scene <scene> --out targets.gpkg; defaults: z-low 10, join 100 m (Euclidean), min-px 1, max-length 600 m, ghost-db 20 (ghost: within 10 % of the expected offset along the flight direction, within 300 m across)"
+  },
+  "files": {
+    "tools/calibrate.py": "ded49a5c6992ec3cedfd28988e8d74d57d77d30779ab48b4d1cbb21d46f9c648",
+    "tools/env_file.py": "67ff052802224ec8d4a496f1b4b910a8fce12e118ff2768ef9cb24913a4ab170",
+    "tools/search_scenes.py": "d6a7369ecb6969464242502820495bf2444ee1314b758988fea475284ded86a8",
+    "tools/detect.py": "c4bdb0e21893f89f62e9c12648a84e3e4307c98f33963e03c2e7a38006e24de6",
+    "tools/points.py": "843879bc4b4453f4c65bac837d825953ffebd340260319e10a6371cc30a6b361",
+    "tools/ambiguity.py": "4743712c141507db906f340013ff1b763061e3ab8dd837db10ec296e93376e16",
+    "inputs/land_osm.geojson": "e7870d92d0cd069174413f7b6bfce61d1acb3d1746d7058c3adb3b79d4ac34c4"
+  }
+}

@@ -1,0 +1,106 @@
+project:
+  type: website
+  output-dir: _site
+  # tools/site.py runs tools/prepare.py first, which writes the menus, the chapter tables, the placeholder
+  # pages and the sources pages listed below. Render with: python tools/site.py render
+  render:
+    - "index.qmd"
+    - "en/*.qmd"
+    - "en/*.ipynb"
+    - "en/untranslated/*.qmd"
+    - "id/*.qmd"
+    - "id/*.ipynb"
+    - "id/untranslated/*.qmd"
+  resources:
+    - assets/fonts/
+    - assets/brand/
+    - assets/hero/
+
+# Written by tools/prepare.py from tutorial.yml: the chapter menus in the navbar and one sidebar per
+# language. Do not edit _nav.yml; edit tutorial.yml.
+metadata-files:
+  - _nav.yml
+
+# The chapters are executed notebooks: their outputs are stored in the files and rendering never runs
+# them. Building the site needs Quarto and Python with pyyaml, not the chapters' own software.
+execute:
+  enabled: false
+
+# English under en/, Indonesian under id/, at mirrored paths; each folder's _metadata.yml sets lang.
+lang: en
+filters:
+  - assets/i18n.lua
+  - assets/glance.lua
+  - assets/translation-status.lua
+  - assets/ledger-links.lua
+  - assets/callouts.lua
+osgeoid:
+  site-url: https://osgeo.id/sentinel1-ship-detection/
+
+website:
+  title: "Ship detection with Sentinel-1"
+  site-url: https://osgeo.id/sentinel1-ship-detection/
+  favicon: assets/brand/osgeoid-emblem-circle.png
+  page-navigation: true
+  search:
+    location: navbar
+    type: overlay
+  repo-url: https://github.com/osgeoid/sentinel1-ship-detection
+  repo-branch: main
+  repo-actions: [source, issue]
+
+  # The left side of the navbar (home, chapters, sources) is written into _nav.yml. Labels carry both
+  # languages; CSS ("Bilingual labels" in custom.scss) shows the one matching the page.
+  navbar:
+    logo: assets/brand/osgeoid-logo-color.svg
+    logo-alt: "OSGeo Indonesia"
+    logo-href: https://osgeo.id/
+    title: false
+    right:
+      # The live map (tools/webmap.py copies it into the rendered site): one item per language, CSS shows one.
+      - href: en/map/index.html
+        text: '<span class="en-only">Map</span>'
+      - href: id/map/index.html
+        text: '<span class="id-only">Peta</span>'
+      - href: id/index.qmd
+        text: '<span class="en-only lang-toggle" lang="id"><span aria-hidden="true">ID</span><span class="visually-hidden">Bahasa Indonesia</span></span>'
+      - href: en/index.qmd
+        text: '<span class="id-only lang-toggle" lang="en"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></span>'
+      - href: https://osgeo.id/
+        text: osgeo.id
+      - icon: github
+        href: https://github.com/osgeoid/sentinel1-ship-detection
+        aria-label: GitHub
+
+  page-footer:
+    left: |
+      <span class="t-en">A tutorial by OSGeo Indonesia.</span><span class="t-id">Tutorial dari OSGeo Indonesia.</span>
+      <a href="https://osgeo.id/">osgeo.id</a>
+      <br><a class="t-en" href="https://osgeo.id/en/privacy.html">Privacy</a><a class="t-id" href="https://osgeo.id/id/privacy.html">Privasi</a>
+      &middot; <a href="#" class="consent-settings"><span class="t-en">Cookie settings</span><span class="t-id">Pengaturan cookie</span></a>
+    right: |
+      <span class="t-en">Text under</span><span class="t-id">Teks berlisensi</span>
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>,
+      <span class="t-en">code under</span><span class="t-id">kode berlisensi</span>
+      <a href="https://github.com/osgeoid/sentinel1-ship-detection/blob/main/LICENSE">MPL 2.0</a>
+
+format:
+  html:
+    theme:
+      - cosmo
+      - assets/css/custom.scss
+      - assets/css/tutorial.scss
+    css:
+      - assets/css/fonts.css
+    title-block-style: none
+    toc: true
+    toc-depth: 2
+    html-math-method: mathml
+    code-overflow: wrap
+    code-copy: true
+    include-after-body:
+      - assets/html/lang-switcher.html
+      # Consent banner and visitor statistics, shared by osgeo.id and all its tutorials. It is
+      # maintained in osgeoid/osgeoid.github.io (assets/js/consent.js); do not copy it here.
+      - text: |
+          <script src="https://osgeo.id/assets/js/consent.js"></script>

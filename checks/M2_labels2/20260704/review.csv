@@ -1,0 +1,3 @@
+tile,cell,decision,reason
+T10,G4,withdrawn,on review only a faint VH grain at G3-G4 edge no brighter than nearby speckle; nothing in VV
+T42,E5,withdrawn,on review the faint VH blob in E5 matches other speckle blobs such as E4; nothing in VV

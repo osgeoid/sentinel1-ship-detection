@@ -1,0 +1,138 @@
+---
+title: "Deteksi kapal dengan Sentinel-1"
+description: "Menemukan kapal pada citra radar Sentinel-1 di Selat Malaka dengan GDAL dan Python, menjalankannya setiap hari di GitHub Actions, dan menerbitkan hasilnya sebagai peta web."
+toc: false
+---
+
+# Deteksi kapal dengan Sentinel-1
+
+![Sentinel-1, VV, 22 Juli 2026 pukul 11.33 UTC: bagian utara kotak, sekitar 100 kali 29 km. Hijau: titik metode klasik. Merah muda: titik yang hanya ditemukan oleh ambang lebih rendah, diisi menurut skor bentuknya (Bab 5).](../assets/hero/hero.webp){.hero fig-alt="Citra radar laut terbuka yang gelap dengan bercak angin yang lebih terang, ditaburi titik hijau serta titik dan cincin merah muda yang menandai objek terang; sebagian besar berada di bagian barat dan timur jalur ini."}
+
+Sebuah satelit radar melintas di atas Selat Malaka kira-kira setiap enam hari, siang atau malam, menembus awan. Pada
+citranya, kapal tampak sebagai titik terang di atas laut yang gelap. Tutorial ini mengikuti satu kotak laut, sekitar
+100 kali 72 km di lepas pantai Riau, dari satu citra radar sampai peta yang memperbarui dirinya sendiri: Anda
+mengkalibrasi citra, menempatkannya di peta, menemukan titik-titik terang, mengukur seberapa baik deteksinya, lalu
+membiarkan GitHub menjalankan langkah yang sama dua kali sehari dan menerbitkan hasilnya.
+
+Titik-titik terang dicari dengan dua cara, berdampingan. Metode **klasik** adalah uji statistik: sebuah piksel
+dihitung bila cukup menonjol dibanding laut di sekitarnya. Metode kedua adalah uji yang sama dengan **ambang lebih
+rendah**: ia menemukan target yang lebih lemah, dengan konsekuensi lebih banyak titik yang bukan target. Bab 5 lebih
+dulu mencoba berbuat lebih baik dengan **pembelajaran mesin**, sebuah pengklasifikasi yang dilatih dengan objek yang
+ditandai secara visual untuk memutuskan kandidat lemah mana yang dipertahankan, dan menunjukkan bahwa pada label ini
+hasilnya tidak lebih baik daripada ambang yang lebih rendah saja. Yang dipertahankan adalah **skor bentuk**, sebuah
+forest kecil pada skor deteksi dan garis luar setiap objek: dalam uji yang dituliskan sebelum satu label pun dibuat,
+skor ini mengurutkan titik-titik ambang lebih rendah lebih baik daripada skor deteksi saja, menurut penilaian
+visual para pelabel (terhadap deteksi Global Fishing Watch tidak). Bab 6 mengukur metode-metode itu pada citra yang
+sama, terhadap objek yang ditandai secara visual dan terhadap deteksi kapal yang diterbitkan Global Fishing Watch.
+
+Hasilnya sudah berjalan: [peta](map/index.html) menampilkan setiap citra sejak Januari 2025, sejauh ini 75 citra,
+dengan titik-titik metode klasik dan, dengan warna tersendiri serta diarsir menurut skor bentuknya, titik-titik yang
+hanya ditemukan oleh ambang yang lebih rendah (untuk citra sampai 2026-12-07; eksekusi harian belum menyertakannya).
+
+**Untuk siapa.** Pembaca yang sedikit mengenal Python dan pernah memakai SIG. Pengalaman dengan radar tidak
+diperlukan; setiap langkah dijelaskan dari angka-angka di dalam berkas produk itu sendiri.
+
+## Cakupan dan batasan tutorial ini
+
+Ini adalah tutorial tentang mengolah citra radar dengan perangkat lunak bebas dan sumber terbuka, dan tentang mengukur
+seberapa baik sebuah metode sederhana bekerja. Ini bukan layanan pengawasan maritim.
+
+- **Sebuah titik adalah objek terang di laut, bukan kapal yang sudah dikenali.** Sebagian besar titik klasik dinilai sebagai target
+  terang yang ringkas, seperti kapal, tetapi bangunan tetap, pelampung, dan benda terang lain juga muncul; berapa
+  yang benar-benar kapal tidak diukur. Bab 6 mengukur berapa banyak titik yang benar dan berapa banyak target yang
+  terlewat, untuk kedua metode, pada citra yang diperiksa secara visual.
+- **Satu kotak, satu satelit.** Metodenya disesuaikan pada kotak Selat Malaka ini dan pada citra Sentinel-1 IW. Laut lain,
+  cuaca lain, dan sensor lain bisa berperilaku berbeda; yang bisa dibawa ke tempat lain adalah cara memeriksanya.
+- **Perahu kecil sering terlewat.** Perahu sepanjang beberapa meter bisa lebih kecil dari satu piksel citra. Bab-bab
+  ini menyebutkan berapa banyak yang terlewat pada citra yang diperiksa.
+- **Petanya bisa terlambat.** Itu bergantung pada kapan satelit melintas, kapan citra masuk ke arsip, dan pada layanan
+  gratis yang berjalan sesuai jadwal.
+
+**GDAL dan Python sebagai inti.** Setiap alat punya perannya sendiri:
+
+| Perangkat lunak | Perannya di sini |
+|------|------------------|
+| GDAL | membaca produk di dalam zip atau lewat jaringan, menempatkan citra di peta, membuat mask daratan, menulis gambar |
+| NumPy dan SciPy | mengkalibrasi citra, menghitung skor deteksi, mengelompokkan piksel terang menjadi objek |
+| scikit-learn | melatih dan menguji pengklasifikasi di Bab 5 |
+| Matplotlib | menggambar grafik dan peta di dalam bab |
+| GitHub Actions | menjalankan langkah-langkah dua kali sehari pada runner gratis, dan menyimpan riwayat titik di repositori |
+| GitHub Pages dan MapLibre GL JS | menerbitkan situs ini dan peta webnya |
+
+## Alur kerja
+
+Setiap panah memuat bab yang menjelaskan langkah tersebut. Bingkai adalah apa yang dikerjakan eksekusi harian dengan sendirinya, dua kali sehari, untuk setiap citra baru: langkah-langkah Bab 1 sampai 4,
+lalu menambahkan citra itu ke riwayat.
+
+```{mermaid}
+%%{init: {"theme": "neutral"}}%%
+flowchart TB
+  subgraph RUN["Eksekusi harian di GitHub Actions (Bab 7)"]
+    C["Katalog<br/>Copernicus Data Space"] -->|Bab 1| P["Satu citra<br/>IW GRD, VV dan VH"]
+    P -->|Bab 2| B["Hamburan balik<br/>sigma nought (σ⁰), derau dihapus"]
+    B -->|Bab 3| M["Di peta<br/>UTM 47N, 10 m"]
+    L["Daratan<br/>OpenStreetMap"] -->|Bab 3| K["Mask laut<br/>jarak dari daratan"]
+    M -->|Bab 4| D["Skor deteksi<br/>cincin laut di sekitar piksel"]
+    K -->|Bab 4| D
+    D -->|Bab 4| T["Titik, klasik<br/>ambang tetap"]
+    T -->|Bab 7| H["Riwayat<br/>citra, titik, gambar"]
+  end
+  D -->|Bab 5| U["Titik, ambang lebih rendah, dengan skor bentuk<br/>untuk sementara dijalankan terpisah dari eksekusi harian"]
+  D -->|Bab 5| F["Pengklasifikasi, random forest<br/>diuji: tidak lebih baik daripada ambang"]
+  E["Objek yang ditandai secara visual"] -->|Bab 5| F
+  U -->|Bab 8| H
+  T -->|Bab 6| Q["Penilaian akurasi<br/>tanda visual, Global Fishing Watch"]
+  U -->|Bab 6| Q
+  F -->|Bab 6| Q
+  H -->|Bab 8| W["Peta web<br/>GitHub Pages"]
+  W -->|Bab 9| O["Pemantauan dan pemeliharaan<br/>eksekusi harian: catatan, batas, kunci"]
+  style RUN fill:#f4f8f6,stroke:#5b8c7a,color:#1d3b33
+```
+
+## Bab
+
+{{< include _chapters.md >}}
+
+Bab 1 sampai 4 membawa satu citra dari arsip sampai menjadi daftar titik dengan metode klasik. Bab 5 dan 6
+menambahkan metode kedua, menguji pembelajaran mesin terhadapnya, dan mengukur metode-metode itu. Bab 7 sampai 9 menjalankan langkah yang sama dengan
+sendirinya, menerbitkan peta, dan menjaganya tetap berjalan.
+
+Setiap bab dibuka dengan "Sekilas": apa yang dibuat, apa yang dibutuhkan dari bab sebelumnya, dan berapa lama
+waktu menjalankannya saat diuji.
+
+## Sebelum mulai
+
+- **Perangkat lunak:** semuanya bebas dan sumber terbuka. Paket Python, termasuk GDAL, tersedia lewat environment
+  dalam [`environment.yml`](https://github.com/osgeoid/sentinel1-ship-detection/blob/main/environment.yml). Folder
+  data dan citra yang dipakai diatur di
+  [`config.yml`](https://github.com/osgeoid/sentinel1-ship-detection/blob/main/config.yml).
+- **Diuji pada:** Windows 11 dengan Python 3.14 dan GDAL 3.12; eksekusi harian memakai Ubuntu pada runner GitHub.
+  Bab-bab ini belum dijalankan di macOS.
+- **Data:** citra radar berasal dari misi Copernicus Sentinel-1, bebas dan terbuka, melalui
+  [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/). Mencari di katalognya tidak memerlukan akun;
+  mengunduh satu citra, sekitar 1,2 GB, memerlukan akun gratis (Bab 1). Mask daratan berasal dari
+  [OpenStreetMap](https://www.openstreetmap.org/copyright) dan sudah ada di repositori. Satu bagian Bab 6 juga
+  memakai deteksi kapal dari [Global Fishing Watch](https://globalfishingwatch.org/data-download/): gratis untuk
+  penggunaan nonkomersial (CC BY-NC 4.0), dengan akun, dan bukan bagian dari repositori.
+- **Notebook:** setiap bab ditampilkan bersama keluaran dari eksekusi penulis. Tautan "Lihat sumber" di setiap
+  halaman membukanya di GitHub, tempat Anda dapat mengunduh dan menjalankannya sendiri. Setiap bab diakhiri dengan
+  checkpoint yang berhenti dengan galat bila hasilnya tidak sesuai dengan yang diharapkan bab tersebut.
+
+## Asal angka-angka
+
+Setiap angka dalam bab berasal dari keluaran sel di bab yang sama, dari satu baris di
+[halaman sumber](sources.qmd), yang menjelaskan bagaimana angka itu diukur atau di mana dibaca, atau dari hitungan
+atas angka yang ditunjukkan dalam teks. Setiap bab diakhiri
+dengan daftar rujukannya.
+
+## English
+
+Seluruh seri ini juga tersedia dalam [bahasa Inggris](../en/index.qmd).
+
+## Repositori
+
+Kode sumber, isu, dan riwayat: [github.com/osgeoid/sentinel1-ship-detection](https://github.com/osgeoid/sentinel1-ship-detection).
+Koreksi, bab baru, dan terjemahan sangat diterima: lihat [cara berkontribusi](https://github.com/osgeoid/sentinel1-ship-detection/blob/main/CONTRIBUTING.id.md).
+Pengelola: Benny Istanto. Bagian dari tutorial [OSGeo Indonesia](https://osgeo.id/).
+
+Contains modified Copernicus Sentinel data 2025, 2026. Data daratan © kontributor OpenStreetMap.

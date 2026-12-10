@@ -1,0 +1,9 @@
+tile,cell,class,x,y,z_vv,z_vh,bright_share,source
+T14,F0,target,695095,330725,15.6,24.0,0.0,first
+T35,I4,target,653795,306235,28.0,15.3,0.0,first
+T56,G6,uncertain,646145,324525,11.1,-0.8,0.0,first
+T64,H2,uncertain,731515,330355,0.2,3.1,0.0,first
+T71,J4,uncertain,643865,299935,5.6,7.9,0.0,first
+T73,A2,uncertain,723455,281695,2.6,8.6,0.0,first
+T82,G7,target,650495,282635,2.7,4.9,0.0,first
+T82,H3,target,649555,282285,6.2,0.9,0.0,first
