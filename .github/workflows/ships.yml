@@ -135,9 +135,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add inputs/history
-          added=$(git diff --cached -U0 -- inputs/history/scenes.csv | grep '^+S1' | cut -d, -f1 | cut -c2- | tr '\n' ' ')
+          added=$(git diff --cached -U0 -- inputs/history/scenes.csv | grep '^+S1' | cut -d, -f1 | cut -c2- | tr '\n' ' ') || true  # grep finds nothing in a --low-only run
           if [ -z "$added" ]; then  # a run with --low-only adds only points of the lower threshold
-            added="lower threshold of $(git diff --cached -U0 -- inputs/history/low_points.csv | grep '^+S1' | cut -d, -f1 | cut -c2- | sort -u | tr '\n' ' ')"
+            added="lower threshold of $(git diff --cached -U0 -- inputs/history/low_points.csv | grep '^+S1' | cut -d, -f1 | cut -c2- | sort -u | tr '\n' ' ')" || true
           fi
           git commit -q -m "History: add ${added}(run ${RUN_ID})"
           auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
