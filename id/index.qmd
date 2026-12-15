@@ -77,7 +77,7 @@ flowchart TB
     D -->|Bab 4| T["Titik, klasik<br/>ambang tetap"]
     T -->|Bab 7| H["Riwayat<br/>citra, titik, gambar"]
   end
-  D -->|Bab 5| U["Titik, ambang lebih rendah, dengan skor bentuk<br/>untuk sementara dijalankan terpisah dari eksekusi harian"]
+  D -->|Bab 5| U["Titik, ambang lebih rendah, dengan skor bentuk<br/>ditambahkan oleh eksekusi harian sejak 2026-12-15"]
   D -->|Bab 5| F["Pengklasifikasi, random forest<br/>diuji: tidak lebih baik daripada ambang"]
   E["Objek yang ditandai secara visual"] -->|Bab 5| F
   U -->|Bab 8| H

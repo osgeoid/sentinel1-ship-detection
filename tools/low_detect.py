@@ -18,7 +18,7 @@ Each scene folder holds what steps 8 and 9 leave (score.tif, utm_sigma0_VV/VH.ti
 the points of all scenes: scene, the fields of step 9, and `classic_near` (1 when a point of the classic detector,
 `targets.gpkg`, lies within --near metres).
 
-Not part of the scheduled run during milestone M4.
+In the daily run since 2026-12-15, through tools/low_scene.py (step 10 of tools/run.py, ledger L100).
 """
 import argparse
 import csv

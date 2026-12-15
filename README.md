@@ -79,7 +79,7 @@ environment or in a `.env` file, which is never committed (see [`.env.example`](
 |---|---|---|---|
 | Sentinel-1 IW GRD scenes | [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/): searching needs no account, downloading one scene (about 1.2 GB) needs a free one; the daily run reads only the sea box over S3 | no | 1, 7 |
 | Land mask | [OpenStreetMap](https://www.openstreetmap.org/copyright), `inputs/land_osm.geojson` | yes | 3 |
-| History of scenes and points | made by the runs: `inputs/history/` (every scene, its points, a small radar image for most, and the points of the lower threshold with their shape score) | yes | 7, 8 |
+| History of scenes and points | made by the runs: `inputs/history/` (every scene, its points, a small radar image, and the points of the lower threshold with their shape score) | yes | 7, 8 |
 | Training table and image crops | made in Chapter 5: `inputs/ml/` | yes | 5 |
 | Training tiles of Global Fishing Watch | published with Paolo et al. (2024), <https://doi.org/10.6084/m9.figshare.24309469>, 143 MB | no | 5 |
 | Vessel detections of Global Fishing Watch | [Global Fishing Watch](https://globalfishingwatch.org/data-download/), free for non-commercial use (CC BY-NC 4.0), with an account | no | 6 |
@@ -101,7 +101,7 @@ alternatives rejected and the sources they rest on are in [`decisions.md`](decis
 | `tutorial.yml` | chapter titles, summaries and order in both languages; menus and chapter tables are built from it |
 | `ledger.md`, `decisions.md` | the source ledger, and the design decisions |
 | `config.yml`, `environment.yml` | the reader's settings (data folder, scene) and the conda environment |
-| `tools/` | the pipeline (`run.py` runs steps 1 to 9 on a scene), the lower threshold (`low_detect.py`), the shape score and image crops (`image_model.py`), the scripts that measured each choice, the map builder (`webmap.py`) and the site tools (`site.py`, `prepare.py`, `check_site.py`) |
+| `tools/` | the pipeline (`run.py` runs steps 1 to 10 on a scene), the lower threshold (`low_detect.py`, and `low_scene.py`, step 10), the shape score and image crops (`image_model.py`), the scripts that measured each choice, the map builder (`webmap.py`) and the site tools (`site.py`, `prepare.py`, `check_site.py`) |
 | `inputs/` | small data the runs and chapters use: the land mask, `history/` and `ml/` |
 | `checks/` | the labels, the blind tests of each method's points, and the frozen settings every run checks |
 | `map/` | the web map (MapLibre GL JS), one page in two languages |

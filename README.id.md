@@ -80,7 +80,7 @@ titik-titiknya. Perintah ini membaca kotak laut lewat S3, jadi memerlukan kunci 
 |---|---|---|---|
 | Citra Sentinel-1 IW GRD | [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/): mencari tidak memerlukan akun, mengunduh satu citra (sekitar 1,2 GB) memerlukan akun gratis; eksekusi harian hanya membaca kotak laut lewat S3 | tidak | 1, 7 |
 | Mask daratan | [OpenStreetMap](https://www.openstreetmap.org/copyright), `inputs/land_osm.geojson` | ya | 3 |
-| Riwayat citra dan titik | dibuat oleh eksekusi: `inputs/history/` (setiap citra, titik-titiknya, gambar radar kecil untuk sebagian besar citra, dan titik-titik ambang lebih rendah dengan skor bentuknya) | ya | 7, 8 |
+| Riwayat citra dan titik | dibuat oleh eksekusi: `inputs/history/` (setiap citra, titik-titiknya, gambar radar kecil, dan titik-titik ambang lebih rendah dengan skor bentuknya) | ya | 7, 8 |
 | Tabel latih dan potongan citra | dibuat di Bab 5: `inputs/ml/` | ya | 5 |
 | Petak latih Global Fishing Watch | diterbitkan bersama Paolo dkk. (2024), <https://doi.org/10.6084/m9.figshare.24309469>, 143 MB | tidak | 5 |
 | Deteksi kapal Global Fishing Watch | [Global Fishing Watch](https://globalfishingwatch.org/data-download/), gratis untuk penggunaan nonkomersial (CC BY-NC 4.0), dengan akun | tidak | 6 |
@@ -103,7 +103,7 @@ Kedua berkas itu berbahasa Inggris.
 | `tutorial.yml` | judul, ringkasan, dan urutan bab dalam kedua bahasa; menu dan tabel bab dibangun darinya |
 | `ledger.md`, `decisions.md` | daftar sumber, dan keputusan rancangan |
 | `config.yml`, `environment.yml` | pengaturan pembaca (folder data, citra) dan environment conda |
-| `tools/` | pipeline (`run.py` menjalankan langkah 1 sampai 9 pada satu citra), ambang lebih rendah (`low_detect.py`), skor bentuk dan potongan citra (`image_model.py`), skrip yang mengukur setiap pilihan, pembuat peta (`webmap.py`), dan alat situs (`site.py`, `prepare.py`, `check_site.py`) |
+| `tools/` | pipeline (`run.py` menjalankan langkah 1 sampai 10 pada satu citra), ambang lebih rendah (`low_detect.py`, dan `low_scene.py`, langkah 10), skor bentuk dan potongan citra (`image_model.py`), skrip yang mengukur setiap pilihan, pembuat peta (`webmap.py`), dan alat situs (`site.py`, `prepare.py`, `check_site.py`) |
 | `inputs/` | data kecil yang dipakai eksekusi dan bab-bab: mask daratan, `history/`, dan `ml/` |
 | `checks/` | label, uji buta atas titik-titik setiap metode, dan pengaturan beku yang diperiksa setiap eksekusi |
 | `map/` | peta web (MapLibre GL JS), satu halaman dalam dua bahasa |

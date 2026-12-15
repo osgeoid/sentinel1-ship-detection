@@ -1,9 +1,9 @@
 """One run of the pipeline: search for new scenes, read each one's sea box over S3, and write its ship points (steps 1
-to 9), with the recurring-place flag.
+to 9), with the recurring-place flag, and the points of the lower threshold with their shape score (step 10).
 
 Usage:
   python tools/run.py --work <folder> [--id <scene id>] [--days 40] [--max-scenes 3] [--history inputs/history]
-                      [--add-to-history] [--reuse] [--dry-run]
+                      [--add-to-history] [--low-only] [--reuse] [--dry-run]
 
 Step 1 searches the CDSE catalogue for scenes over the Malacca point in the last --days days (no account needed). Without
 --id, the scenes to process are all those newer than the newest scene in the history, oldest first, at most
@@ -22,19 +22,29 @@ run stops if `tools/check_frozen.py` does not say so):
   8    detect (VV x VH, z 80)
   9    points, azimuth ghosts dropped. Step 9 reads the scene's annotation over S3 too; tools/ambiguity.py does not give
        GDAL the S3 keys itself, so they are passed, with the endpoint, in the environment of that step only (ledger L43)
+  10   the lower threshold (score above 25, ghosts dropped by the rule of step 9) and the shape score of its points
+       (tools/low_scene.py; decision D13, tutorial Chapter 5, sections 9 and 11; in the daily run since 2026-12-15,
+       ledger L100). Needs scikit-learn. It is extra: if it fails, the run goes on and the scene has no such points
 then the recurring-place flag of decisions.md D7 (rule for M4, tools/history.py), and with --add-to-history the scene and its
 points are appended to the history, so the next scene of the same run already counts it, with an 80 m radar image of
-the box for the map (decision D8; if the image fails, the run goes on without it).
+the box for the map (decision D8; if the image fails, the run goes on without it), and the points of step 10 are
+appended to low_points.csv.
+
+--low-only, with --id of a scene already in the history that has no points of step 10, runs steps 2 to 10 for it and,
+with --add-to-history, appends only those points: for a scene added before step 10 existed, or whose step 10 failed.
+Without --add-to-history it takes any scene of the history and only leaves low.csv in the scene's folder, to compare
+with the points of the history.
 
 --reuse skips a step whose output is in the scene's folder, but only if that folder's record names the same scene and
 shows the step ended with exit code 0. A step that fails has its output deleted, so a half-written file is never reused.
 --dry-run stops after step 1 and prints the scenes that would be processed; it reads nothing over S3.
 
 Records: <work>/<scene id>/run.json for each scene (time of each step, size of the work folder after each step, free
-disk), and <work>/run.json for the whole run (scenes, versions of Python, GDAL, numpy and scipy). An existing record is
+disk), and <work>/run.json for the whole run (scenes, versions of Python, GDAL, numpy, scipy and scikit-learn). An existing record is
 renamed with its start time, not overwritten. No secret is written to them or printed.
 """
 import argparse
+import csv
 import json
 import os
 import platform
@@ -43,6 +53,7 @@ import subprocess
 import sys
 import time
 from datetime import datetime, timedelta, timezone
+from importlib.metadata import PackageNotFoundError, version
 from pathlib import Path
 
 import numpy as np
@@ -180,7 +191,29 @@ def process(sc: Scene, item: dict, s3: dict) -> Path:
         gpkg.unlink()
     sc.step("9 points", [py, str(TOOLS / "points.py"), "targets.tif", "score.tif", "utm_sigma0_VV.tif",
                          "utm_sigma0_VH.tif", "--scene", safe, "--out", "targets.gpkg"], env=s3)
+    # Step 10 is extra (decision D13): if it fails, its output is deleted and the scene goes on without it.
+    try:
+        sc.step("10 lower threshold and shape score", [py, str(TOOLS / "low_scene.py"), "--scene", safe,
+                                                      "--id", sc.rec["scene"], "--out", "low.csv"], "low.csv", env=s3)
+    except RuntimeError as e:
+        print(f"    WARNING: {e}; the scene goes on without the points of the lower threshold", flush=True)
     return gpkg
+
+
+def read_low(sc: Scene) -> list[dict] | None:
+    """The rows of step 10, or None when it did not finish."""
+    f = sc.folder / "low.csv"
+    if not f.exists():
+        return None
+    with open(f, newline="", encoding="utf-8") as fh:
+        return list(csv.DictReader(fh))
+
+
+def sklearn_version() -> str | None:
+    try:
+        return version("scikit-learn")
+    except PackageNotFoundError:
+        return None
 
 
 def main() -> None:
@@ -191,6 +224,8 @@ def main() -> None:
     ap.add_argument("--max-scenes", type=int, default=3, help="at most this many new scenes in one run")
     ap.add_argument("--history", default=str(history.HISTORY), help="folder of scenes.csv, points.csv, images.csv and images/")
     ap.add_argument("--add-to-history", action="store_true")
+    ap.add_argument("--low-only", action="store_true",
+                    help="with --id of a history scene: steps 2 to 10, and only the points of step 10 (see above)")
     ap.add_argument("--reuse", action="store_true", help="skip steps whose output is in the scene folder (see above)")
     ap.add_argument("--dry-run", action="store_true", help="stop after step 1 and list the scenes to process")
     a = ap.parse_args()
@@ -200,7 +235,8 @@ def main() -> None:
     keep_old(work / "run.json")
     run = Record(work / "run.json", machine={"system": platform.platform(), "cpus": os.cpu_count(),
                                              "python": platform.python_version(), "gdal": gdal.__version__,
-                                             "numpy": np.__version__, "scipy": scipy.__version__}, scenes=[])
+                                             "numpy": np.__version__, "scipy": scipy.__version__,
+                                             "scikit-learn": sklearn_version()}, scenes=[])
 
     def stop(why: str, code: int):
         run.rec["stopped"] = why
@@ -226,8 +262,15 @@ def main() -> None:
         todo = [i for i in items if i["id"] == a.id]
         if not todo:
             stop(f"scene {a.id} not found in the last {a.days} days", 1)
-        if a.add_to_history and a.id in known:
+        if a.low_only:
+            if a.id not in known:
+                stop(f"scene {a.id} is not in the history: --low-only refused", 1)
+            if a.add_to_history and a.id in {r["scene"] for r in history.read_low(hist_dir)}:
+                stop(f"scene {a.id} already has points of the lower threshold: --low-only refused", 1)
+        elif a.add_to_history and a.id in known:
             stop(f"scene {a.id} is already in the history: --add-to-history refused", 1)
+    elif a.low_only:
+        stop("--low-only needs --id", 1)
     else:
         newest = max((history.when(r["datetime"]) for r in scenes), default=None)
         todo = [i for i in items if i["id"] not in known
@@ -252,6 +295,8 @@ def main() -> None:
         if not covers(item):
             entry["status"] = f"outline does not hold the sea box {BOX}"
             print(f"    not processed: {entry['status']}", flush=True)
+            if a.low_only:
+                stop(f"{info['scene']}: no box, so no points of the lower threshold", 1)
             if a.add_to_history:
                 history.add(hist_dir, info, [], status="no box")
             run.save()
@@ -263,6 +308,19 @@ def main() -> None:
         except RuntimeError as e:
             entry["status"] = f"failed: {e}"
             stop(f"{info['scene']}: {e}; the run stops here, the next run tries this scene again", 1)
+        low = read_low(sc)
+        entry["low_points"] = len(low) if low is not None else "step 10 failed"
+        if a.low_only:
+            if low is None:
+                stop(f"{info['scene']}: step 10 failed", 1)
+            if a.add_to_history:
+                history.add_low(hist_dir, info["scene"], low)
+                entry["added_to_history"] = True
+                print(f"--- history: added {len(low)} points of the lower threshold of {info['scene']}", flush=True)
+            sc.rec.update(low_points=len(low), finished=now())
+            sc.save()
+            run.save()
+            continue
         pts = history.read_targets(str(gpkg)) if gpkg.exists() else []
         entry.update(status="processed", points=len(pts))
         if pts:
@@ -283,6 +341,13 @@ def main() -> None:
             except Exception as e:  # noqa: BLE001
                 entry["image"] = f"not made: {e}"
                 print(f"    WARNING: no image for {info['scene']}: {e}", flush=True)
+            if low is not None:
+                try:
+                    history.add_low(hist_dir, info["scene"], low)
+                    print(f"--- history: {len(low)} points of the lower threshold", flush=True)
+                except ValueError as e:
+                    entry["low_points"] = f"not added: {e}"
+                    print(f"    WARNING: {e}", flush=True)
         sc.rec.update(points=len(pts), finished=now(), work_mb_peak=max(st.get("work_mb", 0) for st in sc.rec["steps"]))
         sc.save()
         run.save()

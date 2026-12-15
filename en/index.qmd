@@ -76,7 +76,7 @@ flowchart TB
     D -->|Ch 4| T["Points, classic<br/>fixed threshold"]
     T -->|Ch 7| H["History<br/>scenes, points, images"]
   end
-  D -->|Ch 5| U["Points, lower threshold, with a shape score<br/>run apart from the daily run, for now"]
+  D -->|Ch 5| U["Points, lower threshold, with a shape score<br/>added by the daily run since 2026-12-15"]
   D -->|Ch 5| F["Classifier, random forest<br/>tested: no better than the threshold"]
   E["Objects labelled visually"] -->|Ch 5| F
   U -->|Ch 8| H

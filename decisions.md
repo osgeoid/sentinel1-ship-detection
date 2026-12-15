@@ -223,7 +223,7 @@ to 10 and joined within 100 m, at most 600 m long), the points with no classic p
 forest's 9: chosen on the labels of the five test scenes, so the M4 scenes are its first untouched test. Chapter 5
 keeps the forest as the lesson (a model is compared with a baseline, and dropped when it does not beat it); Chapter 6
 measures the lower threshold where its points were judged. The daily run is unchanged during M4; whether it adds the
-lower threshold afterwards is open. Rejected: another algorithm (none beat the score); training from Global Fishing
+lower threshold afterwards is open (settled on 2026-12-15, below). Rejected: another algorithm (none beat the score); training from Global Fishing
 Watch (above); a new labelling round with bright-sea examples (possible later, and a new blind test with it).
 
 **Added 2026-12-10 (author: "Add the GFW test").** The expert-labelled training tiles of Global Fishing Watch were
@@ -247,3 +247,13 @@ bright ship removed from the classic points came back as a new point (910 of 7,0
 untouched test left, the bands give 0.87, 0.53 and 0.34. Against Global Fishing Watch detections the shape score ranks
 worse than the score (0.558 against 0.669), so it is described as ranking the points as visual labellers judge them.
 The decision stands.
+
+**Added 2026-12-15 (author: "Can you make the runner have scikit-learn? So it can do the machine learning process by
+them self, and no longer rely on my computer").** The daily run adds the lower threshold and its shape score, before
+the end of M4: step 10 of `tools/run.py` (`tools/low_scene.py`), with scikit-learn 1.9.1 on the runner, the version
+of the author's computer (D4). It is what `temp/low_history.py` and `temp/low_shape.py` did offline, for one scene: the
+same detection, the ghost rule with the scene's own annotation, and the forest of the whole table of `inputs/ml`. On
+2026-12-07 it gives the 126 committed rows exactly (ledger L100). Step 10 is extra, like the image (D8): if it fails,
+the scene is added without these points, and `--low-only` adds them later. Nothing of the threshold or the forest is
+chosen on the M4 scenes, so they stay the untouched test of z 25. Rejected: keeping the points offline until M4 ends
+(the map would lack them for every new scene until someone runs them by hand).

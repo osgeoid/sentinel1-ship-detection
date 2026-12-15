@@ -15,6 +15,9 @@ The history is a folder of two CSV files, committed to the repository (decision 
               levels, the image's extent in lon/lat (west, south, east, north), its size in bytes, time added (UTC)
   images/     the images: sigma0 VV of step 5 averaged to 80 m on Web Mercator (EPSG:3857), in dB, stretched from -25 to
               -5 dB to grey levels 1 to 255 (no data transparent), WebP quality 75, about 100 to 200 KB each
+  low_points.csv  one row per point of the lower threshold (decision D13; tools/low_scene.py, step 10 of the daily run
+              since 2026-12-15, ledger L100): scene id, x, y, lon, lat, length, max_z, `classic_near` (1 when a point of
+              step 9 lies within 100 m) and the shape score `p_shape` (empty when the point is too near the edge)
 
 Rows are only ever appended, so each commit adds lines and changes none. A scene already in scenes.csv is refused, and
 so is a second image of a scene. SCENE of `image` is a scene id of the history or its date (YYYYMMDD).
@@ -41,6 +44,7 @@ ROOT = Path(__file__).resolve().parent.parent
 HISTORY = ROOT / "inputs" / "history"
 SCENE_FIELDS = ["scene", "datetime", "orbit_state", "relative_orbit", "status", "points", "added"]
 POINT_FIELDS = ["scene", "x", "y", "lon", "lat", "max_z", "peak_vv_db", "peak_vh_db"]
+LOW_FIELDS = ["scene", "x", "y", "lon", "lat", "length_m", "max_z", "classic_near", "p_shape"]
 IMAGE_FIELDS = ["scene", "res_m", "db_low", "db_high", "west", "south", "east", "north", "bytes", "added"]
 IMAGE_RES = 80.0
 IMAGE_DB = (-25.0, -5.0)
@@ -114,6 +118,24 @@ def add(folder: Path, info: dict, points: list[dict], status: str = "processed")
             [{**{k: info[k] for k in SCENE_FIELDS[:4]}, "status": status, "points": len(points),
               "added": datetime.now(timezone.utc).isoformat(timespec="seconds")}])
     return len(points)
+
+
+def read_low(folder: Path = HISTORY) -> list[dict]:
+    """The points of the lower threshold (decision D13), with their shape score; text values as in the file."""
+    return _read(Path(folder) / "low_points.csv")
+
+
+def add_low(folder: Path, scene: str, rows: list[dict]) -> int:
+    """Append the lower-threshold points of one scene (rows of tools/low_scene.py). Refused if the file already holds
+    points of that scene. A scene with no point adds nothing."""
+    folder = Path(folder)
+    if scene in {r["scene"] for r in read_low(folder)}:
+        raise ValueError(f"{scene} already has points in {folder / 'low_points.csv'}")
+    if any(r["scene"] != scene for r in rows):
+        raise ValueError(f"rows of another scene given for {scene}")
+    if rows:
+        _append(folder / "low_points.csv", LOW_FIELDS, [{k: r[k] for k in LOW_FIELDS} for r in rows])
+    return len(rows)
 
 
 def read_images(folder: Path = HISTORY) -> list[dict]:
